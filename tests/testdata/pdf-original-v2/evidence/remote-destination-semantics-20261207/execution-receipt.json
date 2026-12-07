@@ -1,0 +1,85 @@
+{
+  "id": "GOTOR-SEMANTIC-TWO-ORIGINALS-01",
+  "onePdfPin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "command": [
+    "/tmp/onepdf-remote-qualified-cfytp_uh/dotnet/dotnet",
+    "/tmp/onepdf-remote-qualified-cfytp_uh/out/OnePdf.RemoteFocusedTests.dll",
+    "-preEnumerateTheories",
+    "-automated",
+    "async",
+    "-noLogo",
+    "-noColor"
+  ],
+  "uniqueRows": 6,
+  "actualExecutions": 6,
+  "invocations": 1,
+  "passed": 6,
+  "failed": 0,
+  "skipped": 0,
+  "exitCode": 0,
+  "loadedOnePdf": {
+    "kind": "loaded-runtime-pin",
+    "path": "/tmp/onepdf-remote-qualified-cfytp_uh/out/OnePdf.dll",
+    "sha256": "6b19d8ae41b6af94ee063590ee51aa8daa54838c3a66ac85a29a2d28f274b945",
+    "version": "1.22.0+d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+    "framework": ".NET 10.0.14"
+  },
+  "rows": [
+    {
+      "name": "OnePdf.Tests.Navigation.RemoteGoToPageNumberTests.RemotePageNumbersRetainZeroBasedIdentity(linkIndex: 2, kind: \"GoToR\", remote: True, pageIndex: 2, fit: \"XYZ\", left: 35, top: 47, zoom: 1.25)",
+      "caseId": "450974655aa19dc59b1d74e1ec8e8732d7b7e544ca6cc51904ec1e00b7113282",
+      "testId": "a88acde6ae7707ceb9af3f80d9d2348fd09b44dbbdc8f05a60fe956204cd1e1b",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Navigation.RemoteGoToFileSpecificationTests.ActionFileNamePreservesSupportedFileSpecificationText(linkIndex: 1, expected: \"LEGACY.pdf\")",
+      "caseId": "4b75897e34e268ba78b96bddb354f85721956cd6e39897db1fa128a4412cc321",
+      "testId": "dfd28d4865bb930e358d0f1790f8bb28b53aeeb9470c234731aa2f7e56f7c21c",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Navigation.RemoteGoToFileSpecificationTests.ActionFileNamePreservesSupportedFileSpecificationText(linkIndex: 0, expected: \"SIMPLE.pdf\")",
+      "caseId": "689c2ffccc73be01909c510e0f710237cbe6cf1c224377304d9c64cc84dc244c",
+      "testId": "399aa146d80095fc1292cba37f2e946519f21115c928e358ae24e72435c8c680",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Navigation.RemoteGoToPageNumberTests.RemotePageNumbersRetainZeroBasedIdentity(linkIndex: 1, kind: \"GoToR\", remote: True, pageIndex: 0, fit: \"Fit\", left: null, top: null, zoom: null)",
+      "caseId": "7a1d6f9281991b4bbd81f32f05f94ca0281484115c4ed1ffc486529c83c2d766",
+      "testId": "27231f66419ec475eda8a67a3d7ffa7955ccf533061d57a7390354fb4a5eb79f",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Navigation.RemoteGoToFileSpecificationTests.ActionFileNamePreservesSupportedFileSpecificationText(linkIndex: 2, expected: \"R\u00e9sum\u00e9.pdf\")",
+      "caseId": "998072b60c7f5000134c90a64757aef0b60b7fb8e17d3f568f7600e253b36887",
+      "testId": "69df58fec954579011191e6b19f24331e6bed261fbc863efd90619a226df1844",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Navigation.RemoteGoToPageNumberTests.RemotePageNumbersRetainZeroBasedIdentity(linkIndex: 0, kind: \"GoTo\", remote: False, pageIndex: 0, fit: \"Fit\", left: null, top: null, zoom: null)",
+      "caseId": "ebb3925937a87b58afd03bbe75b6d634273eb5675112d409d97af9f9572395cf",
+      "testId": "95312a58722fed46ec1a956b31db6a1c2a74e0e0eb8f2f48d861fad4fc1f4baf",
+      "result": "test-passed",
+      "messages": null
+    }
+  ],
+  "testAnalyzerGate": {
+    "passed": true,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "warningsAsErrors": true,
+    "scope": "Only test/harness; verified core binary reused"
+  },
+  "fullProjectCI": "Not qualified; unrelated core analyzer findings remain separate. No full-project retry.",
+  "originalFixtureCount": 2,
+  "renderCaptures": 0,
+  "viewerNavigationExecuted": false,
+  "targetFilesOpened": false,
+  "newOneImageCredit": 0,
+  "upstreamEquivalenceCredit": 0
+}

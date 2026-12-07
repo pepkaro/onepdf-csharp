@@ -1,0 +1,41 @@
+%PDF-1.7
+% Original MIT ISO-GOTOR-ZERO-BASED-PAGE-01
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 160 100] /Resources << >> /Contents 4 0 R /Annots [5 0 R 6 0 R 7 0 R] >>
+endobj
+4 0 obj
+<< /Length 25 >>
+stream
+q 0 g 12 12 12 12 re f Q
+endstream
+endobj
+5 0 obj
+<< /Type /Annot /Subtype /Link /P 3 0 R /Rect [12 48 42 68] /Border [0 0 0] /A << /S /GoTo /D [3 0 R /Fit] >> >>
+endobj
+6 0 obj
+<< /Type /Annot /Subtype /Link /P 3 0 R /Rect [54 48 84 68] /Border [0 0 0] /A << /S /GoToR /F (TARGET.pdf) /D [0 /Fit] >> >>
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /P 3 0 R /Rect [96 48 126 68] /Border [0 0 0] /A << /S /GoToR /F (TARGET.pdf) /D [2 /XYZ 35 47 1.25] >> >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000053 00000 n 
+0000000102 00000 n 
+0000000159 00000 n 
+0000000291 00000 n 
+0000000365 00000 n 
+0000000493 00000 n 
+0000000634 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+787
+%%EOF

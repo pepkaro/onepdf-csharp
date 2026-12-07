@@ -1,0 +1,17 @@
+{
+  "version": "6.21.4",
+  "files": [
+    {
+      "path": "_reader.py",
+      "sha256": "55bbb1b10a5721a7bad12954a598f6f8beaaacd138d2f771cd97e8b99a1d0514"
+    },
+    {
+      "path": "generic/_base.py",
+      "sha256": "8397982fa37b56d52bfdc1c6fc708cb86b8327f64716f0296ff532fb995d8080"
+    },
+    {
+      "path": "generic/_data_structures.py",
+      "sha256": "a2c0ee0c3bac0d584659177263e2e26e4222e5315d7e72838e9f0eb001d7c79f"
+    }
+  ]
+}

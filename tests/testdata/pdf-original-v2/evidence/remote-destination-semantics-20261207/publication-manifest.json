@@ -1,0 +1,276 @@
+{
+  "sourcePin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "scope": "Original MIT fixtures, two standalone tests and measured semantic evidence only.",
+  "files": [
+    {
+      "path": "tests/OnePdf.Tests/Navigation/RemoteGoToFileSpecificationTests.cs",
+      "bytes": 3060,
+      "sha256": "4e266794584f6beca897a9f5f14bbb510e5dea68e988c518251dfe35d89c644d",
+      "gitBlob": "9a297334df9974552ee35614c012fbb8abe59644"
+    },
+    {
+      "path": "tests/OnePdf.Tests/Navigation/RemoteGoToPageNumberTests.cs",
+      "bytes": 3250,
+      "sha256": "d7e2e4cda6f70693065657fc13e8f4ecbd51a9e2cc455c7f605095fa8047072c",
+      "gitBlob": "058fea71a0879813635030fa81ca91b7661e671d"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/07-Syntax/07.11-File-specifications/07.11.03-File-specification-dictionaries/gotor-unicode-file-name/README.md",
+      "bytes": 1782,
+      "sha256": "91b81465b248d71cc4590fbcfb039e1d87c1ca9c9617f0ea2582b0ee1c3e3399",
+      "gitBlob": "b6a8c2326df0927911a3641655086cfa56c6c218"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/07-Syntax/07.11-File-specifications/07.11.03-File-specification-dictionaries/gotor-unicode-file-name/author.py",
+      "bytes": 1619,
+      "sha256": "6c2185240d83bd55c61ce61c00cd90523e1ba91817ddf0d9774d0b9daa77cc71",
+      "gitBlob": "7719c93d3bec5f71bf46fb157f92a019b1334358"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/07-Syntax/07.11-File-specifications/07.11.03-File-specification-dictionaries/gotor-unicode-file-name/check-pdfjs.mjs",
+      "bytes": 2759,
+      "sha256": "b8d1fcb3d150c7cc985a79dacd56bf50575a49def9f85bdc2830335906a46c03",
+      "gitBlob": "0b4be7f699e35f38e0d12c8df8a76aeec4a0154c"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/07-Syntax/07.11-File-specifications/07.11.03-File-specification-dictionaries/gotor-unicode-file-name/check-pypdf.py",
+      "bytes": 1998,
+      "sha256": "c80fc2340e4db5798f6f063242fe9cf201df37dc74436d230b26e177856d392c",
+      "gitBlob": "6f1fdf0643875a25dc7ee06ca2f3fb6b27dfcf61"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/07-Syntax/07.11-File-specifications/07.11.03-File-specification-dictionaries/gotor-unicode-file-name/freeze.json",
+      "bytes": 743,
+      "sha256": "f9f88934498438d952791ee25745d68b970e6cb27657653e7e4663d2828d9a58",
+      "gitBlob": "590fb8bf18e2629c00f4b192a8fd8bd4a473f920"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/07-Syntax/07.11-File-specifications/07.11.03-File-specification-dictionaries/gotor-unicode-file-name/oracle.json",
+      "bytes": 682,
+      "sha256": "9e27b0453a22a2166f9bf076bf5a5f6f59ce8ad01585dcdf4ae03d4acd39a78e",
+      "gitBlob": "28df59f99382a1be2fdda73ab2a3238febdd93e8"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/07-Syntax/07.11-File-specifications/07.11.03-File-specification-dictionaries/gotor-unicode-file-name/original.pdf",
+      "bytes": 1157,
+      "sha256": "f2be9d269c5b368ea52ba15ec8ddbc3ee9a1af22543202acb724e882d96c8e85",
+      "gitBlob": "d00879b1c22283bb9f1ba48d27410b7a7c9f6b5a"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/07-Syntax/07.11-File-specifications/07.11.03-File-specification-dictionaries/gotor-unicode-file-name/pdfjs-receipt.json",
+      "bytes": 516,
+      "sha256": "29b1787c48cb7c93a360993daf323ae830c5891c0d8e8916869d7bd7e9b42cb0",
+      "gitBlob": "70221607de76fc17d8a2c52f5b59be7be3933722"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/07-Syntax/07.11-File-specifications/07.11.03-File-specification-dictionaries/gotor-unicode-file-name/pdfjs.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/07-Syntax/07.11-File-specifications/07.11.03-File-specification-dictionaries/gotor-unicode-file-name/pdfjs.stdout",
+      "bytes": 516,
+      "sha256": "29b1787c48cb7c93a360993daf323ae830c5891c0d8e8916869d7bd7e9b42cb0",
+      "gitBlob": "70221607de76fc17d8a2c52f5b59be7be3933722"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/07-Syntax/07.11-File-specifications/07.11.03-File-specification-dictionaries/gotor-unicode-file-name/pypdf-receipt.json",
+      "bytes": 458,
+      "sha256": "9725d4fb3ded928dec2842bfe9931c78b68686a126592bb64616a0888e26650c",
+      "gitBlob": "f797d88871f08bf668b97aa4226b2bb73d1fbd97"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/07-Syntax/07.11-File-specifications/07.11.03-File-specification-dictionaries/gotor-unicode-file-name/pypdf.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/07-Syntax/07.11-File-specifications/07.11.03-File-specification-dictionaries/gotor-unicode-file-name/pypdf.stdout",
+      "bytes": 458,
+      "sha256": "9725d4fb3ded928dec2842bfe9931c78b68686a126592bb64616a0888e26650c",
+      "gitBlob": "f797d88871f08bf668b97aa4226b2bb73d1fbd97"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.06-Actions/12.06.04-Action-types/12.06.04.03-Remote-go-to-actions/zero-based-page-index/README.md",
+      "bytes": 1623,
+      "sha256": "b0c69a7ccc16a3ffe90f3ff915bd32218af4c30557a019fad16cde6040de5734",
+      "gitBlob": "bc143bacbd05b62fd3a0b7b58b484d76d3466be5"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.06-Actions/12.06.04-Action-types/12.06.04.03-Remote-go-to-actions/zero-based-page-index/author.py",
+      "bytes": 1502,
+      "sha256": "592d741a48603f675568c488abfa928a3e59ff6eca034da0d7c40dd2a0779c0c",
+      "gitBlob": "449f575404b96376f0990e9c43f6591913b55bae"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.06-Actions/12.06.04-Action-types/12.06.04.03-Remote-go-to-actions/zero-based-page-index/check-pdfjs.mjs",
+      "bytes": 2759,
+      "sha256": "b8d1fcb3d150c7cc985a79dacd56bf50575a49def9f85bdc2830335906a46c03",
+      "gitBlob": "0b4be7f699e35f38e0d12c8df8a76aeec4a0154c"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.06-Actions/12.06.04-Action-types/12.06.04.03-Remote-go-to-actions/zero-based-page-index/check-pypdf.py",
+      "bytes": 1998,
+      "sha256": "c80fc2340e4db5798f6f063242fe9cf201df37dc74436d230b26e177856d392c",
+      "gitBlob": "6f1fdf0643875a25dc7ee06ca2f3fb6b27dfcf61"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.06-Actions/12.06.04-Action-types/12.06.04.03-Remote-go-to-actions/zero-based-page-index/freeze.json",
+      "bytes": 733,
+      "sha256": "770da6a9b7cee9e47176fd9d21b64278d98f9cc00ff0f690a4217bd18675a22f",
+      "gitBlob": "67661c57d2589a331fdc03a75f4899f8829fca23"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.06-Actions/12.06.04-Action-types/12.06.04.03-Remote-go-to-actions/zero-based-page-index/oracle.json",
+      "bytes": 960,
+      "sha256": "a5ea5fc6558e40647d66a7256c692e56834d7415a773a2b0caf7d99acf2a7645",
+      "gitBlob": "9e0a1c7fa4cacc0ac9747f6000c20e3399472dd5"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.06-Actions/12.06.04-Action-types/12.06.04.03-Remote-go-to-actions/zero-based-page-index/original.pdf",
+      "bytes": 1010,
+      "sha256": "4976947d902a0002146f6780eeec47940566d8ef5c183de7ecee58be241785b3",
+      "gitBlob": "6a1ae2947a559892cd9d9d7dd1eb37abb304eb60"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.06-Actions/12.06.04-Action-types/12.06.04.03-Remote-go-to-actions/zero-based-page-index/pdfjs-receipt.json",
+      "bytes": 712,
+      "sha256": "b7b1aa44bd6034e77c064f20313d841b0e6741cf4c88166a16bac57e09ccd3f4",
+      "gitBlob": "3415ed4b91839f8bc0288ec6e5818c95ac416d97"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.06-Actions/12.06.04-Action-types/12.06.04.03-Remote-go-to-actions/zero-based-page-index/pdfjs.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.06-Actions/12.06.04-Action-types/12.06.04.03-Remote-go-to-actions/zero-based-page-index/pdfjs.stdout",
+      "bytes": 712,
+      "sha256": "b7b1aa44bd6034e77c064f20313d841b0e6741cf4c88166a16bac57e09ccd3f4",
+      "gitBlob": "3415ed4b91839f8bc0288ec6e5818c95ac416d97"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.06-Actions/12.06.04-Action-types/12.06.04.03-Remote-go-to-actions/zero-based-page-index/pypdf-receipt.json",
+      "bytes": 734,
+      "sha256": "65e293ba11d881f9815ac7e6a15bd6ff06ed5d0553d9d6eb13f8e2774f01e8c8",
+      "gitBlob": "b41c848f2b11426983d9d10001ebc08bc57b4968"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.06-Actions/12.06.04-Action-types/12.06.04.03-Remote-go-to-actions/zero-based-page-index/pypdf.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.06-Actions/12.06.04-Action-types/12.06.04.03-Remote-go-to-actions/zero-based-page-index/pypdf.stdout",
+      "bytes": 734,
+      "sha256": "65e293ba11d881f9815ac7e6a15bd6ff06ed5d0553d9d6eb13f8e2774f01e8c8",
+      "gitBlob": "b41c848f2b11426983d9d10001ebc08bc57b4968"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/evidence/remote-destination-semantics-20261207/README.md",
+      "bytes": 2422,
+      "sha256": "dd91efb68137ca2c25941867226e07a116b2d474fac8ee47ca687e078258f591",
+      "gitBlob": "39c758736e01230f6624f87cd9f17e7dfa0df080"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/evidence/remote-destination-semantics-20261207/compile-receipt.json",
+      "bytes": 1831,
+      "sha256": "c5bb83cf82cb6ad84313a9ea2db843b630953f07f463e10729d9c7f2f56733bd",
+      "gitBlob": "e353c525a82d3f67bbfa0ac78d5e0f241f012700"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/evidence/remote-destination-semantics-20261207/compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/evidence/remote-destination-semantics-20261207/compile.stdout",
+      "bytes": 161,
+      "sha256": "d7365aa1f02f51ec2cb9e170412c763151f4309e83c830e5f6d4ad34f2cf29c5",
+      "gitBlob": "7f0e31f4563e23b63da3b3d887f3b1a7ac7abdf3"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/evidence/remote-destination-semantics-20261207/discovery.json",
+      "bytes": 3603,
+      "sha256": "4c95308c9995c7c89367bdf2c1c227843827298586adf469f28800143f4af546",
+      "gitBlob": "180a688531b6287957c39d2a8fece7fb6f7d2234"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/evidence/remote-destination-semantics-20261207/execution-receipt.json",
+      "bytes": 3843,
+      "sha256": "30412a045438016802d1d25592d7df6cd77610e4a653a4f0ab1d74638691621a",
+      "gitBlob": "592e352d4f88cf293d59e81d19c4d0a76a7b2824"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/evidence/remote-destination-semantics-20261207/execution.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/evidence/remote-destination-semantics-20261207/execution.stdout",
+      "bytes": 38609,
+      "sha256": "25a5e345222d7b947ab14d5e24ec78799f6b3c96849722c0a5077524482f1bfc",
+      "gitBlob": "2290a9b709cd9845c4109c4fed2795b435aa74e3"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/evidence/remote-destination-semantics-20261207/negative-control-verification.json",
+      "bytes": 410,
+      "sha256": "9164aa4aab3c4cf84d232a5665e646af962a7770265bc8c7e7ffecde76fb52fc",
+      "gitBlob": "4a7417fab2d317effbc4d7accf71cdb710ff5626"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/evidence/remote-destination-semantics-20261207/pypdf-runtime.json",
+      "bytes": 438,
+      "sha256": "ef998359bf4cb92e82e89125fffa765d2ff3c696eba4012aeab58477205378bf",
+      "gitBlob": "a93d674d04136001458355fe17d8547746db6271"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/evidence/remote-destination-semantics-20261207/reference-package-lock.json",
+      "bytes": 8647,
+      "sha256": "3d6915556bd634cb0e52e91deb26a9fe499503fd5773c176c31209584ff5730c",
+      "gitBlob": "ec709a575d0bb8fd98e75588be8206d7e9ded8d4"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/evidence/remote-destination-semantics-20261207/reference-runtime.json",
+      "bytes": 358,
+      "sha256": "8a6e45d53919656cb7fa31e3c7c28b7419730b375ad54076b3c31701ab03d7e0",
+      "gitBlob": "db3cd93a1c942a58f2f910a85c2a8a310a3dade6"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/evidence/remote-destination-semantics-20261207/run-focused.py",
+      "bytes": 2916,
+      "sha256": "83b6a0806778a3bc094857cd771b695a067f1777201045dc6d2fd7cb368ed0d0",
+      "gitBlob": "a4daff0d1d540afd3b7e7bf9522261a49aeee8e2"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/evidence/remote-destination-semantics-20261207/sdk-restoration.json",
+      "bytes": 375,
+      "sha256": "61077df6c1b055b4e2bd3e9dea0ee33995841d884abc0dc6b2c20c08c3a4aa48",
+      "gitBlob": "dc82767debacde357c3477f03bd68db74532c0ec"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/evidence/remote-destination-semantics-20261207/source-audit.json",
+      "bytes": 2405,
+      "sha256": "84e8e936273da9b5d64f8c6ecd0ac010e3ccaead6c79bae8410837e773b25dad",
+      "gitBlob": "3c59fea50a07c690ab69a65aa74b45400f3a9818"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/evidence/remote-destination-semantics-20261207/source-replay.zip",
+      "bytes": 27751,
+      "sha256": "85ee3430d9f9bf442a03e2606f84cb1b21386f41d378a49afe9aee8ac0f25926",
+      "gitBlob": "dd7c4d806ac2963acebea50acfcef192e9b55f50"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/evidence/remote-destination-semantics-20261207/test.rsp",
+      "bytes": 25178,
+      "sha256": "034701b338848b1ff1cba76208fb61c204bd0e17af561dc8be55d1a0c744c765",
+      "gitBlob": "b659e8fdc8f9a2cb81513206742aa65db4255115"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ISO-GOTOR-ZERO-BASED-PAGE-01",
+  "license": "MIT",
+  "stage": "Frozen unexecuted draft",
+  "clause": "ISO 32000-1:2008 12.6.4.3 Table200 and12.3.2.2",
+  "expected": [
+    {
+      "linkIndex": 0,
+      "action": "GoTo",
+      "remote": false,
+      "pageIndex": 0,
+      "fit": "Fit",
+      "left": null,
+      "top": null,
+      "zoom": null,
+      "pagePresent": true,
+      "fileName": null
+    },
+    {
+      "linkIndex": 1,
+      "action": "GoToR",
+      "remote": true,
+      "pageIndex": 0,
+      "fit": "Fit",
+      "left": null,
+      "top": null,
+      "zoom": null,
+      "pagePresent": false,
+      "fileName": "TARGET.pdf"
+    },
+    {
+      "linkIndex": 2,
+      "action": "GoToR",
+      "remote": true,
+      "pageIndex": 2,
+      "fit": "XYZ",
+      "left": 35,
+      "top": 47,
+      "zoom": 1.25,
+      "pagePresent": false,
+      "fileName": "TARGET.pdf"
+    }
+  ],
+  "actualViewerNavigation": false,
+  "remoteFileOpened": false
+}

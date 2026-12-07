@@ -1,0 +1,25 @@
+{
+  "id": "ISO-GOTOR-ZERO-BASED-PAGE-01",
+  "stage": "Frozen original only; no parser, reference, compiler, analyzer, product or CI execution.",
+  "license": "MIT",
+  "pdfBytes": 1010,
+  "pdfSha256": "4976947d902a0002146f6780eeec47940566d8ef5c183de7ecee58be241785b3",
+  "sourceBytes": 3250,
+  "sourceSha256": "d7e2e4cda6f70693065657fc13e8f4ecbd51a9e2cc455c7f605095fa8047072c",
+  "oracleSha256": "a5ea5fc6558e40647d66a7256c692e56834d7415a773a2b0caf7d99acf2a7645",
+  "authorSha256": "592d741a48603f675568c488abfa928a3e59ff6eca034da0d7c40dd2a0779c0c",
+  "expectedRows": 3,
+  "objectCount": 7,
+  "xrefOffsets": [
+    53,
+    102,
+    159,
+    291,
+    365,
+    493,
+    634
+  ],
+  "startxref": 787,
+  "streamLength": 25,
+  "credit": 0
+}

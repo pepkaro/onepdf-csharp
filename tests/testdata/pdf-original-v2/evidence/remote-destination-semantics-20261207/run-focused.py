@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: MIT
+from pathlib import Path
+import json,subprocess,os,hashlib
+p=Path(__file__).resolve().parent;base=[str(p/'dotnet/dotnet'),str(p/'out/OnePdf.RemoteFocusedTests.dll')]
+env=os.environ.copy();env.update(DOTNET_CLI_HOME=str(p/'cli'),TMPDIR=str(p),DOTNET_CLI_TELEMETRY_OPTOUT='1')
+r=subprocess.run(base+['-list','full/json','-preEnumerateTheories','-noLogo','-noColor'],cwd=p,env=env,capture_output=True,text=True);(p/'discovery.stdout').write_text(r.stdout);(p/'discovery.stderr').write_text(r.stderr);assert r.returncode==0
+rows=next(json.loads(x) for x in r.stdout.splitlines() if x.startswith('['));assert len(rows)==len({x['ID'] for x in rows})==6;(p/'discovery.json').write_text(json.dumps(rows,indent=2)+'\n')
+cmd=base+['-preEnumerateTheories','-automated','async','-noLogo','-noColor'];r=subprocess.run(cmd,cwd=p,env=env,capture_output=True,text=True);(p/'execution.stdout').write_text(r.stdout);(p/'execution.stderr').write_text(r.stderr)
+events=[json.loads(x) for x in r.stdout.splitlines() if x.startswith('{')];pins=[x for x in events if x.get('kind')=='loaded-runtime-pin'];assert len(pins)==1 and pins[0]['sha256']=='6b19d8ae41b6af94ee063590ee51aa8daa54838c3a66ac85a29a2d28f274b945'
+ends=[x for x in events if x.get('$type') in ['test-passed','test-failed','test-skipped','test-not-run']];starts={x['TestUniqueID']:x for x in events if x.get('$type')=='test-starting'}
+assert len(ends)==len({x['TestUniqueID'] for x in ends})==6 and {x['TestCaseUniqueID'] for x in ends}=={x['ID'] for x in rows}
+compile=json.loads((p/'compile-receipt.json').read_text());assert compile['exitCode']==0 and len(compile['analyzers'])==5;assert not any(s in ((p/'compile.stdout').read_text()+(p/'compile.stderr').read_text()).lower() for s in ['warning ','error '])
+summary={'id':'GOTOR-SEMANTIC-TWO-ORIGINALS-01','onePdfPin':'d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8','command':cmd,'uniqueRows':6,'actualExecutions':6,'invocations':1,'passed':sum(x['$type']=='test-passed' for x in ends),'failed':sum(x['$type']=='test-failed' for x in ends),'skipped':sum(x['$type']=='test-skipped' for x in ends),'exitCode':r.returncode,'loadedOnePdf':pins[0],'rows':[{'name':starts[x['TestUniqueID']]['TestDisplayName'],'caseId':x['TestCaseUniqueID'],'testId':x['TestUniqueID'],'result':x['$type'],'messages':x.get('Messages')} for x in ends],'testAnalyzerGate':{'passed':True,'analyzers':5,'diagnostics':0,'warningsAsErrors':True,'scope':'Only test/harness; verified core binary reused'},'fullProjectCI':'Not qualified; unrelated core analyzer findings remain separate. No full-project retry.','originalFixtureCount':2,'renderCaptures':0,'viewerNavigationExecuted':False,'targetFilesOpened':False,'newOneImageCredit':0,'upstreamEquivalenceCredit':0}
+(p/'execution-receipt.json').write_text(json.dumps(summary,indent=2)+'\n');print(json.dumps(summary,indent=2));assert r.returncode==0 and summary['passed']==6

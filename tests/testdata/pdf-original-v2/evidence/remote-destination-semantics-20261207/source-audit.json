@@ -1,0 +1,68 @@
+{
+  "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "mainUnchanged": true,
+  "inspectedSources": [
+    {
+      "path": "src/OnePdf/Model/PdfDestination.cs",
+      "blob": "a54d247ee1987719562377368287794bd8f5cd4c",
+      "sha256": "da2751f0c08a4506c4fe4b40e3933f5903e1375c3b3192ecca3b2afc5a342385"
+    },
+    {
+      "path": "tests/OnePdf.Tests/DocumentModelGeneratedTests.cs",
+      "blob": "bfe5316cc398f69a25998bbb59b1c74749cfa6a5",
+      "sha256": "b51b004dbd8b876632b4407ee3dda125f3891ff60e78513d1d8333cb67f6e533"
+    },
+    {
+      "path": "tests/OnePdf.Tests/DocumentModelStructureTests.cs",
+      "blob": "c3750fe21d62ec559543905800bb942f4fb67a62",
+      "sha256": "894dbe732c35d6ddc46626c4f9f3fae921a1f7fe50a2c5f5f971d7f96cc37f51"
+    },
+    {
+      "path": "tests/OnePdf.Tests/StructureDestinationTests.cs",
+      "blob": "f301f14a85d10c00ecd6e32e1aaca90a048963d3",
+      "sha256": "dce406a24450e206ad8387fbef5c56ec7c39efb757c6f87e4d835524ffb8171c"
+    }
+  ],
+  "referenceRouteSources": [
+    {
+      "pin": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+      "path": "src/core/catalog.js",
+      "blob": "4b64c9bb0fb1338b39fcfe2ac22c47b89fde6663",
+      "scope": "GoToR F handling and JSON remote destination fragment; public annotation metadata route."
+    },
+    {
+      "pin": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+      "path": "src/core/file_spec.js",
+      "blob": "5456ed9d3835b04608d8cc17dd31728955432dd6",
+      "scope": "UF-first lookup; stringToPDFString filename decoding."
+    }
+  ],
+  "limits": "No equivalent assertions in inspected destination/model sources; no global absence claim from names, incomplete history or empty GitHub code search.",
+  "counts": {
+    "originalFixtures": 2,
+    "uniqueProductRows": 6,
+    "productExecutions": 6,
+    "productPassed": 6,
+    "pdfjsSemanticChecks": 6,
+    "pypdfSemanticChecks": 6,
+    "rendererCaptures": 0,
+    "newUpstreamCredit": 0
+  },
+  "runner": "Managed computer unavailable; no attach retry, dependency install or runtime command attempted.",
+  "ufLiteralStaticCheck": {
+    "hex": "FEFF005200E900730075006D00E9002E007000640066",
+    "expectedCodePoints": [
+      82,
+      233,
+      115,
+      117,
+      109,
+      233,
+      46,
+      112,
+      100,
+      102
+    ]
+  },
+  "runtime": "Completed measured results supersede the original unavailable-runner preflight; frozen originals/oracles remain unchanged."
+}
