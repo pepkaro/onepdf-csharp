@@ -1,0 +1,28 @@
+{
+  "null-to-zero-position": {
+    "failedNames": [
+      "case01",
+      "case03",
+      "case04",
+      "case05",
+      "case07"
+    ],
+    "failedRows": 5
+  },
+  "zero-to-null-position": {
+    "failedNames": [
+      "case02",
+      "case03",
+      "case04",
+      "case06",
+      "case08"
+    ],
+    "failedRows": 5
+  },
+  "keep-zero-zoom": {
+    "failedNames": [
+      "case02"
+    ],
+    "failedRows": 1
+  }
+}

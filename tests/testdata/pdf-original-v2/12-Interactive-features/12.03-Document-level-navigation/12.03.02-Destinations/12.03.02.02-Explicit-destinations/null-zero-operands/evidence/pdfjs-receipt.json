@@ -1,0 +1,83 @@
+{
+  "api": "PDF.js PDFDocumentProxy.getDestination / getPageIndex",
+  "pdfjs": "6.5.438",
+  "build": "0a4153349",
+  "node": "v24.22.3",
+  "pdfSha256": "0e6cf7d7f9ba735528bb0eecf328d37f7b9aad23fe195caa1a191c1dd603397f",
+  "passed": 8,
+  "rows": [
+    {
+      "name": "case01",
+      "pageIndex": 0,
+      "fit": "XYZ",
+      "rawOperands": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "name": "case02",
+      "pageIndex": 0,
+      "fit": "XYZ",
+      "rawOperands": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "case03",
+      "pageIndex": 0,
+      "fit": "XYZ",
+      "rawOperands": [
+        0,
+        null,
+        1.25
+      ]
+    },
+    {
+      "name": "case04",
+      "pageIndex": 0,
+      "fit": "XYZ",
+      "rawOperands": [
+        null,
+        0,
+        1.25
+      ]
+    },
+    {
+      "name": "case05",
+      "pageIndex": 0,
+      "fit": "FitH",
+      "rawOperands": [
+        null
+      ]
+    },
+    {
+      "name": "case06",
+      "pageIndex": 0,
+      "fit": "FitH",
+      "rawOperands": [
+        0
+      ]
+    },
+    {
+      "name": "case07",
+      "pageIndex": 0,
+      "fit": "FitV",
+      "rawOperands": [
+        null
+      ]
+    },
+    {
+      "name": "case08",
+      "pageIndex": 0,
+      "fit": "FitV",
+      "rawOperands": [
+        0
+      ]
+    }
+  ],
+  "scope": "Public raw destination API only; no rendering, navigation, viewport or raster parity claim."
+}

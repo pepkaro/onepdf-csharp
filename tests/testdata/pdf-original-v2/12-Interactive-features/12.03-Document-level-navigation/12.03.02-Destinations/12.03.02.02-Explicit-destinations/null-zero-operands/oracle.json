@@ -1,0 +1,109 @@
+{
+  "id": "ISO-DESTINATION-NULL-ZERO-01",
+  "license": "MIT",
+  "frozenBeforeProduct": true,
+  "clause": "ISO 32000-1:2008 12.3.2.2 Table 151",
+  "contract": "Null coordinates retain an existing viewer coordinate; numeric zero is a real coordinate. Zero zoom has the same meaning as null zoom. This packet tests the public parsed representation, not actual viewer movement.",
+  "onePdfContract": "PdfDocument.GetNamedDestination returns nullable Left/Top and normalizes numeric zero Zoom to null.",
+  "expected": [
+    {
+      "name": "case01",
+      "pageIndex": 0,
+      "fit": "XYZ",
+      "rawOperands": [
+        null,
+        null,
+        null
+      ],
+      "left": null,
+      "top": null,
+      "zoom": null
+    },
+    {
+      "name": "case02",
+      "pageIndex": 0,
+      "fit": "XYZ",
+      "rawOperands": [
+        0,
+        0,
+        0
+      ],
+      "left": 0,
+      "top": 0,
+      "zoom": null
+    },
+    {
+      "name": "case03",
+      "pageIndex": 0,
+      "fit": "XYZ",
+      "rawOperands": [
+        0,
+        null,
+        1.25
+      ],
+      "left": 0,
+      "top": null,
+      "zoom": 1.25
+    },
+    {
+      "name": "case04",
+      "pageIndex": 0,
+      "fit": "XYZ",
+      "rawOperands": [
+        null,
+        0,
+        1.25
+      ],
+      "left": null,
+      "top": 0,
+      "zoom": 1.25
+    },
+    {
+      "name": "case05",
+      "pageIndex": 0,
+      "fit": "FitH",
+      "rawOperands": [
+        null
+      ],
+      "left": null,
+      "top": null,
+      "zoom": null
+    },
+    {
+      "name": "case06",
+      "pageIndex": 0,
+      "fit": "FitH",
+      "rawOperands": [
+        0
+      ],
+      "left": null,
+      "top": 0,
+      "zoom": null
+    },
+    {
+      "name": "case07",
+      "pageIndex": 0,
+      "fit": "FitV",
+      "rawOperands": [
+        null
+      ],
+      "left": null,
+      "top": null,
+      "zoom": null
+    },
+    {
+      "name": "case08",
+      "pageIndex": 0,
+      "fit": "FitV",
+      "rawOperands": [
+        0
+      ],
+      "left": 0,
+      "top": null,
+      "zoom": null
+    }
+  ],
+  "renderCaptures": 0,
+  "renderParityClaim": false,
+  "upstreamMapping": null
+}

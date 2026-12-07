@@ -1,0 +1,105 @@
+{
+  "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "scope": "Normal OnePdf.Tests C# source assertions only; excluded hostile/repair/security/signature files, no PDF assets inspected",
+  "files": [
+    {
+      "file": "tests/OnePdf.Tests/DocumentModelGeneratedTests.cs",
+      "sha256": "b51b004dbd8b876632b4407ee3dda125f3891ff60e78513d1d8333cb67f6e533",
+      "hits": [
+        {
+          "line": 210,
+          "text": "                Assert.Equal(\"page 0 XYZ\", $\"page {actual[i].Destination!.PageIndex} {actual[i].Destination!.FitType}\");"
+        }
+      ]
+    },
+    {
+      "file": "tests/OnePdf.Tests/DocumentModelStructureTests.cs",
+      "sha256": "894dbe732c35d6ddc46626c4f9f3fae921a1f7fe50a2c5f5f971d7f96cc37f51",
+      "hits": [
+        {
+          "line": 163,
+          "text": "                b.Obj(14, \"<< /old [3 0 R /FitH 700] >>\");"
+        },
+        {
+          "line": 164,
+          "text": "                b.Obj(15, \"<< /Names [(nm) << /D [4 0 R /XYZ 1 2 null] >>] >>\");"
+        },
+        {
+          "line": 181,
+          "text": "        Assert.Equal((1, \"XYZ\", 1.0, 2.0, null), (named.PageIndex, named.FitType, named.Left, named.Top, named.Zoom));"
+        },
+        {
+          "line": 184,
+          "text": "        Assert.Null(doc.GetNamedDestination(\"missing\"));"
+        }
+      ]
+    },
+    {
+      "file": "tests/OnePdf.Tests/Extraction/GoldenTests.cs",
+      "sha256": "2fecadfa6bafd2a1d0fea843a7329994e26dec5855ecd6e074d3e6cd26cab9ad",
+      "hits": [
+        {
+          "line": 154,
+          "text": "        PdfTextGlyph a1 = Syn.Glyph(\"a\", 50, 700) with { ActualTextSpan = 1, ActualText = \"XYZ\" };"
+        }
+      ]
+    },
+    {
+      "file": "tests/OnePdf.Tests/Pages/PageEditTests.cs",
+      "sha256": "d46a177ca812b636b20b2df6199b9130f047f7c6693ed9aae10ee91e1753e1e5",
+      "hits": [
+        {
+          "line": 48,
+          "text": "        Assert.Equal(2, BookFixture.Target(again.GetNamedDestination(\"An3\")));"
+        },
+        {
+          "line": 90,
+          "text": "        Assert.Equal(1, BookFixture.Target(again.GetNamedDestination(\"Zebran2\")));"
+        }
+      ]
+    },
+    {
+      "file": "tests/OnePdf.Tests/Pages/PageImportTests.cs",
+      "sha256": "97afc28ee5c013bf030fcdd61091457d46badf842a755bb370abb81da4b2049f",
+      "hits": [
+        {
+          "line": 37,
+          "text": "        Assert.Equal(1, BookFixture.Target(again.GetNamedDestination(\"An2\")));"
+        },
+        {
+          "line": 101,
+          "text": "        Assert.Equal(6, BookFixture.Target(again.GetNamedDestination(\"Bn2\")));"
+        },
+        {
+          "line": 102,
+          "text": "        Assert.Equal(1, BookFixture.Target(again.GetNamedDestination(\"An1\")));"
+        }
+      ]
+    },
+    {
+      "file": "tests/OnePdf.Tests/PdfA/PdfATests.cs",
+      "sha256": "0ce38f02dd632fb00604e38d2614a59064aeecd59e44eff612efcabf4fd363e8",
+      "hits": [
+        {
+          "line": 419,
+          "text": "        Assert.Equal(\"XYZ \", Encoding.ASCII.GetString(p, 20, 4));"
+        }
+      ]
+    },
+    {
+      "file": "tests/OnePdf.Tests/StructureDestinationTests.cs",
+      "sha256": "dce406a24450e206ad8387fbef5c56ec7c39efb757c6f87e4d835524ffb8171c",
+      "hits": [
+        {
+          "line": 32,
+          "text": "        b.Obj(20, Link(\"/A << /S /GoTo /SD [10 0 R /XYZ 5 6 0] >>\"));"
+        },
+        {
+          "line": 66,
+          "text": "        Assert.Equal(\"XYZ\", links[0].Destination!.FitType);"
+        }
+      ]
+    }
+  ],
+  "boundedFinding": "Existing source asserts positive XYZ left/top with null zoom, positive FitH top, and page targets; no assertion in this searched scope contrasts null and coordinate zero or validates zero zoom normalization. Mixed cycle fixture source is not used as a new ordinary fixture."
+}

@@ -1,0 +1,65 @@
+{
+  "api": "pypdf PdfReader.named_destinations / get_destination_page_number",
+  "version": "6.21.4",
+  "pdfSha256": "0e6cf7d7f9ba735528bb0eecf328d37f7b9aad23fe195caa1a191c1dd603397f",
+  "passed": 8,
+  "rows": [
+    {
+      "name": "case01",
+      "fit": "XYZ",
+      "left": null,
+      "top": null,
+      "rawZoom": null
+    },
+    {
+      "name": "case02",
+      "fit": "XYZ",
+      "left": 0.0,
+      "top": 0.0,
+      "rawZoom": 0.0
+    },
+    {
+      "name": "case03",
+      "fit": "XYZ",
+      "left": 0.0,
+      "top": null,
+      "rawZoom": 1.25
+    },
+    {
+      "name": "case04",
+      "fit": "XYZ",
+      "left": null,
+      "top": 0.0,
+      "rawZoom": 1.25
+    },
+    {
+      "name": "case05",
+      "fit": "FitH",
+      "left": null,
+      "top": null,
+      "rawZoom": null
+    },
+    {
+      "name": "case06",
+      "fit": "FitH",
+      "left": null,
+      "top": 0.0,
+      "rawZoom": null
+    },
+    {
+      "name": "case07",
+      "fit": "FitV",
+      "left": null,
+      "top": null,
+      "rawZoom": null
+    },
+    {
+      "name": "case08",
+      "fit": "FitV",
+      "left": 0.0,
+      "top": null,
+      "rawZoom": null
+    }
+  ],
+  "scope": "Independent raw semantic API check; pypdf preserves raw zoom zero, while the OnePDF contract normalizes it. No pixel or viewer-state equivalence."
+}

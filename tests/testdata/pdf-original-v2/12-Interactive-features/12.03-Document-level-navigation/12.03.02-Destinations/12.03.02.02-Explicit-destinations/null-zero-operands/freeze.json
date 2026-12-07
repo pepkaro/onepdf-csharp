@@ -1,0 +1,19 @@
+{
+  "id": "ISO-DESTINATION-NULL-ZERO-01",
+  "license": "MIT",
+  "pdfBytes": 803,
+  "pdfSha256": "0e6cf7d7f9ba735528bb0eecf328d37f7b9aad23fe195caa1a191c1dd603397f",
+  "oracleSha256": "b1c049cfd40db6af7a599f6aa7a54c41b030afe0978e80a298e14d444cb0a830",
+  "sourceSha256": "80726e6902df039ea4b0493dc44e5bbe16f9ed2114a6f7de91bca582914a67a5",
+  "xrefOffsets": [
+    45,
+    120,
+    177,
+    281,
+    351
+  ],
+  "startxref": 620,
+  "expectedUniqueRows": 8,
+  "stage": "Frozen original and oracle, no product or reference result yet",
+  "authorship": "Wholly original page, vector marker, named destination arrays, and literal nullable-value oracle; no upstream/private/borrowed PDF or font assets."
+}

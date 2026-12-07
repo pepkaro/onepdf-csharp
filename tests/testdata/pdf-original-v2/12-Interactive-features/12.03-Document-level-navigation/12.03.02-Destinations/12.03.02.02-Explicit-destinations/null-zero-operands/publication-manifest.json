@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "tests/OnePdf.Tests/Navigation/DestinationNullZeroTests.cs",
+      "bytes": 2833,
+      "sha256": "80726e6902df039ea4b0493dc44e5bbe16f9ed2114a6f7de91bca582914a67a5",
+      "gitBlob": "22042a30fa857b3c95c14182ec5f68f8ce4e87cd"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/original.pdf",
+      "bytes": 803,
+      "sha256": "0e6cf7d7f9ba735528bb0eecf328d37f7b9aad23fe195caa1a191c1dd603397f",
+      "gitBlob": "961ddac293cbd7c2406766f0637ada125df18b0b"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/oracle.json",
+      "bytes": 2133,
+      "sha256": "b1c049cfd40db6af7a599f6aa7a54c41b030afe0978e80a298e14d444cb0a830",
+      "gitBlob": "8146da3266168bd4670d4356190d1ca3d16cea85"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/negative-controls.json",
+      "bytes": 415,
+      "sha256": "9e100fa60a33628422867bf59df68b87ba32840d4a32ed38ad93bb239c606349",
+      "gitBlob": "3bae2a5f0b81649a7b7d69863cc41e46de786769"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/freeze.json",
+      "bytes": 694,
+      "sha256": "68db7dff8e38435b8ffb3ca516ba6dfbbb9f42124a2e034e83ce4f5e9e275840",
+      "gitBlob": "56c2df6cde67dd01e14454967ef714f8a5714f2b"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/author.py",
+      "bytes": 5360,
+      "sha256": "588ffa7f886da342743d0216d0520fb0f8476cc4ce78542d7077b265ce0fe8b9",
+      "gitBlob": "cb14bb0ae07d915134ea4527aa7c54cac44b6e31"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/evidence/source-audit.json",
+      "bytes": 3834,
+      "sha256": "fa75a784e5333f0fd61787f3f453f040c19cc28013a33e9fd72738cc63e06241",
+      "gitBlob": "478e0b526dbd0b7bca6eda9d58df6d62b4b398d4"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/evidence/compile-receipt.json",
+      "bytes": 1609,
+      "sha256": "11c5ea5cd80dbc972d76ea1fcdd4396a5a6e2011aaafe90b83a1bc60a1cecff7",
+      "gitBlob": "853db5de4994b04999ef231512dbfb2b82f6036a"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/evidence/compile.stdout",
+      "bytes": 161,
+      "sha256": "d7365aa1f02f51ec2cb9e170412c763151f4309e83c830e5f6d4ad34f2cf29c5",
+      "gitBlob": "7f0e31f4563e23b63da3b3d887f3b1a7ac7abdf3"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/evidence/compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/evidence/execution-receipt.json",
+      "bytes": 5076,
+      "sha256": "f7d99f7fd3f9df73c8c8acb43f0d44a001f2c7912d2dac4b67a20d1f34cfab09",
+      "gitBlob": "b1fb49afa5bf04fa3b1e63bae11a9b90422bc229"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/evidence/execution.stdout",
+      "bytes": 46116,
+      "sha256": "5b6a5658f81844d6535291162bb167b514d23a15870513f2cf9d3f35f5907ac1",
+      "gitBlob": "c28efaecd7fae4ce97631f54fc60eae4380cb7ce"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/evidence/execution.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/evidence/discovery.json",
+      "bytes": 4829,
+      "sha256": "77c13db2ba3b2aacbceca4f1cc741209dca3ae90b8b49a50228a0aea6e4bb852",
+      "gitBlob": "1b8cbc9a661ba64fde53daf485ba6bd46505e2be"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/evidence/pdfjs-receipt.json",
+      "bytes": 1436,
+      "sha256": "6ca444e2efb4a066a10d36aeaeabb7f8685fea20f5ed02fab4fe0ab80dba0b30",
+      "gitBlob": "4e7acb82de1f4e52b890267cb9568e70bc5e4db8"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/evidence/pypdf-receipt.json",
+      "bytes": 1318,
+      "sha256": "12d337744b55ac85375d9a6b0d43d2d858c88bb24630d13d74471db372f2f903",
+      "gitBlob": "efc9e02a5c05776d9a04f865997809fa23637952"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/evidence/check-pdfjs.mjs",
+      "bytes": 1854,
+      "sha256": "bfce14cbef6630f22b588de23b57dc12a80f253fada241826137c01b5e010907",
+      "gitBlob": "2a41f7a138d3172f7aac79f84087e70a06bb110f"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/evidence/check-pypdf.py",
+      "bytes": 1484,
+      "sha256": "b2073b5b00cc7bb8e261a851492ea744fc461d6b3c0c96fbaadcf6efa8414754",
+      "gitBlob": "ffdfaaff2cec93d850f1e3acbd5858b13cf5b1e5"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/evidence/source-replay.zip",
+      "bytes": 19091,
+      "sha256": "ffa1ab4f86a6bc64a4e01d24bccd4a88d78f96f359a4c6bedcfba31d519d738c",
+      "gitBlob": "42795dbb30e6f348797f033e800978a036e7236b"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/provenance.json",
+      "bytes": 2347,
+      "sha256": "cad73374eaed876d0c1c0f90f8185fa28ae9957bfa33b20891f77c4f86741143",
+      "gitBlob": "4f9eaeb2be1590057ba9f2eed044bebc2baffe2d"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/12-Interactive-features/12.03-Document-level-navigation/12.03.02-Destinations/12.03.02.02-Explicit-destinations/null-zero-operands/README.md",
+      "bytes": 3023,
+      "sha256": "b00330d1a793c9e2f79445dba273e3da50c237f410ad175d2b04ce55784811ea",
+      "gitBlob": "de7b93b2d13a6fdae87194a582ca4282e96660ae"
+    }
+  ],
+  "scope": "Tests/original semantic fixture/evidence only; no runtime binaries or production changes."
+}
