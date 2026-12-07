@@ -1,0 +1,16 @@
+{
+  "exitCode": 1,
+  "command": [
+    "/tmp/onepdf-actualtext-iclhb3yq/dotnet/dotnet",
+    "exec",
+    "/tmp/onepdf-actualtext-iclhb3yq/dotnet/sdk/10.0.403/Roslyn/bincore/csc.dll",
+    "/noconfig",
+    "@/tmp/onepdf-issue9-asoub6gf/candidate-core.strict.rsp"
+  ],
+  "diagnostics": [
+    "source/src/OnePdf/PdfUA/PdfUAChecker.cs(235,116): error CA1305: The behavior of 'int.ToString()' could vary based on the current user's locale settings. Replace this call in 'PdfUAChecker.CheckCatalog(PdfDictionary, bool)' with a call to 'int.ToString(IFormatProvider)'. (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1305)",
+    "source/src/OnePdf/PdfUA/PdfUAChecker.cs(239,126): error CA1305: The behavior of 'int.ToString()' could vary based on the current user's locale settings. Replace this call in 'PdfUAChecker.CheckCatalog(PdfDictionary, bool)' with a call to 'int.ToString(IFormatProvider)'. (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1305)",
+    "source/src/OnePdf/PdfA/PdfAChecker.cs(1958,116): error CA1305: The behavior of 'int.ToString()' could vary based on the current user's locale settings. Replace this call in 'PdfAChecker.CheckXmp(PdfStream)' with a call to 'int.ToString(IFormatProvider)'. (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1305)"
+  ],
+  "scope": "Whole source strict direct compiler, separate from normal MSBuild CI; existing CA1305 not suppressed"
+}

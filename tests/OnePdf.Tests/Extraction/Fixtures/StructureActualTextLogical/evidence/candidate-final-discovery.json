@@ -1,0 +1,98 @@
+[
+  {
+    "Assembly": "/tmp/onepdf-issue9-asoub6gf/candidate/OnePdf.ActualTextFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests+Boundaries.BothLogicalRoutesHonorCancellation",
+    "ID": "bbe040ad9661dc29f8a99c2a5070bc254b851e40bd7ad9e952b33b8880eb976a",
+    "Class": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests+Boundaries",
+    "Method": "BothLogicalRoutesHonorCancellation",
+    "Explicit": false
+  },
+  {
+    "Assembly": "/tmp/onepdf-issue9-asoub6gf/candidate/OnePdf.ActualTextFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests+Boundaries.EmptyReplacementSuppressesItsDescendants",
+    "ID": "98d12a89b52082be1fa68839a2623a39e4ba0a806b4a9d2c7dec1cfc97f158a7",
+    "Class": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests+Boundaries",
+    "Method": "EmptyReplacementSuppressesItsDescendants",
+    "Explicit": false
+  },
+  {
+    "Assembly": "/tmp/onepdf-issue9-asoub6gf/candidate/OnePdf.ActualTextFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests+Boundaries.OuterReplacementIsAppliedOnce",
+    "ID": "90895f9d96734949716bb7c45954449bc17fe66226692fb45698bf06415a8af5",
+    "Class": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests+Boundaries",
+    "Method": "OuterReplacementIsAppliedOnce",
+    "Explicit": false
+  },
+  {
+    "Assembly": "/tmp/onepdf-issue9-asoub6gf/candidate/OnePdf.ActualTextFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests+Boundaries.UntaggedControlFallsBackToExistingReadingOrder",
+    "ID": "3b7437a148f50505710edf842e897ad10bf05883b6f74f63286ff565821b989b",
+    "Class": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests+Boundaries",
+    "Method": "UntaggedControlFallsBackToExistingReadingOrder",
+    "Explicit": false
+  },
+  {
+    "Assembly": "/tmp/onepdf-issue9-asoub6gf/candidate/OnePdf.ActualTextFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests.DocumentLogicalRouteHonorsStructureReplacement(positive: False)",
+    "ID": "6d7b30fc09830f4218ac93459c817a8c4505d99a9f2aba39ecbc525f5aadbccb",
+    "Class": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests",
+    "Method": "DocumentLogicalRouteHonorsStructureReplacement",
+    "Explicit": false
+  },
+  {
+    "Assembly": "/tmp/onepdf-issue9-asoub6gf/candidate/OnePdf.ActualTextFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests.DocumentLogicalRouteHonorsStructureReplacement(positive: True)",
+    "ID": "be2f372cd569d6b220fdd335d36e2387b7846ad7f60ff484e14cf34c52d9a59f",
+    "Class": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests",
+    "Method": "DocumentLogicalRouteHonorsStructureReplacement",
+    "Explicit": false
+  },
+  {
+    "Assembly": "/tmp/onepdf-issue9-asoub6gf/candidate/OnePdf.ActualTextFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests.PageLogicalRouteHonorsStructureReplacement(positive: False)",
+    "ID": "10f10dcf01bd6aee6def9ecaa01ff98da5a9969ed575a7cad6a914d28b3101fa",
+    "Class": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests",
+    "Method": "PageLogicalRouteHonorsStructureReplacement",
+    "Explicit": false
+  },
+  {
+    "Assembly": "/tmp/onepdf-issue9-asoub6gf/candidate/OnePdf.ActualTextFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests.PageLogicalRouteHonorsStructureReplacement(positive: True)",
+    "ID": "65e658a3809a8de5ffb87e0d8db5c507b53607ef8830b521270302df071f9ae9",
+    "Class": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests",
+    "Method": "PageLogicalRouteHonorsStructureReplacement",
+    "Explicit": false
+  },
+  {
+    "Assembly": "/tmp/onepdf-issue9-asoub6gf/candidate/OnePdf.ActualTextFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.GetTextCharacterizesMarkedContentRatherThanLogicalReplacement(positive: False)",
+    "ID": "1b4534eef1dafeb6cd7651a2fde84c6a9fe055b1222fb349bdeb7c77004f8525",
+    "Class": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests",
+    "Method": "GetTextCharacterizesMarkedContentRatherThanLogicalReplacement",
+    "Explicit": false
+  },
+  {
+    "Assembly": "/tmp/onepdf-issue9-asoub6gf/candidate/OnePdf.ActualTextFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.GetTextCharacterizesMarkedContentRatherThanLogicalReplacement(positive: True)",
+    "ID": "51c277bf15a1b84ff84b3af2e9a70679428aa58b344859923c6011fca8884b6e",
+    "Class": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests",
+    "Method": "GetTextCharacterizesMarkedContentRatherThanLogicalReplacement",
+    "Explicit": false
+  },
+  {
+    "Assembly": "/tmp/onepdf-issue9-asoub6gf/candidate/OnePdf.ActualTextFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.StructureReplacementMetadataIsSeparateFromBdcProperties(positive: False)",
+    "ID": "867c5da82d4538d0d111931dca4f5816bd54816a98919b587fe9ba9b5b316771",
+    "Class": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests",
+    "Method": "StructureReplacementMetadataIsSeparateFromBdcProperties",
+    "Explicit": false
+  },
+  {
+    "Assembly": "/tmp/onepdf-issue9-asoub6gf/candidate/OnePdf.ActualTextFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.StructureReplacementMetadataIsSeparateFromBdcProperties(positive: True)",
+    "ID": "c268db8773f2cfb2663b8f6498f8981a2233b210aa9ce21d4d8abb233db2e3fc",
+    "Class": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests",
+    "Method": "StructureReplacementMetadataIsSeparateFromBdcProperties",
+    "Explicit": false
+  }
+]

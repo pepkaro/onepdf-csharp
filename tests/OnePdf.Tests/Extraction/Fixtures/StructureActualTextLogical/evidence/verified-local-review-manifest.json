@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "issue": "https://github.com/pepkaro/onepdf-csharp/issues/9",
+  "baseSourcePin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "sourceFilesUnchanged": 304,
+  "newReviewFiles": [
+    {
+      "path": "src/OnePdf/Text/Extraction/PdfDocument.LogicalText.cs",
+      "bytes": 2153,
+      "sha256": "3befd042e6872314b442094bb168d18d2814d32d30127a5b2db16e66f569c83a",
+      "gitBlobSha": "a5e360091dc048e7688b07e80bce45f31fc251c5"
+    },
+    {
+      "path": "src/OnePdf/Text/Extraction/LogicalTextExtractor.cs",
+      "bytes": 6689,
+      "sha256": "9aa9930d9e2267dcb9a84e724b8503d58ac859af6a16696df82a196c55c0c017",
+      "gitBlobSha": "8b6685967696532c5a159e7157c792c62fc815c8"
+    },
+    {
+      "path": "docs/logical-text.md",
+      "bytes": 2542,
+      "sha256": "b89f3cef0fa3ab8fe59b2e034d220fbc752e53fd7083d167dd4f28cab999df4a",
+      "gitBlobSha": "26688f7e12cd95d5c9ec88460850d82229ed4804"
+    },
+    {
+      "path": "tests/OnePdf.Tests/Extraction/StructureActualTextLogicalExtractionTests.cs",
+      "bytes": 11493,
+      "sha256": "e48305bd874a5e5a5d501f7a1d58ea51a0e06065b9767a99c481e359767abe88",
+      "gitBlobSha": "281bb1fd2bdb1b59e473468ba21b6195c934aebd"
+    }
+  ],
+  "newApi": "PdfDocument.ExtractLogicalText / PdfPage.ExtractLogicalText; opt-in string-only structure replacement, existing glyph-based APIs unchanged",
+  "patch": {
+    "file": "issue9-logical-text.patch",
+    "bytes": 24305,
+    "sha256": "c1a1c9feeaaf1fef4696777b962476553658c7207226a73b208ea38e0734db7f",
+    "gitApplyCheckExit": 0
+  },
+  "redComparison": {
+    "oldCoreSha256": "6b19d8ae41b6af94ee063590ee51aa8daa54838c3a66ac85a29a2d28f274b945",
+    "rows": 4,
+    "passedControlRows": 2,
+    "failedPositiveRows": 2,
+    "route": "Existing glyph-derived page/document APIs selected by explicit ISSUE9_BASELINE adapter; not pretending old DLL already had the new API"
+  },
+  "initialCandidateGate": {
+    "uniqueRows": 8,
+    "passed": 8
+  },
+  "finalCandidateGate": {
+    "uniqueRows": 12,
+    "passed": 12,
+    "failed": 0,
+    "skipped": 0,
+    "testAnalyzers": 5,
+    "coreSha256": "c8a42e9bea102085de0a00f1ab81f8d79eedbb48280c4da9c8d987e76f11b280",
+    "testAssemblySha256": "f979a5d482b36eaf00c177f41ecf2d2782526c310b324492c5e8cabc42aaa73e"
+  },
+  "executionAccounting": {
+    "invocations": 3,
+    "totalActualExecutions": 24,
+    "redExpectedFailures": 2,
+    "passingExecutions": 22,
+    "finalUniqueRows": 12,
+    "newExactPairRows": 4,
+    "ordinaryInMemoryBoundaryFacts": 4,
+    "unchangedDraft8Rows": 4,
+    "repeatedExecutionsAreNotCoverage": true
+  },
+  "coreStrict": {
+    "passed": false,
+    "onlyExistingCA1305": 3,
+    "newFileDiagnostics": 0
+  },
+  "normalCiPassed": false,
+  "fixturesChanged": false,
+  "existingNodeGetTextSourceChanged": false,
+  "skylarkChanged": false,
+  "githubWrites": 0
+}

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "issue": "https://github.com/pepkaro/onepdf-csharp/issues/9",
+  "base": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "exactApplyCheckedPatch": {
+    "file": "issue9-logical-text.patch",
+    "bytes": 24305,
+    "sha256": "c1a1c9feeaaf1fef4696777b962476553658c7207226a73b208ea38e0734db7f",
+    "gitApplyCheckExit": 0
+  },
+  "patchFiles": [
+    {
+      "path": "src/OnePdf/Text/Extraction/PdfDocument.LogicalText.cs",
+      "bytes": 2153,
+      "sha256": "3befd042e6872314b442094bb168d18d2814d32d30127a5b2db16e66f569c83a",
+      "gitBlobSha": "a5e360091dc048e7688b07e80bce45f31fc251c5"
+    },
+    {
+      "path": "src/OnePdf/Text/Extraction/LogicalTextExtractor.cs",
+      "bytes": 6689,
+      "sha256": "9aa9930d9e2267dcb9a84e724b8503d58ac859af6a16696df82a196c55c0c017",
+      "gitBlobSha": "8b6685967696532c5a159e7157c792c62fc815c8"
+    },
+    {
+      "path": "docs/logical-text.md",
+      "bytes": 2542,
+      "sha256": "b89f3cef0fa3ab8fe59b2e034d220fbc752e53fd7083d167dd4f28cab999df4a",
+      "gitBlobSha": "26688f7e12cd95d5c9ec88460850d82229ed4804"
+    },
+    {
+      "path": "tests/OnePdf.Tests/Extraction/StructureActualTextLogicalExtractionTests.cs",
+      "bytes": 11493,
+      "sha256": "e48305bd874a5e5a5d501f7a1d58ea51a0e06065b9767a99c481e359767abe88",
+      "gitBlobSha": "281bb1fd2bdb1b59e473468ba21b6195c934aebd"
+    }
+  ],
+  "unchangedDraft8Test": {
+    "path": "tests/OnePdf.Tests/TagEditing/StructureElementActualTextPairTests.cs",
+    "sha256": "fffe9c606c2a3a4ff8ec14365e4ff49b44e271405011b9962ca070319e91ef8c"
+  },
+  "fixtures": [
+    {
+      "path": "tests/OnePdf.Tests/TagEditing/Fixtures/InlineFigureActualText/inline-figure-control.pdf",
+      "bytes": 2043,
+      "sha256": "88d269e0aeda642c1c1ca4c84ddb2f2cc5d026c74206242fd150cb60f9bc0898"
+    },
+    {
+      "path": "tests/OnePdf.Tests/TagEditing/Fixtures/InlineFigureActualText/inline-figure-positive.pdf",
+      "bytes": 2076,
+      "sha256": "eacfbca13480d4dcc600eaa5519a6fadb3229015018cab61b6271d3c9617ab48"
+    }
+  ],
+  "finalFocusedRows": 12,
+  "passed": 12,
+  "normalCiPassed": false,
+  "coreCA1305": 3,
+  "recoveryArchive": {
+    "bytes": 11387651,
+    "sha256": "2379b164ca5567bb8ab0d5fd8d921f6fab4bb32e5a498844a08bafe767fef933"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "lane": "Additive ExtractLogicalText API candidate; isolated source, not normal CI or a Skylark run",
+  "command": [
+    "/tmp/onepdf-actualtext-iclhb3yq/dotnet/dotnet",
+    "/tmp/onepdf-issue9-asoub6gf/candidate/OnePdf.ActualTextFocusedTests.dll",
+    "-preEnumerateTheories",
+    "-automated",
+    "async",
+    "-noLogo",
+    "-noColor",
+    "-class",
+    "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests",
+    "-class",
+    "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests"
+  ],
+  "exitCode": 0,
+  "uniqueRows": 8,
+  "actualExecutions": 8,
+  "testInvocations": 1,
+  "newLogicalRows": 4,
+  "unchangedDraft8Rows": 4,
+  "passed": 8,
+  "failed": 0,
+  "skipped": 0,
+  "rows": [
+    {
+      "name": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.GetTextCharacterizesMarkedContentRatherThanLogicalReplacement(positive: False)",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.GetTextCharacterizesMarkedContentRatherThanLogicalReplacement(positive: True)",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests.PageLogicalRouteHonorsStructureReplacement(positive: False)",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests.PageLogicalRouteHonorsStructureReplacement(positive: True)",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests.DocumentLogicalRouteHonorsStructureReplacement(positive: False)",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests.DocumentLogicalRouteHonorsStructureReplacement(positive: True)",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.StructureReplacementMetadataIsSeparateFromBdcProperties(positive: False)",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.StructureReplacementMetadataIsSeparateFromBdcProperties(positive: True)",
+      "result": "test-passed",
+      "messages": null
+    }
+  ],
+  "loadedOnePdf": {
+    "kind": "loaded-runtime-pin",
+    "path": "/tmp/onepdf-issue9-asoub6gf/candidate/OnePdf.dll",
+    "sha256": "c8a42e9bea102085de0a00f1ab81f8d79eedbb48280c4da9c8d987e76f11b280",
+    "version": "1.22.0+d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8.issue9-local",
+    "framework": ".NET 10.0.14"
+  },
+  "assemblyFinish": {
+    "$type": "test-assembly-finished",
+    "AssemblyUniqueID": "2b90407333907a7b3322895188025bdd89762b4eb78efac8114c55c656598397",
+    "ExecutionTime": 0.385,
+    "FinishTime": "2026-12-07T12:17:03.3408108+00:00",
+    "TestsFailed": 0,
+    "TestsNotRun": 0,
+    "TestsSkipped": 0,
+    "TestsTotal": 8
+  },
+  "logicalExpected": {
+    "positive": "UP\n\nWater runs downhill.",
+    "control": "ater runs downhill."
+  },
+  "compatibility": "Existing ExtractText and node GetText asserted unchanged on both inputs; unchanged draft8 metadata/BDC/Alt assertions also run.",
+  "testAnalyzerCompilePassed": true,
+  "coreStrictAnalyzerGatePassed": false,
+  "coreStrictKnownCA1305": 3,
+  "normalCiRun": false,
+  "skylarkChanged": false,
+  "fixtureBytesChanged": false,
+  "repositoryWrites": 0
+}

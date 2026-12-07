@@ -1,0 +1,48 @@
+{
+  "lane": "Before fix: original pinned DLL and existing glyph-derived page/document routes, using ISSUE9_BASELINE comparison adapter in the same regression source",
+  "sourcePin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "dllSha256": "6b19d8ae41b6af94ee063590ee51aa8daa54838c3a66ac85a29a2d28f274b945",
+  "testSourceSha256": "af69d3c22313d236eabfb2f5a55f2c48ee331b68f99ca51a760a1060e64570f7",
+  "command": [
+    "/tmp/onepdf-actualtext-iclhb3yq/dotnet/dotnet",
+    "/tmp/onepdf-issue9-asoub6gf/baseline/OnePdf.ActualTextFocusedTests.dll",
+    "-preEnumerateTheories",
+    "-automated",
+    "async",
+    "-noLogo",
+    "-noColor",
+    "-class",
+    "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests"
+  ],
+  "exitCode": 1,
+  "uniqueRows": 4,
+  "actualExecutions": 4,
+  "passed": 2,
+  "failed": 2,
+  "rows": [
+    {
+      "name": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests.PageLogicalRouteHonorsStructureReplacement(positive: True)",
+      "result": "test-failed",
+      "messages": [
+        "Assert.Equal() Failure: Strings differ\n           \u2193 (pos 0)\nExpected: \"UP\\n\\nWater runs downhill.\"\nActual:   \"ater runs downhill.\"\n           \u2191 (pos 0)"
+      ]
+    },
+    {
+      "name": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests.PageLogicalRouteHonorsStructureReplacement(positive: False)",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests.DocumentLogicalRouteHonorsStructureReplacement(positive: True)",
+      "result": "test-failed",
+      "messages": [
+        "Assert.Equal() Failure: Strings differ\n           \u2193 (pos 0)\nExpected: \"UP\\n\\nWater runs downhill.\"\nActual:   \"ater runs downhill.\"\n           \u2191 (pos 0)"
+      ]
+    },
+    {
+      "name": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests.DocumentLogicalRouteHonorsStructureReplacement(positive: False)",
+      "result": "test-passed",
+      "messages": null
+    }
+  ]
+}
