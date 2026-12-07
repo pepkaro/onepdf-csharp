@@ -1,0 +1,42 @@
+{
+  "scope": "Only original destination test and harness compiled; exact OnePDF 1.22 core binary reused. No full-project or core analyzer clearance.",
+  "command": [
+    "/tmp/oneimage-resume-20261207/dotnet/dotnet",
+    "exec",
+    "/tmp/oneimage-resume-20261207/dotnet/sdk/10.0.403/Roslyn/bincore/csc.dll",
+    "/noconfig",
+    "@/tmp/oneimage-resume-20261207/navigation/test.rsp"
+  ],
+  "exitCode": 0,
+  "sourceSha256": "80726e6902df039ea4b0493dc44e5bbe16f9ed2114a6f7de91bca582914a67a5",
+  "onePdfSha256": "6b19d8ae41b6af94ee063590ee51aa8daa54838c3a66ac85a29a2d28f274b945",
+  "analysisConfigurationSha256": "e12982fbdfe40ca25d782f67e9d9b094d9fa1b89ab83e0ad1b4b116a0783643a",
+  "analyzers": [
+    {
+      "file": "Microsoft.CodeAnalysis.CSharp.NetAnalyzers.dll",
+      "sha256": "8237bee387127c2666b4eee7841f0501f3f7543855fb2eab36ce65952316c774"
+    },
+    {
+      "file": "Microsoft.CodeAnalysis.NetAnalyzers.dll",
+      "sha256": "584d6dd702c0cd6cb224a534a35d1b75514d25297e22e54f077c12cd692a7611"
+    },
+    {
+      "file": "System.Text.Json.SourceGeneration.dll",
+      "sha256": "b43a11e2c5c5a8f09d53430387089c84a37442431ebbec5a63e381ce05ee7c27"
+    },
+    {
+      "file": "System.Text.RegularExpressions.Generator.dll",
+      "sha256": "fd3e72f57400296a842685b28f40b700a86b5fd98dde56b4a6cb2e351b3f3858"
+    },
+    {
+      "file": "xunit.analyzers.dll",
+      "sha256": "866342de0fb9304d29a168912a5eba2682e572276b5248b694fdf04a4388c0b1"
+    }
+  ],
+  "warningsAsErrors": true,
+  "suppressedDiagnostics": [
+    "CS1701",
+    "CS1702"
+  ],
+  "onePdfSourcePin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8"
+}

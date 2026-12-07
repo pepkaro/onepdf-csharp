@@ -1,0 +1,33 @@
+%PDF-1.7
+% Original MIT destination operands
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Names << /Dests 5 0 R >> >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 200 100] /Resources << >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 21 >>
+stream
+0 g 24 32 12 16 re f
+endstream
+endobj
+5 0 obj
+<< /Names [(case01) [3 0 R /XYZ null null null] (case02) [3 0 R /XYZ 0 0 0] (case03) [3 0 R /XYZ 0 null 1.25] (case04) [3 0 R /XYZ null 0 1.25] (case05) [3 0 R /FitH null] (case06) [3 0 R /FitH 0] (case07) [3 0 R /FitV null] (case08) [3 0 R /FitV 0]] >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000045 00000 n 
+0000000120 00000 n 
+0000000177 00000 n 
+0000000281 00000 n 
+0000000351 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+620
+%%EOF

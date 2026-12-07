@@ -1,0 +1,47 @@
+{
+  "id": "ISO-DESTINATION-NULL-ZERO-01",
+  "license": "MIT",
+  "authoring": "Wholly original page, vector marker, named destination arrays, and independently enumerated literal nullable-value oracle; no external fonts, upstream/private PDF inputs or artwork.",
+  "clause": "ISO 32000-1:2008 12.3.2.2 Table 151; ISO 32000-2:2020 12.3.2.2",
+  "normativeTextInspected": "https://hellowac.github.io/pdf-std-zh-cn/iso32000/c12/s3/",
+  "useCase": "Preserve coordinate null versus coordinate zero in XYZ/FitH/FitV parsed destinations, and zero-zoom versus positive-zoom meaning in the documented public model. No viewer-state execution.",
+  "sourcePin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "test": "tests/OnePdf.Tests/Navigation/DestinationNullZeroTests.cs",
+  "testSha256": "80726e6902df039ea4b0493dc44e5bbe16f9ed2114a6f7de91bca582914a67a5",
+  "fixtureSha256": "0e6cf7d7f9ba735528bb0eecf328d37f7b9aad23fe195caa1a191c1dd603397f",
+  "oracleSha256": "b1c049cfd40db6af7a599f6aa7a54c41b030afe0978e80a298e14d444cb0a830",
+  "onePdfBinarySha256": "6b19d8ae41b6af94ee063590ee51aa8daa54838c3a66ac85a29a2d28f274b945",
+  "qualification": {
+    "uniqueRows": 8,
+    "actualExecutions": 8,
+    "passed": 8,
+    "failed": 0,
+    "skipped": 0,
+    "testAnalyzers": 5,
+    "testAnalyzerDiagnostics": 0,
+    "warningsAsErrors": true,
+    "sdk": "10.0.403",
+    "runtime": "10.0.14",
+    "onePdf": "1.22.0+d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+    "scope": "Only test and harness analyzed; exact OnePDF core binary reused. No full-project or core analyzer clearance."
+  },
+  "independentSemanticChecks": {
+    "pypdf": "6.21.4; 8 raw destination cases pass",
+    "pdfjs": "6.5.438 build 0a4153349; 8 raw destination cases pass",
+    "representationDifference": "Independent APIs preserve raw zoom zero; OnePDF normalizes it to null, consistent with its public contract. Not a reference disagreement."
+  },
+  "renderCaptures": 0,
+  "oneImageChecks": 0,
+  "viewerNavigationChecked": false,
+  "fullProjectCIClearance": false,
+  "upstreamEquivalence": null,
+  "canonicalOrRasterCredit": 0,
+  "libraryRecoveryPacket": {
+    "bytes": 5568510,
+    "sha256": "74dcf678711476800a77b93effefc2e0bbcf7f2e176322166f9125c3d3161bb9"
+  },
+  "publicSourceReplay": {
+    "bytes": 19091,
+    "sha256": "ffa1ab4f86a6bc64a4e01d24bccd4a88d78f96f359a4c6bedcfba31d519d738c"
+  }
+}

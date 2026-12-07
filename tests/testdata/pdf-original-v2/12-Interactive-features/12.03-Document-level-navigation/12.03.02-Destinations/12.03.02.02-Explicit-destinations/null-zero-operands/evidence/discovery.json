@@ -1,0 +1,106 @@
+[
+  {
+    "Assembly": "/tmp/oneimage-resume-20261207/navigation/out/OnePdf.DestinationFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.DestinationNullZeroTests.NamedDestinationRetainsNullPositionAndZeroZoomMeaning(name: \"case01\", fit: \"XYZ\", left: null, top: null, zoom: null)",
+    "ID": "87677db2e6c811c8e41edc27b67bef13ca70e672561725b99520b26963a466bc",
+    "Class": "OnePdf.Tests.Navigation.DestinationNullZeroTests",
+    "Method": "NamedDestinationRetainsNullPositionAndZeroZoomMeaning",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "12.3.2.2"
+      ]
+    }
+  },
+  {
+    "Assembly": "/tmp/oneimage-resume-20261207/navigation/out/OnePdf.DestinationFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.DestinationNullZeroTests.NamedDestinationRetainsNullPositionAndZeroZoomMeaning(name: \"case02\", fit: \"XYZ\", left: 0, top: 0, zoom: null)",
+    "ID": "ff11c5f57190cbd23d1bb89dd94b25170a6861964ec1cbd16f805a6a87086929",
+    "Class": "OnePdf.Tests.Navigation.DestinationNullZeroTests",
+    "Method": "NamedDestinationRetainsNullPositionAndZeroZoomMeaning",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "12.3.2.2"
+      ]
+    }
+  },
+  {
+    "Assembly": "/tmp/oneimage-resume-20261207/navigation/out/OnePdf.DestinationFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.DestinationNullZeroTests.NamedDestinationRetainsNullPositionAndZeroZoomMeaning(name: \"case03\", fit: \"XYZ\", left: 0, top: null, zoom: 1.25)",
+    "ID": "af89f5fee73190b250ba73f443792b30549c56e850ca46f1585cd1d42d6e93ed",
+    "Class": "OnePdf.Tests.Navigation.DestinationNullZeroTests",
+    "Method": "NamedDestinationRetainsNullPositionAndZeroZoomMeaning",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "12.3.2.2"
+      ]
+    }
+  },
+  {
+    "Assembly": "/tmp/oneimage-resume-20261207/navigation/out/OnePdf.DestinationFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.DestinationNullZeroTests.NamedDestinationRetainsNullPositionAndZeroZoomMeaning(name: \"case04\", fit: \"XYZ\", left: null, top: 0, zoom: 1.25)",
+    "ID": "89d37c5a9d3cff944f06f8aac073342889831cac8cf63bd8ec53971d0a7bfe65",
+    "Class": "OnePdf.Tests.Navigation.DestinationNullZeroTests",
+    "Method": "NamedDestinationRetainsNullPositionAndZeroZoomMeaning",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "12.3.2.2"
+      ]
+    }
+  },
+  {
+    "Assembly": "/tmp/oneimage-resume-20261207/navigation/out/OnePdf.DestinationFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.DestinationNullZeroTests.NamedDestinationRetainsNullPositionAndZeroZoomMeaning(name: \"case05\", fit: \"FitH\", left: null, top: null, zoom: null)",
+    "ID": "86b8a19d769cd66513afe6a8e714500d15c13b42946c5a635890793e94413cd8",
+    "Class": "OnePdf.Tests.Navigation.DestinationNullZeroTests",
+    "Method": "NamedDestinationRetainsNullPositionAndZeroZoomMeaning",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "12.3.2.2"
+      ]
+    }
+  },
+  {
+    "Assembly": "/tmp/oneimage-resume-20261207/navigation/out/OnePdf.DestinationFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.DestinationNullZeroTests.NamedDestinationRetainsNullPositionAndZeroZoomMeaning(name: \"case06\", fit: \"FitH\", left: null, top: 0, zoom: null)",
+    "ID": "e4a27582f177f3fa0b586cae25d2487f4e60228153903b7f2532b08420b8d8a8",
+    "Class": "OnePdf.Tests.Navigation.DestinationNullZeroTests",
+    "Method": "NamedDestinationRetainsNullPositionAndZeroZoomMeaning",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "12.3.2.2"
+      ]
+    }
+  },
+  {
+    "Assembly": "/tmp/oneimage-resume-20261207/navigation/out/OnePdf.DestinationFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.DestinationNullZeroTests.NamedDestinationRetainsNullPositionAndZeroZoomMeaning(name: \"case07\", fit: \"FitV\", left: null, top: null, zoom: null)",
+    "ID": "98f4c0c7d6485089196c3157cf9ebee8cdce1a7fd0fadf84a6a8519d6a9eee27",
+    "Class": "OnePdf.Tests.Navigation.DestinationNullZeroTests",
+    "Method": "NamedDestinationRetainsNullPositionAndZeroZoomMeaning",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "12.3.2.2"
+      ]
+    }
+  },
+  {
+    "Assembly": "/tmp/oneimage-resume-20261207/navigation/out/OnePdf.DestinationFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.DestinationNullZeroTests.NamedDestinationRetainsNullPositionAndZeroZoomMeaning(name: \"case08\", fit: \"FitV\", left: 0, top: null, zoom: null)",
+    "ID": "b70dccc5410c55d88db21028de339f51f500a60bb27e43c7b2ab47d1c8b25449",
+    "Class": "OnePdf.Tests.Navigation.DestinationNullZeroTests",
+    "Method": "NamedDestinationRetainsNullPositionAndZeroZoomMeaning",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "12.3.2.2"
+      ]
+    }
+  }
+]
