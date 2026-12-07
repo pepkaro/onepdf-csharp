@@ -1,0 +1,48 @@
+{
+  "scope": "Only corrected draft test and focused harness compiled with analyzers; OnePDF core binary reused unchanged",
+  "onePdfSourcePin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "sdk": "10.0.403",
+  "runtime": "10.0.14",
+  "command": [
+    "/tmp/onepdf-actualtext-iclhb3yq/dotnet/dotnet",
+    "exec",
+    "/tmp/onepdf-actualtext-iclhb3yq/dotnet/sdk/10.0.403/Roslyn/bincore/csc.dll",
+    "/noconfig",
+    "@/tmp/onepdf-actualtext-analyzer-ne4avycc/test.analyzer.rsp"
+  ],
+  "exitCode": 0,
+  "warningsAsErrors": true,
+  "noWarn": [
+    "CS1701",
+    "CS1702"
+  ],
+  "targetFindingSuppressions": [],
+  "analysisConfiguration": {
+    "path": "/tmp/onepdf-actualtext-iclhb3yq/dotnet/sdk/10.0.403/Sdks/Microsoft.NET.Sdk/analyzers/build/config/analysislevel_10_recommended.globalconfig",
+    "sha256": "e12982fbdfe40ca25d782f67e9d9b094d9fa1b89ab83e0ad1b4b116a0783643a"
+  },
+  "analyzers": [
+    {
+      "path": "/tmp/onepdf-actualtext-iclhb3yq/dotnet/sdk/10.0.403/Sdks/Microsoft.NET.Sdk/analyzers/Microsoft.CodeAnalysis.NetAnalyzers.dll",
+      "sha256": "584d6dd702c0cd6cb224a534a35d1b75514d25297e22e54f077c12cd692a7611"
+    },
+    {
+      "path": "/tmp/onepdf-actualtext-iclhb3yq/dotnet/sdk/10.0.403/Sdks/Microsoft.NET.Sdk/analyzers/Microsoft.CodeAnalysis.CSharp.NetAnalyzers.dll",
+      "sha256": "8237bee387127c2666b4eee7841f0501f3f7543855fb2eab36ce65952316c774"
+    },
+    {
+      "path": "/tmp/onepdf-actualtext-iclhb3yq/packages/xunit.analyzers.2.2.0/analyzers/dotnet/cs/xunit.analyzers.dll",
+      "sha256": "866342de0fb9304d29a168912a5eba2682e572276b5248b694fdf04a4388c0b1"
+    },
+    {
+      "path": "/tmp/onepdf-actualtext-iclhb3yq/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.14/analyzers/dotnet/cs/System.Text.Json.SourceGeneration.dll",
+      "sha256": "b43a11e2c5c5a8f09d53430387089c84a37442431ebbec5a63e381ce05ee7c27"
+    },
+    {
+      "path": "/tmp/onepdf-actualtext-iclhb3yq/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.14/analyzers/dotnet/cs/System.Text.RegularExpressions.Generator.dll",
+      "sha256": "fd3e72f57400296a842685b28f40b700a86b5fd98dde56b4a6cb2e351b3f3858"
+    }
+  ],
+  "onePdfBinarySha256": "6b19d8ae41b6af94ee063590ee51aa8daa54838c3a66ac85a29a2d28f274b945",
+  "testSourceSha256": "fffe9c606c2a3a4ff8ec14365e4ff49b44e271405011b9962ca070319e91ef8c"
+}

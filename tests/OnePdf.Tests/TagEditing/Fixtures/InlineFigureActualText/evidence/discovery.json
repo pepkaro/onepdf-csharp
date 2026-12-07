@@ -1,0 +1,34 @@
+[
+  {
+    "Assembly": "/tmp/onepdf-actualtext-analyzer-ne4avycc/out/OnePdf.ActualTextFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.GetTextCharacterizesMarkedContentRatherThanLogicalReplacement(positive: False)",
+    "ID": "741e7bab45662dd975758a2b910f2643adf146a0ca047953b5a0a91fc90a6b38",
+    "Class": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests",
+    "Method": "GetTextCharacterizesMarkedContentRatherThanLogicalReplacement",
+    "Explicit": false
+  },
+  {
+    "Assembly": "/tmp/onepdf-actualtext-analyzer-ne4avycc/out/OnePdf.ActualTextFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.GetTextCharacterizesMarkedContentRatherThanLogicalReplacement(positive: True)",
+    "ID": "8982164700c44c3210a0babf74a512fcce9c09e56a6c144f8fc3302700f00452",
+    "Class": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests",
+    "Method": "GetTextCharacterizesMarkedContentRatherThanLogicalReplacement",
+    "Explicit": false
+  },
+  {
+    "Assembly": "/tmp/onepdf-actualtext-analyzer-ne4avycc/out/OnePdf.ActualTextFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.StructureReplacementMetadataIsSeparateFromBdcProperties(positive: False)",
+    "ID": "07fdf2772e33fc280a315e54b5e42804c8652d1c436601e24c23ff3a2ec62432",
+    "Class": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests",
+    "Method": "StructureReplacementMetadataIsSeparateFromBdcProperties",
+    "Explicit": false
+  },
+  {
+    "Assembly": "/tmp/onepdf-actualtext-analyzer-ne4avycc/out/OnePdf.ActualTextFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.StructureReplacementMetadataIsSeparateFromBdcProperties(positive: True)",
+    "ID": "5a764f42da0e099c3a4a784df1c4e1f536904c0241f3b151713fad93e09e54f4",
+    "Class": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests",
+    "Method": "StructureReplacementMetadataIsSeparateFromBdcProperties",
+    "Explicit": false
+  }
+]

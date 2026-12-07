@@ -1,0 +1,76 @@
+--- a/tests/OnePdf.Tests/TagEditing/StructureElementActualTextPairTests.cs
++++ b/tests/OnePdf.Tests/TagEditing/StructureElementActualTextPairTests.cs
+@@ -1,7 +1,7 @@
+ // SPDX-License-Identifier: MIT
+-// Source-only draft for OnePDF d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8.
++// Focused current-contract regression for OnePDF d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8.
+ // Exact original MIT PDF pair is embedded below with fixed length/SHA-256 checks.
+-// Source-reviewed only: not compiled, analyzed or executed in this environment.
++// Test-only analyzer corrections; fixture bytes and assertion intent are unchanged.
+ using System;
+ using System.Collections.Generic;
+ using System.Linq;
+@@ -12,6 +12,10 @@
+ 
+ public class StructureElementActualTextPairTests
+ {
++    private static readonly string[] DocumentChildRoles = ["H1", "P", "Figure"];
++    private static readonly string[] ParagraphChildRoles = ["Figure", "Span"];
++    private static readonly int[] ExpectedMcids = [0, 1, 2, 3];
++
+     [Theory]
+     [InlineData(true)]
+     [InlineData(false)]
+@@ -29,9 +33,9 @@
+         PdfStructureNode description = DescriptiveFigure(tree, heading, initial);
+         Assert.Equal("A square beside a triangle", description.Alt);
+         Assert.Null(description.GetAttribute("Layout", "Placement"));
+-        Assert.Equal(new[] { "H1", "P", "Figure" },
++        Assert.Equal(DocumentChildRoles,
+             heading.Parent!.Parent!.Children.OfType<PdfStructureNode>().Select(n => n.Type));
+-        Assert.Equal(new[] { "Figure", "Span" },
++        Assert.Equal(ParagraphChildRoles,
+             initial.Parent!.Children.OfType<PdfStructureNode>().Select(n => n.Type));
+         Assert.Equal(0, heading.PageIndex);
+         Assert.Equal(0, initial.PageIndex);
+@@ -42,9 +46,9 @@
+         {
+             Annotations = PdfAnnotationMode.None,
+             GlyphOutlines = false
+-        });
++        }, TestContext.Current.CancellationToken);
+         Assert.Equal(4, probe.Sequences);
+-        Assert.Equal(new[] { 0, 1, 2, 3 }, probe.Mcids);
++        Assert.Equal(ExpectedMcids, probe.Mcids);
+         Assert.Equal(0, probe.ActualTextProperties);
+     }
+ 
+@@ -62,22 +66,22 @@
+         PdfStructureNode description = DescriptiveFigure(tree, heading, initial);
+ 
+         // UP and W are vector paths in the described pair, not selectable glyphs.
+-        Assert.Equal(string.Empty, heading.Parent!.GetText());
+-        string paragraph = initial.Parent!.GetText();
++        Assert.Equal(string.Empty, heading.Parent!.GetText(TestContext.Current.CancellationToken));
++        string paragraph = initial.Parent!.GetText(TestContext.Current.CancellationToken);
+         Assert.Equal("ater runs downhill.", paragraph);
+         Assert.DoesNotContain(description.Alt!, paragraph, StringComparison.Ordinal);
+     }
+ 
+     private static PdfStructureNode InlineFigure(PdfStructureTree tree, string parentRole) =>
+-        Assert.Single(tree.Elements().Where(n =>
++        Assert.Single(tree.Elements(), n =>
+             n.StandardType == "Figure" && n.Parent?.StandardType == parentRole &&
+-            n.GetAttribute("Layout", "Placement") is PdfName { Value: "Inline" }));
++            n.GetAttribute("Layout", "Placement") is PdfName { Value: "Inline" });
+ 
+     private static PdfStructureNode DescriptiveFigure(
+         PdfStructureTree tree, PdfStructureNode heading, PdfStructureNode initial) =>
+-        Assert.Single(tree.Elements().Where(n =>
++        Assert.Single(tree.Elements(), n =>
+             n.StandardType == "Figure" && !ReferenceEquals(n, heading) &&
+-            !ReferenceEquals(n, initial) && !string.IsNullOrWhiteSpace(n.Alt)));
++            !ReferenceEquals(n, initial) && !string.IsNullOrWhiteSpace(n.Alt));
+ 
+     private static byte[] ExactFixture(bool positive)
+     {

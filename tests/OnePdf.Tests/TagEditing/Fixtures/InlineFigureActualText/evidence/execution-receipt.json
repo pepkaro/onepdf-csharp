@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "status": "corrected-test-analyzer-and-current-contract-pass",
+  "onePdfSourcePin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "uniqueRows": 4,
+  "actualExecutions": 4,
+  "testInvocations": 1,
+  "passed": 4,
+  "failed": 0,
+  "skipped": 0,
+  "notRun": 0,
+  "exitCode": 0,
+  "assemblyFinish": {
+    "$type": "test-assembly-finished",
+    "AssemblyUniqueID": "9b6dfc51d1d152f47ea7720e5831029945f9421756433ce4a64f06a33c66c750",
+    "ExecutionTime": 0.361,
+    "FinishTime": "2026-12-07T11:46:41.5256853+00:00",
+    "TestsFailed": 0,
+    "TestsNotRun": 0,
+    "TestsSkipped": 0,
+    "TestsTotal": 4
+  },
+  "rows": [
+    {
+      "name": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.StructureReplacementMetadataIsSeparateFromBdcProperties(positive: False)",
+      "caseId": "07fdf2772e33fc280a315e54b5e42804c8652d1c436601e24c23ff3a2ec62432",
+      "testId": "3659788329b493a3baf4c70d32fb59919f72c57e64b22d35ace2f35187a7a2f2",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.StructureReplacementMetadataIsSeparateFromBdcProperties(positive: True)",
+      "caseId": "5a764f42da0e099c3a4a784df1c4e1f536904c0241f3b151713fad93e09e54f4",
+      "testId": "837d09e199856b659475598b721ff13ca3168b709fa67f750f06888528885014",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.GetTextCharacterizesMarkedContentRatherThanLogicalReplacement(positive: False)",
+      "caseId": "741e7bab45662dd975758a2b910f2643adf146a0ca047953b5a0a91fc90a6b38",
+      "testId": "1296aa008ac3e06d456ddf2660212ae29795580123248263c420547ec56eaf54",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.GetTextCharacterizesMarkedContentRatherThanLogicalReplacement(positive: True)",
+      "caseId": "8982164700c44c3210a0babf74a512fcce9c09e56a6c144f8fc3302700f00452",
+      "testId": "65e79e957609f1ca89b162e4930bf74d1cef500a3ef0780f34d25b0214dd491a",
+      "result": "test-passed",
+      "failures": null
+    }
+  ],
+  "loadedOnePdf": {
+    "kind": "loaded-runtime-pin",
+    "path": "/tmp/onepdf-actualtext-analyzer-ne4avycc/out/OnePdf.dll",
+    "sha256": "6b19d8ae41b6af94ee063590ee51aa8daa54838c3a66ac85a29a2d28f274b945",
+    "version": "1.22.0+d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+    "framework": ".NET 10.0.14"
+  },
+  "testSource": {
+    "previousSourceSha256": "ed057b17682907b3d049e6dd484cbfb7ffb059498185dc8c9f8f35fa4457242f",
+    "newSourceSha256": "fffe9c606c2a3a4ff8ec14365e4ff49b44e271405011b9962ca070319e91ef8c",
+    "newSourceBytes": 11566,
+    "patchSha256": "6b0b45aee5ae6e07f91ba9882da8ca3d3dfacdd7542ce764b3cc37fc0447f9b3",
+    "fixtureBlocksUnchanged": true,
+    "fixtureHashes": [
+      "eacfbca13480d4dcc600eaa5519a6fadb3229015018cab61b6271d3c9617ab48",
+      "88d269e0aeda642c1c1ca4c84ddb2f2cc5d026c74206242fd150cb60f9bc0898"
+    ],
+    "futureOracleSha256": "451f144d3006b104584efe524e75789ad4a8e789c7d071be6957649a1dbb1508",
+    "productionFilesChanged": 0
+  },
+  "testAssemblySha256": "3f47151500a566189fb50501910c594e40609a298158c23cdb5f3919d297589e",
+  "testAnalyzerGate": {
+    "passed": true,
+    "analyzers": 5,
+    "configuration": "analysislevel10recommended + xUnit2.2.0",
+    "warningsAsErrors": true,
+    "diagnostics": 0,
+    "targetFindingSuppressions": []
+  },
+  "unrelatedCoreAnalyzerStatus": {
+    "unchanged": true,
+    "previousCA1305": 3,
+    "coreAnalyzerRerun": false,
+    "productionChanges": 0
+  },
+  "futureLogicalOracle": {
+    "unchanged": true,
+    "executed": false,
+    "sha256": "451f144d3006b104584efe524e75789ad4a8e789c7d071be6957649a1dbb1508"
+  },
+  "normalPipelineRan": false,
+  "renderCaptures": 0,
+  "githubWrites": 0
+}

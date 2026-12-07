@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "onePdfSourcePin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "test": {
+    "path": "tests/OnePdf.Tests/TagEditing/StructureElementActualTextPairTests.cs",
+    "bytes": 11566,
+    "sha256": "fffe9c606c2a3a4ff8ec14365e4ff49b44e271405011b9962ca070319e91ef8c"
+  },
+  "fixtures": [
+    {
+      "path": "tests/OnePdf.Tests/TagEditing/Fixtures/InlineFigureActualText/inline-figure-positive.pdf",
+      "bytes": 2076,
+      "sha256": "eacfbca13480d4dcc600eaa5519a6fadb3229015018cab61b6271d3c9617ab48"
+    },
+    {
+      "path": "tests/OnePdf.Tests/TagEditing/Fixtures/InlineFigureActualText/inline-figure-control.pdf",
+      "bytes": 2043,
+      "sha256": "88d269e0aeda642c1c1ca4c84ddb2f2cc5d026c74206242fd150cb60f9bc0898"
+    }
+  ],
+  "focusedRows": 4,
+  "passed": 4,
+  "testAnalyzers": 5,
+  "futureNarrationEnabled": false,
+  "normalCiPassed": false,
+  "productionChanges": 0,
+  "recoveryArchive": {
+    "bytes": 5875286,
+    "sha256": "99c9d3abbe6ed67441151124319c138b517b24db55944ac34538098a1a7b5f25"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/tmp/onepdf-actualtext-iclhb3yq/dotnet/dotnet",
+    "/tmp/onepdf-actualtext-analyzer-ne4avycc/out/OnePdf.ActualTextFocusedTests.dll",
+    "-preEnumerateTheories",
+    "-automated",
+    "async",
+    "-noLogo",
+    "-noColor",
+    "-class",
+    "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests"
+  ],
+  "exitCode": 0
+}

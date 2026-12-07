@@ -1,0 +1,13 @@
+{
+  "previousSourceSha256": "ed057b17682907b3d049e6dd484cbfb7ffb059498185dc8c9f8f35fa4457242f",
+  "newSourceSha256": "fffe9c606c2a3a4ff8ec14365e4ff49b44e271405011b9962ca070319e91ef8c",
+  "newSourceBytes": 11566,
+  "patchSha256": "6b0b45aee5ae6e07f91ba9882da8ca3d3dfacdd7542ce764b3cc37fc0447f9b3",
+  "fixtureBlocksUnchanged": true,
+  "fixtureHashes": [
+    "eacfbca13480d4dcc600eaa5519a6fadb3229015018cab61b6271d3c9617ab48",
+    "88d269e0aeda642c1c1ca4c84ddb2f2cc5d026c74206242fd150cb60f9bc0898"
+  ],
+  "futureOracleSha256": "451f144d3006b104584efe524e75789ad4a8e789c7d071be6957649a1dbb1508",
+  "productionFilesChanged": 0
+}
