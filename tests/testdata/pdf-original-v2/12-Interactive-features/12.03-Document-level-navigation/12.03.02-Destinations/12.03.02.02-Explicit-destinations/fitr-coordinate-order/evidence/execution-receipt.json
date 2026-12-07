@@ -1,0 +1,98 @@
+{
+  "id": "ISO-DESTINATION-FITR-TUPLE-01",
+  "onePdfSourcePin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "command": [
+    "/tmp/onepdf-fitr-qualified-ccl5vb7x/dotnet/dotnet",
+    "/tmp/onepdf-fitr-qualified-ccl5vb7x/out/OnePdf.FitRFocusedTests.dll",
+    "-preEnumerateTheories",
+    "-automated",
+    "async",
+    "-noLogo",
+    "-noColor",
+    "-class",
+    "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests"
+  ],
+  "uniqueRows": 6,
+  "actualExecutions": 6,
+  "passed": 6,
+  "failed": 0,
+  "skipped": 0,
+  "exitCode": 0,
+  "rows": [
+    {
+      "name": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests.FitRRetainsDefaultUserSpaceCoordinateOrder(pageIndex: 0, route: 1, left: 35, bottom: 47, right: 145, top: 119)",
+      "caseId": "17ababa4e80627a3e69d2e38da0d90118dc2daead8c2e74e092d567ba76ea675",
+      "testId": "580de2af7acadee4240f4d5b8b3e7c9e04f1e015fafbcd3b9584cf674daca910",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests.FitRRetainsDefaultUserSpaceCoordinateOrder(pageIndex: 1, route: 1, left: -12, bottom: 13, right: 83, top: 107)",
+      "caseId": "268113ea73dab0ac9fada3041cf9259e01541b12e0a6097ee4a5d11cd4107fbd",
+      "testId": "c2adb85cdfab73fba00fea140e75ac3b6163fa5a67efc3f24ef001b8681eb447",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests.FitRRetainsDefaultUserSpaceCoordinateOrder(pageIndex: 0, route: 0, left: 35, bottom: 47, right: 145, top: 119)",
+      "caseId": "459280e37409aa6dfa0b78fcfe6391814c0c4d3872057f27b2733f5e0ae3438b",
+      "testId": "6c1d64d9f5fc6c28f171e5035fbbbd02d92519b3228bf3846d138fe1e3f2d95d",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests.FitRRetainsDefaultUserSpaceCoordinateOrder(pageIndex: 1, route: 2, left: -12, bottom: 13, right: 83, top: 107)",
+      "caseId": "7570c4f0debfc733d000b32daf017f9704375987a1f8ff53219ae907393d3ed1",
+      "testId": "46712b0e7c3c9e7048b2ea630909fb2400642393216eb2b079d45b60ee401c5e",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests.FitRRetainsDefaultUserSpaceCoordinateOrder(pageIndex: 1, route: 0, left: -12, bottom: 13, right: 83, top: 107)",
+      "caseId": "a73d3ff8ac4de1aae3e845e903c607ce504c01b21087492100cfb6fe89166a9f",
+      "testId": "152bd79617f21c50feb1bad089673193397ff5e6d916398ac446fc5c73ce3c74",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests.FitRRetainsDefaultUserSpaceCoordinateOrder(pageIndex: 0, route: 2, left: 35, bottom: 47, right: 145, top: 119)",
+      "caseId": "b41752dc95c11dd504377ac5c2146290821a121c21417c6b4f5a6b6e91aa5614",
+      "testId": "eb3ae987a2a1715a8c47a601ef40d801bd7a3de6ff6bcb0e11dc5a9ea5bef695",
+      "result": "test-passed",
+      "failures": null
+    }
+  ],
+  "loadedOnePdf": {
+    "kind": "loaded-runtime-pin",
+    "path": "/tmp/onepdf-fitr-qualified-ccl5vb7x/out/OnePdf.dll",
+    "sha256": "6b19d8ae41b6af94ee063590ee51aa8daa54838c3a66ac85a29a2d28f274b945",
+    "version": "1.22.0+d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+    "framework": ".NET 10.0.14"
+  },
+  "testAnalyzerGate": {
+    "passed": true,
+    "analyzers": 5,
+    "warningsAsErrors": true,
+    "diagnostics": 0,
+    "scope": "Test and harness only; OnePDF binary reused"
+  },
+  "sourceSha256": "7bc99ae5eaf1fda603242344248dcc570aac1c7c376c8bc2bae0cf102314f3d9",
+  "assemblySha256": "949ddf6ad9d04206a97d67743d195c84dde744b88ec5f823adc86a2f47cf6eb8",
+  "assemblyFinish": {
+    "$type": "test-assembly-finished",
+    "AssemblyUniqueID": "54cc2169e9d8dc88b27182a1372db96835aaa9ab368696e5ba65926d38aa027d",
+    "ExecutionTime": 0.21,
+    "FinishTime": "2026-12-07T17:55:35.0503722+00:00",
+    "TestsFailed": 0,
+    "TestsNotRun": 0,
+    "TestsSkipped": 0,
+    "TestsTotal": 6
+  },
+  "renderCaptures": 0,
+  "oneImageChecks": 0,
+  "viewerNavigationChecked": false,
+  "fullProjectBuildChecked": false,
+  "fullProjectCI": "Not qualified; known unrelated core analyzer findings remain separate",
+  "githubWrites": 0,
+  "canonicalOrUpstreamCredit": 0
+}

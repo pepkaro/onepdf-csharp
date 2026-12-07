@@ -1,0 +1,361 @@
+{
+  "scope": "Independent Python analytic semantic model comparison; not product executions.",
+  "models": {
+    "swap-bottom-top": {
+      "failedRows": 6,
+      "rows": [
+        {
+          "pageIndex": 0,
+          "route": "named",
+          "wrongTuple": [
+            35,
+            119,
+            145,
+            47
+          ],
+          "expectedTuple": [
+            35,
+            47,
+            145,
+            119
+          ]
+        },
+        {
+          "pageIndex": 0,
+          "route": "direct-link",
+          "wrongTuple": [
+            35,
+            119,
+            145,
+            47
+          ],
+          "expectedTuple": [
+            35,
+            47,
+            145,
+            119
+          ]
+        },
+        {
+          "pageIndex": 0,
+          "route": "goto-action",
+          "wrongTuple": [
+            35,
+            119,
+            145,
+            47
+          ],
+          "expectedTuple": [
+            35,
+            47,
+            145,
+            119
+          ]
+        },
+        {
+          "pageIndex": 1,
+          "route": "named",
+          "wrongTuple": [
+            -12,
+            107,
+            83,
+            13
+          ],
+          "expectedTuple": [
+            -12,
+            13,
+            83,
+            107
+          ]
+        },
+        {
+          "pageIndex": 1,
+          "route": "direct-link",
+          "wrongTuple": [
+            -12,
+            107,
+            83,
+            13
+          ],
+          "expectedTuple": [
+            -12,
+            13,
+            83,
+            107
+          ]
+        },
+        {
+          "pageIndex": 1,
+          "route": "goto-action",
+          "wrongTuple": [
+            -12,
+            107,
+            83,
+            13
+          ],
+          "expectedTuple": [
+            -12,
+            13,
+            83,
+            107
+          ]
+        }
+      ]
+    },
+    "swap-right-top": {
+      "failedRows": 6,
+      "rows": [
+        {
+          "pageIndex": 0,
+          "route": "named",
+          "wrongTuple": [
+            35,
+            47,
+            119,
+            145
+          ],
+          "expectedTuple": [
+            35,
+            47,
+            145,
+            119
+          ]
+        },
+        {
+          "pageIndex": 0,
+          "route": "direct-link",
+          "wrongTuple": [
+            35,
+            47,
+            119,
+            145
+          ],
+          "expectedTuple": [
+            35,
+            47,
+            145,
+            119
+          ]
+        },
+        {
+          "pageIndex": 0,
+          "route": "goto-action",
+          "wrongTuple": [
+            35,
+            47,
+            119,
+            145
+          ],
+          "expectedTuple": [
+            35,
+            47,
+            145,
+            119
+          ]
+        },
+        {
+          "pageIndex": 1,
+          "route": "named",
+          "wrongTuple": [
+            -12,
+            13,
+            107,
+            83
+          ],
+          "expectedTuple": [
+            -12,
+            13,
+            83,
+            107
+          ]
+        },
+        {
+          "pageIndex": 1,
+          "route": "direct-link",
+          "wrongTuple": [
+            -12,
+            13,
+            107,
+            83
+          ],
+          "expectedTuple": [
+            -12,
+            13,
+            83,
+            107
+          ]
+        },
+        {
+          "pageIndex": 1,
+          "route": "goto-action",
+          "wrongTuple": [
+            -12,
+            13,
+            107,
+            83
+          ],
+          "expectedTuple": [
+            -12,
+            13,
+            83,
+            107
+          ]
+        }
+      ]
+    },
+    "subtract-crop-origin": {
+      "failedRows": 6,
+      "rows": [
+        {
+          "pageIndex": 0,
+          "route": "named",
+          "wrongTuple": [
+            15,
+            17,
+            125,
+            89
+          ],
+          "expectedTuple": [
+            35,
+            47,
+            145,
+            119
+          ]
+        },
+        {
+          "pageIndex": 0,
+          "route": "direct-link",
+          "wrongTuple": [
+            15,
+            17,
+            125,
+            89
+          ],
+          "expectedTuple": [
+            35,
+            47,
+            145,
+            119
+          ]
+        },
+        {
+          "pageIndex": 0,
+          "route": "goto-action",
+          "wrongTuple": [
+            15,
+            17,
+            125,
+            89
+          ],
+          "expectedTuple": [
+            35,
+            47,
+            145,
+            119
+          ]
+        },
+        {
+          "pageIndex": 1,
+          "route": "named",
+          "wrongTuple": [
+            8,
+            13,
+            103,
+            107
+          ],
+          "expectedTuple": [
+            -12,
+            13,
+            83,
+            107
+          ]
+        },
+        {
+          "pageIndex": 1,
+          "route": "direct-link",
+          "wrongTuple": [
+            8,
+            13,
+            103,
+            107
+          ],
+          "expectedTuple": [
+            -12,
+            13,
+            83,
+            107
+          ]
+        },
+        {
+          "pageIndex": 1,
+          "route": "goto-action",
+          "wrongTuple": [
+            8,
+            13,
+            103,
+            107
+          ],
+          "expectedTuple": [
+            -12,
+            13,
+            83,
+            107
+          ]
+        }
+      ]
+    },
+    "rotate-to-display": {
+      "failedRows": 3,
+      "rows": [
+        {
+          "pageIndex": 1,
+          "route": "named",
+          "wrongTuple": [
+            13,
+            117,
+            107,
+            212
+          ],
+          "expectedTuple": [
+            -12,
+            13,
+            83,
+            107
+          ]
+        },
+        {
+          "pageIndex": 1,
+          "route": "direct-link",
+          "wrongTuple": [
+            13,
+            117,
+            107,
+            212
+          ],
+          "expectedTuple": [
+            -12,
+            13,
+            83,
+            107
+          ]
+        },
+        {
+          "pageIndex": 1,
+          "route": "goto-action",
+          "wrongTuple": [
+            13,
+            117,
+            107,
+            212
+          ],
+          "expectedTuple": [
+            -12,
+            13,
+            83,
+            107
+          ]
+        }
+      ]
+    }
+  }
+}

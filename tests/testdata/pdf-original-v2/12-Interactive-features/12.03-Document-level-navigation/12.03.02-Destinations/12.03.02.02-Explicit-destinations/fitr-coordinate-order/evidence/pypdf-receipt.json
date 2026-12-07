@@ -1,0 +1,102 @@
+{
+  "scope": "Independent semantic API/array checks only; no rendering or viewer navigation.",
+  "pypdf": "6.21.4",
+  "pdfSha256": "3905c2ea32fa870ec9aa4a454b1d9e28ef87fa09422563580ab8c8d873b8f71c",
+  "passed": 6,
+  "rows": [
+    {
+      "route": "named",
+      "api": "PdfReader.named_destinations / Destination coordinate properties",
+      "actual": {
+        "pageIndex": 0,
+        "fit": "FitR",
+        "tuple": [
+          35.0,
+          47.0,
+          145.0,
+          119.0
+        ]
+      }
+    },
+    {
+      "route": "direct-link",
+      "api": "Public annotation destination array via PdfReader",
+      "actual": {
+        "pageIndex": 0,
+        "fit": "FitR",
+        "tuple": [
+          35.0,
+          47.0,
+          145.0,
+          119.0
+        ]
+      }
+    },
+    {
+      "route": "goto-action",
+      "api": "Public annotation destination array via PdfReader",
+      "actual": {
+        "pageIndex": 0,
+        "fit": "FitR",
+        "tuple": [
+          35.0,
+          47.0,
+          145.0,
+          119.0
+        ]
+      }
+    },
+    {
+      "route": "named",
+      "api": "PdfReader.named_destinations / Destination coordinate properties",
+      "actual": {
+        "pageIndex": 1,
+        "fit": "FitR",
+        "tuple": [
+          -12.0,
+          13.0,
+          83.0,
+          107.0
+        ]
+      }
+    },
+    {
+      "route": "direct-link",
+      "api": "Public annotation destination array via PdfReader",
+      "actual": {
+        "pageIndex": 1,
+        "fit": "FitR",
+        "tuple": [
+          -12.0,
+          13.0,
+          83.0,
+          107.0
+        ]
+      }
+    },
+    {
+      "route": "goto-action",
+      "api": "Public annotation destination array via PdfReader",
+      "actual": {
+        "pageIndex": 1,
+        "fit": "FitR",
+        "tuple": [
+          -12.0,
+          13.0,
+          83.0,
+          107.0
+        ]
+      }
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "_reader.py",
+      "sha256": "55bbb1b10a5721a7bad12954a598f6f8beaaacd138d2f771cd97e8b99a1d0514"
+    },
+    {
+      "file": "generic/_data_structures.py",
+      "sha256": "a2c0ee0c3bac0d584659177263e2e26e4222e5315d7e72838e9f0eb001d7c79f"
+    }
+  ]
+}

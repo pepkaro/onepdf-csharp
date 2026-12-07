@@ -1,0 +1,44 @@
+{
+  "id": "ISO-DESTINATION-FITR-TUPLE-01",
+  "stage": "Authored/frozen only; no parser/compiler/analyzer/reference/product/CI execution",
+  "license": "MIT",
+  "pdfBytes": 1623,
+  "pdfSha256": "3905c2ea32fa870ec9aa4a454b1d9e28ef87fa09422563580ab8c8d873b8f71c",
+  "oracleSha256": "bd9e3e8405ff1eabb67aedc5394af306a7978c2d0ddb48624cc42711adc91c57",
+  "testSha256": "7bc99ae5eaf1fda603242344248dcc570aac1c7c376c8bc2bae0cf102314f3d9",
+  "testBytes": 4133,
+  "expectedUniqueRows": 6,
+  "objectCount": 11,
+  "xrefOffsets": [
+    48,
+    123,
+    186,
+    347,
+    515,
+    590,
+    665,
+    776,
+    904,
+    1047,
+    1175
+  ],
+  "startxref": 1317,
+  "staticChecks": {
+    "ascii": true,
+    "xrefOffsets": true,
+    "streamLengths": [
+      26,
+      26
+    ],
+    "namedKeysSorted": true
+  },
+  "negativeFailedRows": {
+    "swap-bottom-top": 6,
+    "swap-right-top": 6,
+    "subtract-crop-origin": 6,
+    "rotate-to-display": 3
+  },
+  "runtimeBlocker": "Managed runner unavailable; no attach/denied-route retry.",
+  "newCoverageCredit": 0,
+  "authorSha256": "a31b7c9bf88d2d84331fae5a4c698e32608662cd2aaae746d6f956f92499b3d0"
+}

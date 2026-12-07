@@ -1,0 +1,123 @@
+{
+  "test": {
+    "path": "tests/OnePdf.Tests/Navigation/DestinationFitRCoordinateTests.cs",
+    "sha256": "7bc99ae5eaf1fda603242344248dcc570aac1c7c376c8bc2bae0cf102314f3d9"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4259,
+      "sha256": "75cd3a586db01dbff6d6ae6589aeb6464afde635a39f75762f69060e852e7c38"
+    },
+    {
+      "path": "author.py",
+      "bytes": 2240,
+      "sha256": "a31b7c9bf88d2d84331fae5a4c698e32608662cd2aaae746d6f956f92499b3d0"
+    },
+    {
+      "path": "evidence/check-pdfjs.mjs",
+      "bytes": 2797,
+      "sha256": "4cae8caa223b527e5f1eb26b9db9b51605a56ec9270f6af75222597763c1d970"
+    },
+    {
+      "path": "evidence/check-pypdf.py",
+      "bytes": 1932,
+      "sha256": "60728b6b56b693c6524cfdce4b4ca369bff309fa5f4d08130014d36f0de5ad87"
+    },
+    {
+      "path": "evidence/compile-receipt.json",
+      "bytes": 1602,
+      "sha256": "0362c973d45e91b8f7b56cdb54e75761b750995bd27ec8aff3703ad5efc83fc7"
+    },
+    {
+      "path": "evidence/compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/compile.stdout",
+      "bytes": 161,
+      "sha256": "d7365aa1f02f51ec2cb9e170412c763151f4309e83c830e5f6d4ad34f2cf29c5"
+    },
+    {
+      "path": "evidence/discovery.json",
+      "bytes": 3507,
+      "sha256": "f35dabb1626708288dddbdc77fda65505266ae12e1c978aa459f17e2d1423af0"
+    },
+    {
+      "path": "evidence/execution-receipt.json",
+      "bytes": 4309,
+      "sha256": "15b80f731550c65cbcb5e7ef0d16946e91d4625bd5aac8979d48b0665834d988"
+    },
+    {
+      "path": "evidence/execution.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/execution.stdout",
+      "bytes": 35383,
+      "sha256": "662c0d202ff212332816a333b6ae3a8c31c67e1e6f5d14a474abab30319cde05"
+    },
+    {
+      "path": "evidence/negative-control-verification.json",
+      "bytes": 6498,
+      "sha256": "4d4877750be4381e7aaa746fdb9d05b8b5953f1410c1e941e04c1fa9c7d04b94"
+    },
+    {
+      "path": "evidence/pdfjs-receipt.json",
+      "bytes": 2205,
+      "sha256": "fffd18dcf3643865d31842e2c3a8d4cc4f699fb4b15e9b871ec9f3cc5cb19d97"
+    },
+    {
+      "path": "evidence/pypdf-receipt.json",
+      "bytes": 2194,
+      "sha256": "c195516de946098bc90eb65588864b374816dad12995ae37da05c7bddccb4cd8"
+    },
+    {
+      "path": "evidence/reference-package-lock.json",
+      "bytes": 8647,
+      "sha256": "3d6915556bd634cb0e52e91deb26a9fe499503fd5773c176c31209584ff5730c"
+    },
+    {
+      "path": "evidence/run-focused.py",
+      "bytes": 3413,
+      "sha256": "0612d38098cdad2d0449d370171117b93c6fd59d036cd01a0ce3bf825dc1fec5"
+    },
+    {
+      "path": "evidence/sdk-restoration.json",
+      "bytes": 371,
+      "sha256": "e4941126137c31515cb617c17db5b2e047377570ccf1ae198032d2649df62aa3"
+    },
+    {
+      "path": "evidence/source-audit.json",
+      "bytes": 1613,
+      "sha256": "68ed28d322035f9772fc77b3b57b87edc7f4927a383df44e4d6fbc95e2cd4316"
+    },
+    {
+      "path": "evidence/source-replay.zip",
+      "bytes": 18180,
+      "sha256": "989ba62e8e7b1ab58afa6be24a3e252be66d430a35e8f7da8549d9fc4cc2ba42"
+    },
+    {
+      "path": "freeze.json",
+      "bytes": 1124,
+      "sha256": "cde07cfeaef70a6f721d3e41a7777d823bce91f73133dbf220e545bc9eb30328"
+    },
+    {
+      "path": "negative-controls.json",
+      "bytes": 1914,
+      "sha256": "ef0895043e3091068a518374aae0fa8ef0ad896c861aa2e2b575c88ddf3cadf1"
+    },
+    {
+      "path": "oracle.json",
+      "bytes": 1919,
+      "sha256": "bd9e3e8405ff1eabb67aedc5394af306a7978c2d0ddb48624cc42711adc91c57"
+    },
+    {
+      "path": "original.pdf",
+      "bytes": 1623,
+      "sha256": "3905c2ea32fa870ec9aa4a454b1d9e28ef87fa09422563580ab8c8d873b8f71c"
+    }
+  ]
+}
