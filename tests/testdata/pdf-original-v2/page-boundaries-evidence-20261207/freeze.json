@@ -1,0 +1,88 @@
+{
+  "batch": "ISO-PAGE-BOUNDARIES-DISPLAY-20261207",
+  "stage": "Frozen before reference capture",
+  "license": "MIT",
+  "authorship": "Independent original geometry, numeric oracle and PDF generation; no external input or font",
+  "generatorSha256": "1aaec6495dd70844dc623483c2bdc5686202011487ceea9d581257bc8087ea0e",
+  "oracle": {
+    "bytes": 1035,
+    "sha256": "7bea8b0a7b9dff0147e7896ba2d06cf1c4b76ff73d9147e89ca1cccf402afa9c"
+  },
+  "fixtures": [
+    {
+      "id": "explicit-crop-print-boxes",
+      "file": "inputs/explicit-crop-print-boxes.pdf",
+      "sha256": "52a6cfcf0e5fc1b874bcd4a3230ada986a193c4e7df43660cda04a495dda1ddc",
+      "bytes": 678,
+      "width": 192,
+      "height": 96,
+      "dpis": [
+        72,
+        144
+      ],
+      "media": [
+        0,
+        0,
+        240,
+        120
+      ],
+      "crop": [
+        20,
+        12,
+        212,
+        108
+      ],
+      "printBoxes": true
+    },
+    {
+      "id": "default-crop-print-boxes",
+      "file": "inputs/default-crop-print-boxes.pdf",
+      "sha256": "4974ce5ee0d295eac45a04e89b2460c01066716bb248c7b13e049f96fe534022",
+      "bytes": 655,
+      "width": 192,
+      "height": 96,
+      "dpis": [
+        72,
+        144
+      ],
+      "media": [
+        20,
+        12,
+        212,
+        108
+      ],
+      "crop": null,
+      "printBoxes": true
+    },
+    {
+      "id": "flat-display-control",
+      "file": "inputs/flat-display-control.pdf",
+      "sha256": "1e8736d329bde6f996264f0a0ff77c47b4ef7941edfd0c3124d4a6ef6172e669",
+      "bytes": 577,
+      "width": 192,
+      "height": 96,
+      "dpis": [
+        72,
+        144
+      ],
+      "media": [
+        0,
+        0,
+        192,
+        96
+      ],
+      "crop": null,
+      "printBoxes": false
+    }
+  ],
+  "regions": 13,
+  "visits72": 9188,
+  "negativeWrong72": {
+    "flat": 0,
+    "clip-to-trim": 1008,
+    "shift-origin": 1600,
+    "omit-content": 1168
+  },
+  "newSemanticCoverageCredit": 0,
+  "newCanonicalUpstreamCredit": 0
+}

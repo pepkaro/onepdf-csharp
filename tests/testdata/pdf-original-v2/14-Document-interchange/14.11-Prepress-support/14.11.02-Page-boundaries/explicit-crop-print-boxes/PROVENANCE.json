@@ -1,0 +1,38 @@
+{
+  "license": "MIT",
+  "fixture": {
+    "id": "explicit-crop-print-boxes",
+    "file": "inputs/explicit-crop-print-boxes.pdf",
+    "sha256": "52a6cfcf0e5fc1b874bcd4a3230ada986a193c4e7df43660cda04a495dda1ddc",
+    "bytes": 678,
+    "width": 192,
+    "height": 96,
+    "dpis": [
+      72,
+      144
+    ],
+    "media": [
+      0,
+      0,
+      240,
+      120
+    ],
+    "crop": [
+      20,
+      12,
+      212,
+      108
+    ],
+    "printBoxes": true
+  },
+  "role": "OnePDF semantic metadata subject; exact same original as companion OneImage batch",
+  "test": "tests/OnePdf.Tests/PageGeometry/PrintBoxDisplayMetadataTests.cs",
+  "result": "Two subject rows passed on OnePDF1.22, no raster assertion in this repository",
+  "semanticEvidence": "tests/testdata/pdf-original-v2/page-boundaries-evidence-20261207/onepdf-execution-summary.json",
+  "originalAuthorship": "Original PDF construction and geometric content; no external assets",
+  "governingEdition": "ISO32000-1:2008",
+  "clauses": [
+    "7.7.3.3/Table30",
+    "14.11.2.1"
+  ]
+}
