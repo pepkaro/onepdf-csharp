@@ -1,0 +1,30 @@
+{
+  "scope": "Focused new test/harness compile only; unrelated core/full CI unqualified",
+  "analyzers": [
+    {
+      "file": "Microsoft.CodeAnalysis.NetAnalyzers.dll",
+      "bytes": 5439272,
+      "sha256": "584d6dd702c0cd6cb224a534a35d1b75514d25297e22e54f077c12cd692a7611"
+    },
+    {
+      "file": "Microsoft.CodeAnalysis.CSharp.NetAnalyzers.dll",
+      "bytes": 206160,
+      "sha256": "8237bee387127c2666b4eee7841f0501f3f7543855fb2eab36ce65952316c774"
+    },
+    {
+      "file": "xunit.analyzers.dll",
+      "bytes": 387848,
+      "sha256": "866342de0fb9304d29a168912a5eba2682e572276b5248b694fdf04a4388c0b1"
+    },
+    {
+      "file": "System.Text.Json.SourceGeneration.dll",
+      "bytes": 203088,
+      "sha256": "b43a11e2c5c5a8f09d53430387089c84a37442431ebbec5a63e381ce05ee7c27"
+    },
+    {
+      "file": "System.Text.RegularExpressions.Generator.dll",
+      "bytes": 371496,
+      "sha256": "fd3e72f57400296a842685b28f40b700a86b5fd98dde56b4a6cb2e351b3f3858"
+    }
+  ]
+}

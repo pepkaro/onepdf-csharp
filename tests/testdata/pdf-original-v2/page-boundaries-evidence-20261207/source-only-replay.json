@@ -1,0 +1,65 @@
+{
+  "generatorReplay": [
+    {
+      "file": "default-crop-print-boxes.pdf",
+      "bytes": 655,
+      "sha256": "4974ce5ee0d295eac45a04e89b2460c01066716bb248c7b13e049f96fe534022"
+    },
+    {
+      "file": "explicit-crop-print-boxes.pdf",
+      "bytes": 678,
+      "sha256": "52a6cfcf0e5fc1b874bcd4a3230ada986a193c4e7df43660cda04a495dda1ddc"
+    },
+    {
+      "file": "flat-display-control.pdf",
+      "bytes": 577,
+      "sha256": "1e8736d329bde6f996264f0a0ff77c47b4ef7941edfd0c3124d4a6ef6172e669"
+    },
+    {
+      "file": "oracle.json",
+      "bytes": 1035,
+      "sha256": "7bea8b0a7b9dff0147e7896ba2d06cf1c4b76ff73d9147e89ca1cccf402afa9c"
+    }
+  ],
+  "embeddedAssets": [
+    {
+      "test": "PrintBoxesDoNotReplaceDisplayBoxTests.cs",
+      "constant": "ExplicitPdf",
+      "asset": "explicit-crop-print-boxes.pdf",
+      "sha256": "52a6cfcf0e5fc1b874bcd4a3230ada986a193c4e7df43660cda04a495dda1ddc"
+    },
+    {
+      "test": "PrintBoxesDoNotReplaceDisplayBoxTests.cs",
+      "constant": "DefaultPdf",
+      "asset": "default-crop-print-boxes.pdf",
+      "sha256": "4974ce5ee0d295eac45a04e89b2460c01066716bb248c7b13e049f96fe534022"
+    },
+    {
+      "test": "PrintBoxesDoNotReplaceDisplayBoxTests.cs",
+      "constant": "FlatPdf",
+      "asset": "flat-display-control.pdf",
+      "sha256": "1e8736d329bde6f996264f0a0ff77c47b4ef7941edfd0c3124d4a6ef6172e669"
+    },
+    {
+      "test": "PrintBoxesDoNotReplaceDisplayBoxTests.cs",
+      "constant": "Oracle",
+      "asset": "oracle.json",
+      "sha256": "7bea8b0a7b9dff0147e7896ba2d06cf1c4b76ff73d9147e89ca1cccf402afa9c"
+    },
+    {
+      "test": "PrintBoxDisplayMetadataTests.cs",
+      "constant": "ExplicitPdf",
+      "asset": "explicit-crop-print-boxes.pdf",
+      "sha256": "52a6cfcf0e5fc1b874bcd4a3230ada986a193c4e7df43660cda04a495dda1ddc"
+    },
+    {
+      "test": "PrintBoxDisplayMetadataTests.cs",
+      "constant": "DefaultPdf",
+      "asset": "default-crop-print-boxes.pdf",
+      "sha256": "4974ce5ee0d295eac45a04e89b2460c01066716bb248c7b13e049f96fe534022"
+    }
+  ],
+  "sourceChanges": 0,
+  "referenceRerenders": 0,
+  "testReruns": 0
+}

@@ -1,0 +1,62 @@
+{
+  "lane": "onepdf",
+  "uniqueRows": 2,
+  "executions": 2,
+  "invocations": 1,
+  "exitCode": 0,
+  "assembly": "onepdf-product/OnePdf.PageBoundaries.Tests.dll",
+  "assemblySha256": "df27f75063b147f82b7698bc592006490c3a75993d93e887d872fab895161d41",
+  "rows": [
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "62d49d3ec4c252b074c6a84aeebbd554f257ba452cf2ed92af9c76a61863b161",
+      "TestCollectionUniqueID": "9605705980c5e149706fd86cf01a125cf94ecb7d52a9abe36ef87a4b5efda546",
+      "TestClassUniqueID": "5318a174749fb480ae66e930a98cad5c5dc3e6390bc5d7107c72e0cd911b83b9",
+      "TestMethodUniqueID": "8b31123163d69140d7ed8a09a37a4f08bfd0141f568fa31a63d347b4f4ac1213",
+      "TestCaseUniqueID": "5b10872f807669ec3d1fb7650bdd63cf35020dab9cfda7d6863b4b932f42ac41",
+      "TestUniqueID": "a122a4e31ae98ce617f0926fe11b5bb23f9ac29b5d341e55aa0b175289b2df99",
+      "ExecutionTime": 0.059,
+      "FinishTime": "2026-12-07T14:20:08.9807356+00:00",
+      "Output": "SEMANTIC explicit=True MediaBox=PdfRectangle { Left = 0, Bottom = 0, Right = 240, Top = 120, Width = 240, Height = 120, IsEmpty = False } CropBox=PdfRectangle { Left = 20, Bottom = 12, Right = 212, Top = 108, Width = 192, Height = 96, IsEmpty = False } TrimBox=PdfRectangle { Left = 76, Bottom = 36, Right = 156, Top = 80, Width = 80, Height = 44, IsEmpty = False } BleedBox=PdfRectangle { Left = 64, Bottom = 28, Right = 180, Top = 88, Width = 116, Height = 60, IsEmpty = False } ArtBox=PdfRectangle { Left = 90, Bottom = 44, Right = 144, Top = 68, Width = 54, Height = 24, IsEmpty = False } display=192x96\n"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "62d49d3ec4c252b074c6a84aeebbd554f257ba452cf2ed92af9c76a61863b161",
+      "TestCollectionUniqueID": "9605705980c5e149706fd86cf01a125cf94ecb7d52a9abe36ef87a4b5efda546",
+      "TestClassUniqueID": "5318a174749fb480ae66e930a98cad5c5dc3e6390bc5d7107c72e0cd911b83b9",
+      "TestMethodUniqueID": "8b31123163d69140d7ed8a09a37a4f08bfd0141f568fa31a63d347b4f4ac1213",
+      "TestCaseUniqueID": "96d809f8df7e53fa0ec9909f53e2a4cb65371cffaf5de8eafd644d94a366c802",
+      "TestUniqueID": "cd46076198f152fb3e802f1cf656adff19d480c57d44e51f241a6831599271ba",
+      "ExecutionTime": 0.001,
+      "FinishTime": "2026-12-07T14:20:08.9870609+00:00",
+      "Output": "SEMANTIC explicit=False MediaBox=PdfRectangle { Left = 20, Bottom = 12, Right = 212, Top = 108, Width = 192, Height = 96, IsEmpty = False } CropBox=PdfRectangle { Left = 20, Bottom = 12, Right = 212, Top = 108, Width = 192, Height = 96, IsEmpty = False } TrimBox=PdfRectangle { Left = 76, Bottom = 36, Right = 156, Top = 80, Width = 80, Height = 44, IsEmpty = False } BleedBox=PdfRectangle { Left = 64, Bottom = 28, Right = 180, Top = 88, Width = 116, Height = 60, IsEmpty = False } ArtBox=PdfRectangle { Left = 90, Bottom = 44, Right = 144, Top = 68, Width = 54, Height = 24, IsEmpty = False } display=192x96\n"
+    }
+  ],
+  "finish": {
+    "$type": "test-assembly-finished",
+    "AssemblyUniqueID": "62d49d3ec4c252b074c6a84aeebbd554f257ba452cf2ed92af9c76a61863b161",
+    "ExecutionTime": 0.223,
+    "FinishTime": "2026-12-07T14:20:09.0002763+00:00",
+    "TestsFailed": 0,
+    "TestsNotRun": 0,
+    "TestsSkipped": 0,
+    "TestsTotal": 2
+  },
+  "loadedPins": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-page-boundaries-truzasyc/onepdf-product/OnePdf.dll",
+      "sha256": "6b19d8ae41b6af94ee063590ee51aa8daa54838c3a66ac85a29a2d28f274b945",
+      "version": "1.22.0+d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "scope": "Literal semantic box assertions, no renderer/parity credit",
+  "normalCIQualified": false,
+  "semanticOutputs": [
+    "SEMANTIC explicit=True MediaBox=PdfRectangle { Left = 0, Bottom = 0, Right = 240, Top = 120, Width = 240, Height = 120, IsEmpty = False } CropBox=PdfRectangle { Left = 20, Bottom = 12, Right = 212, Top = 108, Width = 192, Height = 96, IsEmpty = False } TrimBox=PdfRectangle { Left = 76, Bottom = 36, Right = 156, Top = 80, Width = 80, Height = 44, IsEmpty = False } BleedBox=PdfRectangle { Left = 64, Bottom = 28, Right = 180, Top = 88, Width = 116, Height = 60, IsEmpty = False } ArtBox=PdfRectangle { Left = 90, Bottom = 44, Right = 144, Top = 68, Width = 54, Height = 24, IsEmpty = False } display=192x96\n",
+    "SEMANTIC explicit=False MediaBox=PdfRectangle { Left = 20, Bottom = 12, Right = 212, Top = 108, Width = 192, Height = 96, IsEmpty = False } CropBox=PdfRectangle { Left = 20, Bottom = 12, Right = 212, Top = 108, Width = 192, Height = 96, IsEmpty = False } TrimBox=PdfRectangle { Left = 76, Bottom = 36, Right = 156, Top = 80, Width = 80, Height = 44, IsEmpty = False } BleedBox=PdfRectangle { Left = 64, Bottom = 28, Right = 180, Top = 88, Width = 116, Height = 60, IsEmpty = False } ArtBox=PdfRectangle { Left = 90, Bottom = 44, Right = 144, Top = 68, Width = 54, Height = 24, IsEmpty = False } display=192x96\n"
+  ],
+  "pixelCaptures": 0
+}

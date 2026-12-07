@@ -1,0 +1,82 @@
+{
+  "origin": "Frozen generator geometry and literal expectations, not derived from observed parser output",
+  "rows": [
+    {
+      "fixture": "explicit-crop-print-boxes",
+      "explicitCrop": true,
+      "media": [
+        0,
+        0,
+        240,
+        120
+      ],
+      "effectiveCrop": [
+        20,
+        12,
+        212,
+        108
+      ],
+      "trim": [
+        76,
+        36,
+        156,
+        80
+      ],
+      "bleed": [
+        64,
+        28,
+        180,
+        88
+      ],
+      "art": [
+        90,
+        44,
+        144,
+        68
+      ],
+      "display": [
+        192,
+        96
+      ]
+    },
+    {
+      "fixture": "default-crop-print-boxes",
+      "explicitCrop": false,
+      "media": [
+        20,
+        12,
+        212,
+        108
+      ],
+      "effectiveCrop": [
+        20,
+        12,
+        212,
+        108
+      ],
+      "trim": [
+        76,
+        36,
+        156,
+        80
+      ],
+      "bleed": [
+        64,
+        28,
+        180,
+        88
+      ],
+      "art": [
+        90,
+        44,
+        144,
+        68
+      ],
+      "display": [
+        192,
+        96
+      ]
+    }
+  ],
+  "pixelsGraded": 0
+}

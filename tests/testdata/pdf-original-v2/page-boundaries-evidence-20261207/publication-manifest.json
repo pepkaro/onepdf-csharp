@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "batch": "ISO-PAGE-BOUNDARIES-DISPLAY-20261207",
+  "repository": "pepkaro/onepdf-csharp",
+  "base": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "lane": "onepdf",
+  "files": [
+    {
+      "path": "LICENSE-original-page-boundaries.txt",
+      "bytes": 1089,
+      "sha256": "e364c0abcf0b9af91d6711b06aba62c47d74ecfe2be750d7fa6dd679a23b35e8",
+      "gitBlob": "f8d5cc2fe51b10c2573876be0bf23386ca2862a3"
+    },
+    {
+      "path": "tests/OnePdf.Tests/PageGeometry/PrintBoxDisplayMetadataTests.cs",
+      "bytes": 3128,
+      "sha256": "e49e97b37b9f152f54eec2e1a16121a57b4f67cf0d4be4145e834c6ec15570ba",
+      "gitBlob": "a2a703ad505b0a953b09a1d2493fc305b84b44d5"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/14-Document-interchange/14.11-Prepress-support/14.11.02-Page-boundaries/default-crop-print-boxes/.gitattributes",
+      "bytes": 42,
+      "sha256": "f78b0fdabc6be45d4e69739efc81f630ef3a90903393353f1c4a8f9dfd685673",
+      "gitBlob": "3cea775b18553c3667f530e54d5b51459545a435"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/14-Document-interchange/14.11-Prepress-support/14.11.02-Page-boundaries/default-crop-print-boxes/PROVENANCE.json",
+      "bytes": 993,
+      "sha256": "8e4b5219a2bbcfa03752504927c1ff1d5498c9f36f391b72424b0a9be49d70d9",
+      "gitBlob": "b684b3ff2b882a3f8e5c2b49ae4b1505d1b1bef7"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/14-Document-interchange/14.11-Prepress-support/14.11.02-Page-boundaries/default-crop-print-boxes/original.pdf",
+      "bytes": 655,
+      "sha256": "4974ce5ee0d295eac45a04e89b2460c01066716bb248c7b13e049f96fe534022",
+      "gitBlob": "1b5ca1db8408b2091184f9d67e6b52806e8561a2"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/14-Document-interchange/14.11-Prepress-support/14.11.02-Page-boundaries/explicit-crop-print-boxes/.gitattributes",
+      "bytes": 42,
+      "sha256": "f78b0fdabc6be45d4e69739efc81f630ef3a90903393353f1c4a8f9dfd685673",
+      "gitBlob": "3cea775b18553c3667f530e54d5b51459545a435"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/14-Document-interchange/14.11-Prepress-support/14.11.02-Page-boundaries/explicit-crop-print-boxes/PROVENANCE.json",
+      "bytes": 1037,
+      "sha256": "01fb639425fe63a0614ee6027d295c30a0f9f2feee1d343bf644134a2448bdc0",
+      "gitBlob": "2bcb117fac6c61425766b719f0a80eaac08ab08b"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/14-Document-interchange/14.11-Prepress-support/14.11.02-Page-boundaries/explicit-crop-print-boxes/original.pdf",
+      "bytes": 678,
+      "sha256": "52a6cfcf0e5fc1b874bcd4a3230ada986a193c4e7df43660cda04a495dda1ddc",
+      "gitBlob": "484ad539fb2e67984f39346d550ffc57ccdf8d31"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/page-boundaries-evidence-20261207/README.md",
+      "bytes": 2719,
+      "sha256": "11c8977d5f995cffab472a2240853e9f6a44b6f322f1b77508e5031038fec666",
+      "gitBlob": "d6d0b9a4e98c5d2417419a49ae19b75a3161f10d"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/page-boundaries-evidence-20261207/audit.json",
+      "bytes": 14758,
+      "sha256": "6348c5b8c9208a40a9a846d73364762cf38b955f6e54a67f12d41110c447c6cf",
+      "gitBlob": "0cfa7f74858e86c340e8874d065b5c6bfe437cb7"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/page-boundaries-evidence-20261207/freeze.json",
+      "bytes": 1986,
+      "sha256": "8e0d80432a858363ebd61ff32cc559e91f43f1309f66fcb3e4f1b632f45436ac",
+      "gitBlob": "8440a3ab7683641ec07aee72b5e3330d4746b372"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/page-boundaries-evidence-20261207/generate.py",
+      "bytes": 4196,
+      "sha256": "1aaec6495dd70844dc623483c2bdc5686202011487ceea9d581257bc8087ea0e",
+      "gitBlob": "5e4b0f3647635da2297dcfaac28259f61d6e9dcb"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/page-boundaries-evidence-20261207/onepdf-execution-summary.json",
+      "bytes": 4993,
+      "sha256": "a40a92c6bab63e3784f9701d37b611a5aea382867ee9de5127fd500ffb7cf40c",
+      "gitBlob": "b1df69e04ed86840e2e99fb7ccb6c2908f02b50d"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/page-boundaries-evidence-20261207/onepdf-focused-compile-receipt.json",
+      "bytes": 856,
+      "sha256": "e6fc8cade48c811025a32b94b945aa03495c104c4f9d6238f149c0ca97968ec4",
+      "gitBlob": "6449e0e8162b179fd438cf92fa544cd525b02e9f"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/page-boundaries-evidence-20261207/semantic-oracle.json",
+      "bytes": 1175,
+      "sha256": "7e26e3d5b653b844441de6b2d0eaf27818e94d5e7fcaf57ddf703190be71bb61",
+      "gitBlob": "2897e49bfc954f1e2343daea4a12e6465049dd19"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/page-boundaries-evidence-20261207/source-only-replay.json",
+      "bytes": 2109,
+      "sha256": "d2269b4008b4778feafde11ad6ecdea1fcd1ac529e902716b542c54c91208d95",
+      "gitBlob": "76887f815b11987fc67fd8f5282064a3adf1ac1b"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/page-boundaries-evidence-20261207/source-packet.json",
+      "bytes": 309,
+      "sha256": "93023a0ec883d3dec79e53c2672bef313e7b7e139cbcf794b301902031b91db3",
+      "gitBlob": "d038342ad08108c6c28a5a8879b3c3af115508f1"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/page-boundaries-evidence-20261207/test-analyzers.json",
+      "bytes": 983,
+      "sha256": "a4921b785bf7c8b4abcfd99e7bf22472bedc653d20bce3e59ddb30dd96a96a17",
+      "gitBlob": "4e9dd206bc3ebad544694684cc2f670a7f2d0c24"
+    },
+    {
+      "path": "tests/testdata/pdf-original-v2/page-boundaries-evidence-20261207/verify-assets.py",
+      "bytes": 394,
+      "sha256": "606b9d2460615318a1b1634d2095901202f3ea5fd7f41989b3f11fb3a2ab1300",
+      "gitBlob": "94a072daf140c0c117e559b5234e096497ec8801"
+    }
+  ],
+  "selfExcluded": true,
+  "originalTestAndFixtureBytesUnchanged": true,
+  "normalCI": "pending"
+}

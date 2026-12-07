@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/tmp/onepdf-actualtext-iclhb3yq/dotnet/dotnet",
+    "exec",
+    "/tmp/onepdf-actualtext-iclhb3yq/dotnet/sdk/10.0.403/Roslyn/bincore/csc.dll",
+    "/noconfig",
+    "@/tmp/oneimage-page-boundaries-truzasyc/onepdf-focused-analyzer-compile.rsp"
+  ],
+  "exitCode": 0,
+  "responseSha256": "f55c744ca8b969edacc437c0a9e3d51126f6799f29f2d9e90784784334bb6eea",
+  "diagnostics": [],
+  "analyzers": 5,
+  "warningsAsErrors": true,
+  "sourceSha256": "e49e97b37b9f152f54eec2e1a16121a57b4f67cf0d4be4145e834c6ec15570ba",
+  "onePdfSourcePin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "onePdfSha256": "6b19d8ae41b6af94ee063590ee51aa8daa54838c3a66ac85a29a2d28f274b945",
+  "coreAnalyzerScope": "Existing execution-only core binary reused; unrelated core CA1305/full build remain unqualified. Five analyzers apply to this new focused test/harness."
+}
