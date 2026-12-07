@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: MIT
+from pathlib import Path
+import os,json,subprocess,hashlib
+p=Path(__file__).resolve().parent
+base=[str(p/'dotnet/dotnet'),str(p/'out/OnePdf.FitRFocusedTests.dll')];filters=['-class','OnePdf.Tests.Navigation.DestinationFitRCoordinateTests']
+env=os.environ.copy();env.update(DOTNET_CLI_HOME=str(p/'cli'),TMPDIR=str(p),DOTNET_CLI_TELEMETRY_OPTOUT='1')
+r=subprocess.run(base+['-list','full/json','-preEnumerateTheories','-noLogo','-noColor']+filters,cwd=p,env=env,capture_output=True,text=True);(p/'discovery.stdout').write_text(r.stdout);(p/'discovery.stderr').write_text(r.stderr);assert r.returncode==0
+rows=next(json.loads(line) for line in r.stdout.splitlines() if line.startswith('['));assert len(rows)==len({x['ID'] for x in rows})==6;(p/'discovery.json').write_text(json.dumps(rows,indent=2)+'\n')
+cmd=base+['-preEnumerateTheories','-automated','async','-noLogo','-noColor']+filters;r=subprocess.run(cmd,cwd=p,env=env,capture_output=True,text=True);(p/'execution.stdout').write_text(r.stdout);(p/'execution.stderr').write_text(r.stderr)
+events=[json.loads(line) for line in r.stdout.splitlines() if line.startswith('{')];pins=[e for e in events if e.get('kind')=='loaded-runtime-pin'];assert len(pins)==1 and pins[0]['sha256']=='6b19d8ae41b6af94ee063590ee51aa8daa54838c3a66ac85a29a2d28f274b945'
+ends=[e for e in events if e.get('$type') in ['test-passed','test-failed','test-skipped','test-not-run']];starts={e['TestUniqueID']:e for e in events if e.get('$type')=='test-starting'}
+assert len(ends)==len({e['TestUniqueID'] for e in ends})==6 and {e['TestCaseUniqueID'] for e in ends}=={x['ID'] for x in rows}
+finish=next(e for e in events if e.get('$type')=='test-assembly-finished');compile=json.loads((p/'compile-receipt.json').read_text());assert compile['exitCode']==0 and len(compile['analyzers'])==5
+assert not any(word in ((p/'compile.stdout').read_text()+(p/'compile.stderr').read_text()).lower() for word in ['warning ','error '])
+receipt={'id':'ISO-DESTINATION-FITR-TUPLE-01','onePdfSourcePin':'d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8','command':cmd,'uniqueRows':6,'actualExecutions':len(ends),'passed':sum(e['$type']=='test-passed' for e in ends),'failed':sum(e['$type']=='test-failed' for e in ends),'skipped':sum(e['$type']=='test-skipped' for e in ends),'exitCode':r.returncode,'rows':[{'name':starts[e['TestUniqueID']]['TestDisplayName'],'caseId':e['TestCaseUniqueID'],'testId':e['TestUniqueID'],'result':e['$type'],'failures':e.get('Messages')} for e in ends],'loadedOnePdf':pins[0],'testAnalyzerGate':{'passed':True,'analyzers':5,'warningsAsErrors':True,'diagnostics':0,'scope':'Test and harness only; OnePDF binary reused'},'sourceSha256':hashlib.sha256((p/'DestinationFitRCoordinateTests.cs').read_bytes()).hexdigest(),'assemblySha256':hashlib.sha256((p/'out/OnePdf.FitRFocusedTests.dll').read_bytes()).hexdigest(),'assemblyFinish':finish,'renderCaptures':0,'oneImageChecks':0,'viewerNavigationChecked':False,'fullProjectBuildChecked':False,'fullProjectCI':'Not qualified; known unrelated core analyzer findings remain separate','githubWrites':0,'canonicalOrUpstreamCredit':0}
+assert finish['TestsTotal']==6 and finish['TestsFailed']==receipt['failed'] and finish['TestsSkipped']==receipt['skipped']
+(p/'execution-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n');print(json.dumps(receipt,indent=2));assert r.returncode==0 and receipt['passed']==6

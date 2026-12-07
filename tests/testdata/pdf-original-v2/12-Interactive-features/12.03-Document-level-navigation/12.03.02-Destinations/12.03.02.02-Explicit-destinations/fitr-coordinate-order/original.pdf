@@ -1,0 +1,60 @@
+%PDF-1.7
+% Original MIT FitR destination tuples
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Names << /Dests 7 0 R >> >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 240 160] /CropBox [20 30 220 150] /Rotate 0 /Resources << >> /Contents 5 0 R /Annots [8 0 R 9 0 R] >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [-40 -20 220 180] /CropBox [-20 0 200 160] /Rotate 90 /Resources << >> /Contents 6 0 R /Annots [10 0 R 11 0 R] >>
+endobj
+5 0 obj
+<< /Length 26 >>
+stream
+q 0 g 35 47 110 72 re f Q
+endstream
+endobj
+6 0 obj
+<< /Length 26 >>
+stream
+q 0 g -12 13 95 94 re f Q
+endstream
+endobj
+7 0 obj
+<< /Names [(a-fit) [3 0 R /FitR 35 47 145 119] (b-fit) << /D [4 0 R /FitR -12 13 83 107] >>] >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /P 3 0 R /Rect [24 34 44 44] /Border [0 0 0] /Dest [3 0 R /FitR 35 47 145 119] >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /P 3 0 R /Rect [48 34 68 44] /Border [0 0 0] /A << /S /GoTo /D [3 0 R /FitR 35 47 145 119] >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /P 4 0 R /Rect [-16 4 4 14] /Border [0 0 0] /Dest [4 0 R /FitR -12 13 83 107] >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /P 4 0 R /Rect [8 4 28 14] /Border [0 0 0] /A << /S /GoTo /D [4 0 R /FitR -12 13 83 107] >> >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000048 00000 n 
+0000000123 00000 n 
+0000000186 00000 n 
+0000000347 00000 n 
+0000000515 00000 n 
+0000000590 00000 n 
+0000000665 00000 n 
+0000000776 00000 n 
+0000000904 00000 n 
+0000001047 00000 n 
+0000001175 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+1317
+%%EOF

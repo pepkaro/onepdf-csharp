@@ -1,0 +1,42 @@
+{
+  "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "sources": [
+    {
+      "path": "src/OnePdf/Model/PdfDestination.cs",
+      "blob": "a54d247ee1987719562377368287794bd8f5cd4c"
+    },
+    {
+      "path": "tests/OnePdf.Tests/DocumentModelStructureTests.cs",
+      "blob": "c3750fe21d62ec559543905800bb942f4fb67a62"
+    },
+    {
+      "path": "tests/OnePdf.Tests/DocumentModelGeneratedTests.cs",
+      "blob": "bfe5316cc398f69a25998bbb59b1c74749cfa6a5"
+    },
+    {
+      "path": "tests/OnePdf.Tests/StructureDestinationTests.cs",
+      "blob": "f301f14a85d10c00ecd6e32e1aaca90a048963d3"
+    }
+  ],
+  "annotation": {
+    "path": "src/OnePdf/Model/PdfAnnotation.cs",
+    "blob": "0de3eafd4b5962a074472c58af72ac4515b574b3"
+  },
+  "draft12": {
+    "head": "ef02688855c749ed89074d08f7e30d5282d203bf",
+    "testBlob": "22042a30fa857b3c95c14182ec5f68f8ce4e87cd",
+    "scope": "XYZ/FitH/FitV null/zero; no FitR tuple"
+  },
+  "noveltyScope": "No equivalent assertion in inspected destination-focused current stock sources or navigation draft12; no claim of absence from every historical source or upstream/canonical equivalence.",
+  "standard": [
+    {
+      "clause": "ISO 32000-1:2008 12.3.2.2 Table151",
+      "association": "Explicit FitR destination uses left,bottom,right,top in default user space."
+    },
+    {
+      "url": "https://pdf-issues.pdfa.org/32000-2-2020/clause12.html#12322-explicit-destinations",
+      "association": "PDF2.0 Table149; FitR tuple and legal named destination D dictionary."
+    }
+  ],
+  "sourcePreflightPage": "https://chatgpt.com/space/page_d72c7b645ff881919d9fd30e21b778ee"
+}

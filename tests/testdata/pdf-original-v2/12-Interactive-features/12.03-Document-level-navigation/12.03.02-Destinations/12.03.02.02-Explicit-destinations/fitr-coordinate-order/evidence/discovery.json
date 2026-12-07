@@ -1,0 +1,80 @@
+[
+  {
+    "Assembly": "/tmp/onepdf-fitr-qualified-ccl5vb7x/out/OnePdf.FitRFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests.FitRRetainsDefaultUserSpaceCoordinateOrder(pageIndex: 0, route: 0, left: 35, bottom: 47, right: 145, top: 119)",
+    "ID": "459280e37409aa6dfa0b78fcfe6391814c0c4d3872057f27b2733f5e0ae3438b",
+    "Class": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests",
+    "Method": "FitRRetainsDefaultUserSpaceCoordinateOrder",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "12.3.2.2"
+      ]
+    }
+  },
+  {
+    "Assembly": "/tmp/onepdf-fitr-qualified-ccl5vb7x/out/OnePdf.FitRFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests.FitRRetainsDefaultUserSpaceCoordinateOrder(pageIndex: 0, route: 1, left: 35, bottom: 47, right: 145, top: 119)",
+    "ID": "17ababa4e80627a3e69d2e38da0d90118dc2daead8c2e74e092d567ba76ea675",
+    "Class": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests",
+    "Method": "FitRRetainsDefaultUserSpaceCoordinateOrder",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "12.3.2.2"
+      ]
+    }
+  },
+  {
+    "Assembly": "/tmp/onepdf-fitr-qualified-ccl5vb7x/out/OnePdf.FitRFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests.FitRRetainsDefaultUserSpaceCoordinateOrder(pageIndex: 0, route: 2, left: 35, bottom: 47, right: 145, top: 119)",
+    "ID": "b41752dc95c11dd504377ac5c2146290821a121c21417c6b4f5a6b6e91aa5614",
+    "Class": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests",
+    "Method": "FitRRetainsDefaultUserSpaceCoordinateOrder",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "12.3.2.2"
+      ]
+    }
+  },
+  {
+    "Assembly": "/tmp/onepdf-fitr-qualified-ccl5vb7x/out/OnePdf.FitRFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests.FitRRetainsDefaultUserSpaceCoordinateOrder(pageIndex: 1, route: 0, left: -12, bottom: 13, right: 83, top: 107)",
+    "ID": "a73d3ff8ac4de1aae3e845e903c607ce504c01b21087492100cfb6fe89166a9f",
+    "Class": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests",
+    "Method": "FitRRetainsDefaultUserSpaceCoordinateOrder",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "12.3.2.2"
+      ]
+    }
+  },
+  {
+    "Assembly": "/tmp/onepdf-fitr-qualified-ccl5vb7x/out/OnePdf.FitRFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests.FitRRetainsDefaultUserSpaceCoordinateOrder(pageIndex: 1, route: 1, left: -12, bottom: 13, right: 83, top: 107)",
+    "ID": "268113ea73dab0ac9fada3041cf9259e01541b12e0a6097ee4a5d11cd4107fbd",
+    "Class": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests",
+    "Method": "FitRRetainsDefaultUserSpaceCoordinateOrder",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "12.3.2.2"
+      ]
+    }
+  },
+  {
+    "Assembly": "/tmp/onepdf-fitr-qualified-ccl5vb7x/out/OnePdf.FitRFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests.FitRRetainsDefaultUserSpaceCoordinateOrder(pageIndex: 1, route: 2, left: -12, bottom: 13, right: 83, top: 107)",
+    "ID": "7570c4f0debfc733d000b32daf017f9704375987a1f8ff53219ae907393d3ed1",
+    "Class": "OnePdf.Tests.Navigation.DestinationFitRCoordinateTests",
+    "Method": "FitRRetainsDefaultUserSpaceCoordinateOrder",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "12.3.2.2"
+      ]
+    }
+  }
+]

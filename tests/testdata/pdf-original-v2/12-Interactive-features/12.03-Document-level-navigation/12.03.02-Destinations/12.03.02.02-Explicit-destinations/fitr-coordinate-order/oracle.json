@@ -1,0 +1,107 @@
+{
+  "id": "ISO-DESTINATION-FITR-TUPLE-01",
+  "license": "MIT",
+  "status": "Frozen unexecuted draft",
+  "clause": "ISO 32000-1:2008 12.3.2.2 Table 151",
+  "contract": "Public parsed destination preserves left,bottom,right,top in default user space. No actual viewer fitting or rendering claim.",
+  "pages": [
+    {
+      "mediaBox": [
+        0,
+        0,
+        240,
+        160
+      ],
+      "cropBox": [
+        20,
+        30,
+        220,
+        150
+      ],
+      "rotate": 0
+    },
+    {
+      "mediaBox": [
+        -40,
+        -20,
+        220,
+        180
+      ],
+      "cropBox": [
+        -20,
+        0,
+        200,
+        160
+      ],
+      "rotate": 90
+    }
+  ],
+  "expected": [
+    {
+      "pageIndex": 0,
+      "route": "named",
+      "name": "a-fit",
+      "fit": "FitR",
+      "left": 35,
+      "bottom": 47,
+      "right": 145,
+      "top": 119,
+      "zoom": null
+    },
+    {
+      "pageIndex": 0,
+      "route": "direct-link",
+      "name": "a-fit",
+      "fit": "FitR",
+      "left": 35,
+      "bottom": 47,
+      "right": 145,
+      "top": 119,
+      "zoom": null
+    },
+    {
+      "pageIndex": 0,
+      "route": "goto-action",
+      "name": "a-fit",
+      "fit": "FitR",
+      "left": 35,
+      "bottom": 47,
+      "right": 145,
+      "top": 119,
+      "zoom": null
+    },
+    {
+      "pageIndex": 1,
+      "route": "named",
+      "name": "b-fit",
+      "fit": "FitR",
+      "left": -12,
+      "bottom": 13,
+      "right": 83,
+      "top": 107,
+      "zoom": null
+    },
+    {
+      "pageIndex": 1,
+      "route": "direct-link",
+      "name": "b-fit",
+      "fit": "FitR",
+      "left": -12,
+      "bottom": 13,
+      "right": 83,
+      "top": 107,
+      "zoom": null
+    },
+    {
+      "pageIndex": 1,
+      "route": "goto-action",
+      "name": "b-fit",
+      "fit": "FitR",
+      "left": -12,
+      "bottom": 13,
+      "right": 83,
+      "top": 107,
+      "zoom": null
+    }
+  ]
+}
