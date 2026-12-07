@@ -1,0 +1,80 @@
+[
+  {
+    "Assembly": "/tmp/onepdf-remote-qualified-cfytp_uh/out/OnePdf.RemoteFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.RemoteGoToFileSpecificationTests.ActionFileNamePreservesSupportedFileSpecificationText(linkIndex: 0, expected: \"SIMPLE.pdf\")",
+    "ID": "689c2ffccc73be01909c510e0f710237cbe6cf1c224377304d9c64cc84dc244c",
+    "Class": "OnePdf.Tests.Navigation.RemoteGoToFileSpecificationTests",
+    "Method": "ActionFileNamePreservesSupportedFileSpecificationText",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "7.11.3"
+      ]
+    }
+  },
+  {
+    "Assembly": "/tmp/onepdf-remote-qualified-cfytp_uh/out/OnePdf.RemoteFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.RemoteGoToFileSpecificationTests.ActionFileNamePreservesSupportedFileSpecificationText(linkIndex: 1, expected: \"LEGACY.pdf\")",
+    "ID": "4b75897e34e268ba78b96bddb354f85721956cd6e39897db1fa128a4412cc321",
+    "Class": "OnePdf.Tests.Navigation.RemoteGoToFileSpecificationTests",
+    "Method": "ActionFileNamePreservesSupportedFileSpecificationText",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "7.11.3"
+      ]
+    }
+  },
+  {
+    "Assembly": "/tmp/onepdf-remote-qualified-cfytp_uh/out/OnePdf.RemoteFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.RemoteGoToFileSpecificationTests.ActionFileNamePreservesSupportedFileSpecificationText(linkIndex: 2, expected: \"R\u00e9sum\u00e9.pdf\")",
+    "ID": "998072b60c7f5000134c90a64757aef0b60b7fb8e17d3f568f7600e253b36887",
+    "Class": "OnePdf.Tests.Navigation.RemoteGoToFileSpecificationTests",
+    "Method": "ActionFileNamePreservesSupportedFileSpecificationText",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "7.11.3"
+      ]
+    }
+  },
+  {
+    "Assembly": "/tmp/onepdf-remote-qualified-cfytp_uh/out/OnePdf.RemoteFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.RemoteGoToPageNumberTests.RemotePageNumbersRetainZeroBasedIdentity(linkIndex: 0, kind: \"GoTo\", remote: False, pageIndex: 0, fit: \"Fit\", left: null, top: null, zoom: null)",
+    "ID": "ebb3925937a87b58afd03bbe75b6d634273eb5675112d409d97af9f9572395cf",
+    "Class": "OnePdf.Tests.Navigation.RemoteGoToPageNumberTests",
+    "Method": "RemotePageNumbersRetainZeroBasedIdentity",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "12.6.4.3"
+      ]
+    }
+  },
+  {
+    "Assembly": "/tmp/onepdf-remote-qualified-cfytp_uh/out/OnePdf.RemoteFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.RemoteGoToPageNumberTests.RemotePageNumbersRetainZeroBasedIdentity(linkIndex: 1, kind: \"GoToR\", remote: True, pageIndex: 0, fit: \"Fit\", left: null, top: null, zoom: null)",
+    "ID": "7a1d6f9281991b4bbd81f32f05f94ca0281484115c4ed1ffc486529c83c2d766",
+    "Class": "OnePdf.Tests.Navigation.RemoteGoToPageNumberTests",
+    "Method": "RemotePageNumbersRetainZeroBasedIdentity",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "12.6.4.3"
+      ]
+    }
+  },
+  {
+    "Assembly": "/tmp/onepdf-remote-qualified-cfytp_uh/out/OnePdf.RemoteFocusedTests.dll",
+    "DisplayName": "OnePdf.Tests.Navigation.RemoteGoToPageNumberTests.RemotePageNumbersRetainZeroBasedIdentity(linkIndex: 2, kind: \"GoToR\", remote: True, pageIndex: 2, fit: \"XYZ\", left: 35, top: 47, zoom: 1.25)",
+    "ID": "450974655aa19dc59b1d74e1ec8e8732d7b7e544ca6cc51904ec1e00b7113282",
+    "Class": "OnePdf.Tests.Navigation.RemoteGoToPageNumberTests",
+    "Method": "RemotePageNumbersRetainZeroBasedIdentity",
+    "Explicit": false,
+    "Traits": {
+      "Section": [
+        "12.6.4.3"
+      ]
+    }
+  }
+]

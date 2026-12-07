@@ -1,0 +1,26 @@
+{
+  "id": "ISO-GOTOR-FILESPEC-UNICODE-01",
+  "stage": "Frozen original only; no parser, reference, compiler, analyzer, product or CI execution.",
+  "license": "MIT",
+  "pdfBytes": 1157,
+  "pdfSha256": "f2be9d269c5b368ea52ba15ec8ddbc3ee9a1af22543202acb724e882d96c8e85",
+  "sourceBytes": 3060,
+  "sourceSha256": "4e266794584f6beca897a9f5f14bbb510e5dea68e988c518251dfe35d89c644d",
+  "oracleSha256": "9e27b0453a22a2166f9bf076bf5a5f6f59ce8ad01585dcdf4ae03d4acd39a78e",
+  "authorSha256": "6c2185240d83bd55c61ce61c00cd90523e1ba91817ddf0d9774d0b9daa77cc71",
+  "expectedRows": 3,
+  "objectCount": 8,
+  "xrefOffsets": [
+    54,
+    103,
+    160,
+    292,
+    366,
+    507,
+    673,
+    808
+  ],
+  "startxref": 914,
+  "streamLength": 25,
+  "credit": 0
+}

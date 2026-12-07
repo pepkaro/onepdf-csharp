@@ -1,0 +1,36 @@
+{
+  "scope": "Independent pypdf semantic interpretation only; no action performed.",
+  "version": "6.21.4",
+  "id": "ISO-GOTOR-ZERO-BASED-PAGE-01",
+  "pdfSha256": "4976947d902a0002146f6780eeec47940566d8ef5c183de7ecee58be241785b3",
+  "passed": 3,
+  "rows": [
+    {
+      "linkIndex": 0,
+      "actual": {
+        "action": "GoTo",
+        "remote": false,
+        "pageIndex": 0,
+        "fit": "Fit"
+      }
+    },
+    {
+      "linkIndex": 1,
+      "actual": {
+        "action": "GoToR",
+        "remote": true,
+        "pageIndex": 0,
+        "fit": "Fit"
+      }
+    },
+    {
+      "linkIndex": 2,
+      "actual": {
+        "action": "GoToR",
+        "remote": true,
+        "pageIndex": 2,
+        "fit": "XYZ"
+      }
+    }
+  ]
+}

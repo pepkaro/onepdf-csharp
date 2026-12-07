@@ -1,0 +1,35 @@
+{
+  "id": "ISO-GOTOR-ZERO-BASED-PAGE-01",
+  "scope": "Public getAnnotations metadata only; unsafeUrl parsed as data and never followed.",
+  "pdfjs": "6.5.438",
+  "build": "0a4153349",
+  "node": "v24.22.3",
+  "pdfSha256": "4976947d902a0002146f6780eeec47940566d8ef5c183de7ecee58be241785b3",
+  "passed": 3,
+  "rows": [
+    {
+      "linkIndex": 0,
+      "actual": {
+        "remote": false,
+        "pageIndex": 0,
+        "fit": "Fit"
+      }
+    },
+    {
+      "linkIndex": 1,
+      "actual": {
+        "remote": true,
+        "pageIndex": 0,
+        "fit": "Fit"
+      }
+    },
+    {
+      "linkIndex": 2,
+      "actual": {
+        "remote": true,
+        "pageIndex": 2,
+        "fit": "XYZ"
+      }
+    }
+  ]
+}

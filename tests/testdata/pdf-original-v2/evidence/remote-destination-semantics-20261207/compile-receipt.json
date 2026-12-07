@@ -1,0 +1,52 @@
+{
+  "scope": "Two frozen original test sources and harness only; verified OnePDF1.22 binary reused. No normal-project/core-analyzer or full CI clearance.",
+  "command": [
+    "/tmp/onepdf-remote-qualified-cfytp_uh/dotnet/dotnet",
+    "exec",
+    "/tmp/onepdf-remote-qualified-cfytp_uh/dotnet/sdk/10.0.403/Roslyn/bincore/csc.dll",
+    "/noconfig",
+    "@/tmp/onepdf-remote-qualified-cfytp_uh/test.rsp"
+  ],
+  "exitCode": 0,
+  "sources": [
+    {
+      "file": "RemoteGoToFileSpecificationTests.cs",
+      "sha256": "4e266794584f6beca897a9f5f14bbb510e5dea68e988c518251dfe35d89c644d"
+    },
+    {
+      "file": "RemoteGoToPageNumberTests.cs",
+      "sha256": "d7e2e4cda6f70693065657fc13e8f4ecbd51a9e2cc455c7f605095fa8047072c"
+    }
+  ],
+  "onePdfSha256": "6b19d8ae41b6af94ee063590ee51aa8daa54838c3a66ac85a29a2d28f274b945",
+  "analyzers": [
+    {
+      "file": "Microsoft.CodeAnalysis.CSharp.NetAnalyzers.dll",
+      "sha256": "8237bee387127c2666b4eee7841f0501f3f7543855fb2eab36ce65952316c774"
+    },
+    {
+      "file": "Microsoft.CodeAnalysis.NetAnalyzers.dll",
+      "sha256": "584d6dd702c0cd6cb224a534a35d1b75514d25297e22e54f077c12cd692a7611"
+    },
+    {
+      "file": "System.Text.Json.SourceGeneration.dll",
+      "sha256": "b43a11e2c5c5a8f09d53430387089c84a37442431ebbec5a63e381ce05ee7c27"
+    },
+    {
+      "file": "System.Text.RegularExpressions.Generator.dll",
+      "sha256": "fd3e72f57400296a842685b28f40b700a86b5fd98dde56b4a6cb2e351b3f3858"
+    },
+    {
+      "file": "xunit.analyzers.dll",
+      "sha256": "866342de0fb9304d29a168912a5eba2682e572276b5248b694fdf04a4388c0b1"
+    }
+  ],
+  "warningsAsErrors": true,
+  "suppressedDiagnostics": [
+    "CS1701",
+    "CS1702"
+  ],
+  "sdk": "10.0.403",
+  "runtime": "10.0.14",
+  "analysisConfigurationSha256": "e12982fbdfe40ca25d782f67e9d9b094d9fa1b89ab83e0ad1b4b116a0783643a"
+}

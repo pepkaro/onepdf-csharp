@@ -1,0 +1,23 @@
+{
+  "id": "ISO-GOTOR-FILESPEC-UNICODE-01",
+  "scope": "Public getAnnotations metadata only; unsafeUrl parsed as data and never followed.",
+  "pdfjs": "6.5.438",
+  "build": "0a4153349",
+  "node": "v24.22.3",
+  "pdfSha256": "f2be9d269c5b368ea52ba15ec8ddbc3ee9a1af22543202acb724e882d96c8e85",
+  "passed": 3,
+  "rows": [
+    {
+      "linkIndex": 0,
+      "actual": "SIMPLE.pdf"
+    },
+    {
+      "linkIndex": 1,
+      "actual": "LEGACY.pdf"
+    },
+    {
+      "linkIndex": 2,
+      "actual": "Résumé.pdf"
+    }
+  ]
+}

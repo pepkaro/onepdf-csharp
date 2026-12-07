@@ -1,0 +1,15 @@
+{
+  "scope": "Independent Python analytic comparisons, not extra product or reference executions.",
+  "failedRowsByModel": {
+    "ISO-GOTOR-FILESPEC-UNICODE-01": {
+      "ignore-UF": 1,
+      "ASCII-only-file-name": 1,
+      "unreadable-dictionary": 2
+    },
+    "ISO-GOTOR-ZERO-BASED-PAGE-01": {
+      "one-based-remote": 2,
+      "resolve-remote-in-local": 2,
+      "clamp-to-local-last-page": 1
+    }
+  }
+}
