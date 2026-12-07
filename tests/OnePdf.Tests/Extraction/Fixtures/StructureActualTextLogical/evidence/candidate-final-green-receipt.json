@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "lane": "Final candidate gate after adding four new public contract boundary checks; prior8-row gate retained separately",
+  "command": [
+    "/tmp/onepdf-actualtext-iclhb3yq/dotnet/dotnet",
+    "/tmp/onepdf-issue9-asoub6gf/candidate/OnePdf.ActualTextFocusedTests.dll",
+    "-preEnumerateTheories",
+    "-automated",
+    "async",
+    "-noLogo",
+    "-noColor"
+  ],
+  "exitCode": 0,
+  "uniqueRows": 12,
+  "actualExecutions": 12,
+  "testInvocations": 1,
+  "newExactPairLogicalRows": 4,
+  "ordinaryInMemoryBoundaryFacts": 4,
+  "unchangedDraft8Rows": 4,
+  "passed": 12,
+  "failed": 0,
+  "skipped": 0,
+  "rows": [
+    {
+      "name": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.GetTextCharacterizesMarkedContentRatherThanLogicalReplacement(positive: False)",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests+Boundaries.OuterReplacementIsAppliedOnce",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.GetTextCharacterizesMarkedContentRatherThanLogicalReplacement(positive: True)",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests.PageLogicalRouteHonorsStructureReplacement(positive: False)",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests.PageLogicalRouteHonorsStructureReplacement(positive: True)",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests.DocumentLogicalRouteHonorsStructureReplacement(positive: False)",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests.DocumentLogicalRouteHonorsStructureReplacement(positive: True)",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.StructureReplacementMetadataIsSeparateFromBdcProperties(positive: False)",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.TagEditing.StructureElementActualTextPairTests.StructureReplacementMetadataIsSeparateFromBdcProperties(positive: True)",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests+Boundaries.UntaggedControlFallsBackToExistingReadingOrder",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests+Boundaries.BothLogicalRoutesHonorCancellation",
+      "result": "test-passed",
+      "messages": null
+    },
+    {
+      "name": "OnePdf.Tests.Extraction.StructureActualTextLogicalExtractionTests+Boundaries.EmptyReplacementSuppressesItsDescendants",
+      "result": "test-passed",
+      "messages": null
+    }
+  ],
+  "loadedOnePdf": {
+    "kind": "loaded-runtime-pin",
+    "path": "/tmp/onepdf-issue9-asoub6gf/candidate/OnePdf.dll",
+    "sha256": "c8a42e9bea102085de0a00f1ab81f8d79eedbb48280c4da9c8d987e76f11b280",
+    "version": "1.22.0+d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8.issue9-local",
+    "framework": ".NET 10.0.14"
+  },
+  "testSourceSha256": "e48305bd874a5e5a5d501f7a1d58ea51a0e06065b9767a99c481e359767abe88",
+  "legacyTestSha256": "fffe9c606c2a3a4ff8ec14365e4ff49b44e271405011b9962ca070319e91ef8c",
+  "testAssemblySha256": "f979a5d482b36eaf00c177f41ecf2d2782526c310b324492c5e8cabc42aaa73e",
+  "testAnalyzerCompilePassed": true,
+  "analyzers": 5,
+  "testDiagnostics": 0,
+  "coreStrictKnownCA1305": 3,
+  "normalCiPassed": false,
+  "skylarkChanged": false,
+  "newSavedFixtures": 0,
+  "assemblyFinish": {
+    "$type": "test-assembly-finished",
+    "AssemblyUniqueID": "2b90407333907a7b3322895188025bdd89762b4eb78efac8114c55c656598397",
+    "ExecutionTime": 0.415,
+    "FinishTime": "2026-12-07T12:18:57.0129441+00:00",
+    "TestsFailed": 0,
+    "TestsNotRun": 0,
+    "TestsSkipped": 0,
+    "TestsTotal": 12
+  }
+}

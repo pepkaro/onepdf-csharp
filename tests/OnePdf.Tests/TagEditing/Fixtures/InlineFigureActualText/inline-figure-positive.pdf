@@ -1,0 +1,85 @@
+%PDF-1.7
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Lang (en-US) /MarkInfo << /Marked true >> /StructTreeRoot 13 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [3 0 R] >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 300 220] /StructParents 0 /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 398 >>
+stream
+q
+0 g
+/Figure << /MCID 0 >> BDC
+36 168 4 22 re 52 168 4 22 re 40 168 12 4 re f
+62 168 4 22 re 66 186 12 4 re 78 178 4 12 re 66 178 12 4 re f
+EMC
+/Figure << /MCID 1 >> BDC
+2 w 0 J 0 j
+36 129 m 40 114 l 44 124 l 48 114 l 52 129 l S
+EMC
+/Span << /MCID 2 >> BDC
+BT /F1 16 Tf 1 0 0 1 54 114 Tm (ater runs downhill.) Tj ET
+EMC
+/Figure << /MCID 3 >> BDC
+38 57 14 14 re f
+58 57 m 72 57 l 65 71 l h f
+EMC
+Q
+endstream
+endobj
+6 0 obj
+<< /Type /StructElem /S /H1 /P 14 0 R /Pg 3 0 R /K 7 0 R >>
+endobj
+7 0 obj
+<< /Type /StructElem /S /Figure /P 6 0 R /Pg 3 0 R /K 0 /A << /O /Layout /Placement /Inline >> /ActualText (UP) >>
+endobj
+8 0 obj
+<< /Type /StructElem /S /P /P 14 0 R /Pg 3 0 R /K [9 0 R 10 0 R] >>
+endobj
+9 0 obj
+<< /Type /StructElem /S /Figure /P 8 0 R /Pg 3 0 R /K 1 /A << /O /Layout /Placement /Inline >> /ActualText (W) >>
+endobj
+10 0 obj
+<< /Type /StructElem /S /Span /P 8 0 R /Pg 3 0 R /K 2 >>
+endobj
+11 0 obj
+<< /Type /StructElem /S /Figure /P 14 0 R /Pg 3 0 R /K 3 /Alt (A square beside a triangle) >>
+endobj
+12 0 obj
+<< /Nums [0 [7 0 R 9 0 R 10 0 R 11 0 R]] >>
+endobj
+13 0 obj
+<< /Type /StructTreeRoot /K 14 0 R /ParentTree 12 0 R /ParentTreeNextKey 1 >>
+endobj
+14 0 obj
+<< /Type /StructElem /S /Document /P 13 0 R /K [6 0 R 8 0 R 11 0 R] >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 00000 n 
+0000000124 00000 n 
+0000000181 00000 n 
+0000000324 00000 n 
+0000000421 00000 n 
+0000000869 00000 n 
+0000000944 00000 n 
+0000001074 00000 n 
+0000001157 00000 n 
+0000001286 00000 n 
+0000001359 00000 n 
+0000001469 00000 n 
+0000001529 00000 n 
+0000001623 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+1710
+%%EOF

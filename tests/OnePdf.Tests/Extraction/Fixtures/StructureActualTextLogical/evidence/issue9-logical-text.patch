@@ -1,0 +1,463 @@
+diff --git a/src/OnePdf/Text/Extraction/PdfDocument.LogicalText.cs b/src/OnePdf/Text/Extraction/PdfDocument.LogicalText.cs
+new file mode 100644
+index 0000000..a5e3600
+--- /dev/null
++++ b/src/OnePdf/Text/Extraction/PdfDocument.LogicalText.cs
+@@ -0,0 +1,42 @@
++namespace OnePdf;
++
++public sealed partial class PdfDocument
++{
++    /// <summary>
++    /// Extracts one logical text string per page. Tagged content follows structure-tree order and an element's
++    /// <c>/ActualText</c> replaces its descendants once; descriptive <c>/Alt</c> is never substituted.
++    /// Paragraphs and headings are separated by a blank line. Inline replacement strings are joined without an invented space.
++    /// A page with no referenced structure content falls back to <see cref="ExtractText"/> reading order.
++    /// </summary>
++    /// <remarks>
++    /// This opt-in semantic route returns strings, not glyph boxes. On tagged pages it reads content referenced by the structure
++    /// tree; unreferenced material is not merged into that tree. Form-content MCIDs are currently matched at page scope.
++    /// A replacement spanning pages is emitted on the element's <see cref="PdfStructureNode.PageIndex"/> only.
++    /// Existing <see cref="ExtractText"/> and <see cref="PdfStructureNode.GetText"/> behavior is unchanged.
++    /// Calls run sequentially because the structure-tree model is not thread-safe.
++    /// </remarks>
++    /// <param name="cancellationToken">Cancels extraction.</param>
++    /// <returns>One entry per page, in page order.</returns>
++    public IReadOnlyList<string> ExtractLogicalText(CancellationToken cancellationToken = default)
++    {
++        cancellationToken.ThrowIfCancellationRequested();
++        var pages = new string[Pages.Count];
++        for (int i = 0; i < pages.Length; i++)
++        {
++            pages[i] = Pages[i].ExtractLogicalText(cancellationToken);
++        }
++
++        return pages;
++    }
++}
++
++public sealed partial class PdfPage
++{
++    /// <summary>
++    /// Extracts this page's logical text with structure-element <c>/ActualText</c> replacement.
++    /// See <see cref="PdfDocument.ExtractLogicalText"/> for ordering, whitespace and fallback behavior.
++    /// </summary>
++    /// <param name="cancellationToken">Cancels extraction.</param>
++    public string ExtractLogicalText(CancellationToken cancellationToken = default) =>
++        Text.LogicalTextExtractor.Extract(this, cancellationToken);
++}
+diff --git a/src/OnePdf/Text/Extraction/LogicalTextExtractor.cs b/src/OnePdf/Text/Extraction/LogicalTextExtractor.cs
+new file mode 100644
+index 0000000..8b66859
+--- /dev/null
++++ b/src/OnePdf/Text/Extraction/LogicalTextExtractor.cs
+@@ -0,0 +1,205 @@
++using System.Text;
++
++namespace OnePdf.Text;
++
++/// <summary>String-only structure traversal; it does not fabricate geometry for replacement-only content.</summary>
++internal static class LogicalTextExtractor
++{
++    internal static string Extract(PdfPage page, CancellationToken ct)
++    {
++        ct.ThrowIfCancellationRequested();
++        PdfStructureTree? tree = page.Document.StructureTree;
++        if (tree is null || tree.Children.Count == 0)
++        {
++            return page.ExtractText(cancellationToken: ct).Text;
++        }
++
++        return new Reader(page, tree, ct).Read();
++    }
++
++    private sealed class Run
++    {
++        internal StringBuilder Text { get; } = new();
++        internal PdfTextGlyph First;
++        internal PdfTextGlyph Last;
++        internal bool HasGlyph;
++    }
++
++    private sealed class Reader
++    {
++        private readonly PdfPage _page;
++        private readonly PdfStructureTree _tree;
++        private readonly CancellationToken _ct;
++        private readonly Dictionary<int, Run> _runs = [];
++        private readonly List<string> _blocks = [];
++        private readonly StringBuilder _current = new();
++        private PdfTextGlyph? _last;
++        private bool _replacement;
++        private bool _referenced;
++
++        internal Reader(PdfPage page, PdfStructureTree tree, CancellationToken ct)
++        {
++            _page = page;
++            _tree = tree;
++            _ct = ct;
++        }
++
++        internal string Read()
++        {
++            ReadRuns();
++            var stack = new Stack<(PdfStructureItem Item, bool Exit)>();
++            Push(_tree.Children);
++            while (stack.Count > 0)
++            {
++                _ct.ThrowIfCancellationRequested();
++                (PdfStructureItem item, bool exit) = stack.Pop();
++                if (exit)
++                {
++                    Flush();
++                    continue;
++                }
++
++                if (item is PdfStructureNode node)
++                {
++                    bool block = IsBlock(node);
++                    if (block)
++                    {
++                        Flush();
++                    }
++
++                    // The outer replacement wins, including an explicitly empty replacement.
++                    // Its descendants must not be emitted a second time on this or another page.
++                    if (node.ActualText is { } replacement)
++                    {
++                        if (node.PageIndex == _page.Index)
++                        {
++                            _referenced = true;
++                            _current.Append(replacement);
++                            _last = null;
++                            _replacement = true;
++                        }
++
++                        if (block)
++                        {
++                            Flush();
++                        }
++
++                        continue;
++                    }
++
++                    if (block)
++                    {
++                        stack.Push((node, true));
++                    }
++
++                    Push(node.Children);
++                }
++                else if (item is PdfMarkedContentReference content && content.PageIndex == _page.Index)
++                {
++                    _referenced = true;
++                    if (_runs.TryGetValue(content.Mcid, out Run? run))
++                    {
++                        Append(run);
++                    }
++                }
++            }
++
++            Flush();
++            return _referenced ? string.Join("\n\n", _blocks) : _page.ExtractText(cancellationToken: _ct).Text;
++
++            void Push(IReadOnlyList<PdfStructureItem> children)
++            {
++                for (int i = children.Count - 1; i >= 0; i--)
++                {
++                    stack.Push((children[i], false));
++                }
++            }
++        }
++
++        private void ReadRuns()
++        {
++            PdfPageText page = _page.ExtractText(new PdfTextOptions { UseStructureTree = false, RetainGlyphs = true }, _ct);
++            foreach (PdfTextGlyph glyph in page.Glyphs)
++            {
++                _ct.ThrowIfCancellationRequested();
++                if (glyph.MarkedContentId < 0 || glyph.Text.Length == 0)
++                {
++                    continue;
++                }
++
++                if (!_runs.TryGetValue(glyph.MarkedContentId, out Run? run))
++                {
++                    _runs[glyph.MarkedContentId] = run = new Run();
++                }
++
++                if (run.HasGlyph && NeedsSpace(run.Last, glyph) && NoWhitespace(run.Text, glyph.Text))
++                {
++                    run.Text.Append(' ');
++                }
++
++                run.Text.Append(glyph.Text);
++                if (!run.HasGlyph)
++                {
++                    run.First = glyph;
++                    run.HasGlyph = true;
++                }
++
++                run.Last = glyph;
++            }
++        }
++
++        private void Append(Run run)
++        {
++            if (run.Text.Length == 0)
++            {
++                return;
++            }
++
++            string text = run.Text.ToString();
++            if (!_replacement && _last is { } last && NeedsSpace(last, run.First) && NoWhitespace(_current, text))
++            {
++                _current.Append(' ');
++            }
++
++            _current.Append(text);
++            _last = run.Last;
++            _replacement = false;
++        }
++
++        private void Flush()
++        {
++            if (_current.Length > 0)
++            {
++                string text = _current.ToString();
++                if (!string.IsNullOrWhiteSpace(text))
++                {
++                    _blocks.Add(text);
++                }
++
++                _current.Clear();
++            }
++
++            _last = null;
++            _replacement = false;
++        }
++
++        private static bool NoWhitespace(StringBuilder previous, string next) =>
++            previous.Length > 0 && !char.IsWhiteSpace(previous[^1]) && next.Length > 0 && !char.IsWhiteSpace(next[0]);
++
++        private static bool NeedsSpace(PdfTextGlyph previous, PdfTextGlyph next)
++        {
++            double size = Math.Max(previous.Size, 1e-3);
++            bool line = !next.IsVertical && Math.Abs(next.Bounds.Bottom - previous.Bounds.Bottom) > size * 0.5;
++            return line || next.Bounds.Left - previous.Bounds.Right > size * 0.15;
++        }
++
++        private static bool IsBlock(PdfStructureNode node) => node.StandardType switch
++        {
++            "P" or "H" or "H1" or "H2" or "H3" or "H4" or "H5" or "H6" or "LI" or "LBody" or
++            "Caption" or "TOCI" or "TH" or "TD" => true,
++            "Figure" or "Formula" or "Form" =>
++                node.GetAttribute("Layout", "Placement") is not PdfName { Value: "Inline" },
++            _ => false,
++        };
++    }
++}
+diff --git a/docs/logical-text.md b/docs/logical-text.md
+new file mode 100644
+index 0000000..26688f7
+--- /dev/null
++++ b/docs/logical-text.md
+@@ -0,0 +1,20 @@
++# Replacement-aware logical text
++
++Issue9 adds an explicit semantic route: PdfDocument.ExtractLogicalText() returns one string per page, and PdfPage.ExtractLogicalText() returns one string. Existing ExtractText() results, glyph/word geometry, ContentOrder/Layout modes and PdfStructureNode.GetText() are unchanged.
++
++Tagged content is read in structure child order. An element's ActualText replaces all its descendants once; an outer replacement wins over a nested one. Descriptive Alt is metadata and is never substituted. A replacement associated with several pages is emitted only on the element's PageIndex (its own/inherited/first associated page).
++
++Paragraphs and headings are separated by a blank line. Inline replacements are appended literally, without an invented space; surrounding explicit whitespace is kept, and geometry still infers gaps between ordinary glyph runs. Explicit Layout Placement Inline is honored for Figures. Other Figure/Formula/Form elements form separate blocks. Replacement-only content has no fabricated glyph box.
++
++This route reads structure-referenced content on tagged pages. It does not merge unreferenced artifacts into that tree. Pages with no referenced structure content fall back to normal reading-order extraction. Form MCIDs are currently matched at page scope, as in the existing node text helper; separate Form stream identity is outside this change. The document method runs sequentially because the structure model is not thread-safe. Cancellation is honored.
++
++The exact original MIT pair from draft8 defines the focused acceptance:
++- Positive: UP, then a blank line, then Water runs downhill.
++- Control: ater runs downhill.
++- The unrelated Figure Alt must not be inserted.
++- Existing node GetText still returns an empty vector heading and ater runs downhill. for the paragraph.
++- Existing document/page ExtractText remains glyph-derived for these inputs.
++
++The red comparison compiles the identical literal-oracle regression with ISSUE9_BASELINE, which calls the original existing page/document ExtractText routes against the original DLL. That before-fix lane is explicitly an adapter to the old API, since the new methods did not exist there. The candidate build calls the new logical methods. No original PDF bytes are changed.
++
++Skylark currently uses a separate PdfPig extraction pipeline in the inspected app branches. This library capability does not wire it into Skylark or establish playback behavior. Normal project CI/core analyzer status is reported separately from the focused run.
+diff --git a/tests/OnePdf.Tests/Extraction/StructureActualTextLogicalExtractionTests.cs b/tests/OnePdf.Tests/Extraction/StructureActualTextLogicalExtractionTests.cs
+new file mode 100644
+index 0000000..281bb1f
+--- /dev/null
++++ b/tests/OnePdf.Tests/Extraction/StructureActualTextLogicalExtractionTests.cs
+@@ -0,0 +1,172 @@
++// SPDX-License-Identifier: MIT
++// Issue9: exact original pair from draft8; strings are an independent literal oracle.
++using System;
++using System.Linq;
++using System.Security.Cryptography;
++using Xunit;
++
++namespace OnePdf.Tests.Extraction;
++
++public class StructureActualTextLogicalExtractionTests
++{
++    [Theory]
++    [InlineData(true)]
++    [InlineData(false)]
++    public void DocumentLogicalRouteHonorsStructureReplacement(bool positive)
++    {
++        using PdfDocument doc = PdfDocument.Open(ExactFixture(positive));
++#if ISSUE9_BASELINE
++        // The existing glyph-derived document route is the before-fix comparison.
++        var pages = doc.ExtractText(cancellationToken: TestContext.Current.CancellationToken).Select(p => p.Text).ToArray();
++#else
++        var pages = doc.ExtractLogicalText(TestContext.Current.CancellationToken);
++#endif
++        Assert.Single(pages);
++        Assert.Equal(Expected(positive), pages[0]);
++        AssertLegacyContracts(doc);
++    }
++
++    [Theory]
++    [InlineData(true)]
++    [InlineData(false)]
++    public void PageLogicalRouteHonorsStructureReplacement(bool positive)
++    {
++        using PdfDocument doc = PdfDocument.Open(ExactFixture(positive));
++#if ISSUE9_BASELINE
++        string text = doc.Pages[0].ExtractText(cancellationToken: TestContext.Current.CancellationToken).Text;
++#else
++        string text = doc.Pages[0].ExtractLogicalText(TestContext.Current.CancellationToken);
++#endif
++        Assert.Equal(Expected(positive), text);
++        AssertLegacyContracts(doc);
++    }
++
++    private static string Expected(bool positive) =>
++        positive ? "UP\n\nWater runs downhill." : "ater runs downhill.";
++
++    private static void AssertLegacyContracts(PdfDocument doc)
++    {
++        Assert.Equal("ater runs downhill.", doc.Pages[0].ExtractText(cancellationToken: TestContext.Current.CancellationToken).Text);
++        PdfStructureTree tree = Assert.IsType<PdfStructureTree>(doc.StructureTree);
++        PdfStructureNode heading = Assert.Single(tree.Elements(), n => n.StandardType == "H1");
++        PdfStructureNode paragraph = Assert.Single(tree.Elements(), n => n.StandardType == "P");
++        Assert.Equal(string.Empty, heading.GetText(TestContext.Current.CancellationToken));
++        Assert.Equal("ater runs downhill.", paragraph.GetText(TestContext.Current.CancellationToken));
++    }
++
++#if !ISSUE9_BASELINE
++    // Ordinary in-memory edits of the exact originals exercise the new public contract's boundaries.
++    public class Boundaries
++    {
++        [Fact]
++        public void OuterReplacementIsAppliedOnce()
++        {
++            using PdfDocument doc = PdfDocument.Open(ExactFixture(true), new PdfOpenOptions { AllowEditing = true });
++            PdfStructureNode paragraph = Assert.Single(doc.StructureTree!.Elements(), n => n.StandardType == "P");
++            paragraph.ActualText = "Whole paragraph";
++            Assert.Equal("UP\n\nWhole paragraph", doc.Pages[0].ExtractLogicalText(TestContext.Current.CancellationToken));
++            Assert.Equal("ater runs downhill.", paragraph.GetText(TestContext.Current.CancellationToken));
++        }
++
++        [Fact]
++        public void EmptyReplacementSuppressesItsDescendants()
++        {
++            using PdfDocument doc = PdfDocument.Open(ExactFixture(true), new PdfOpenOptions { AllowEditing = true });
++            PdfStructureNode paragraph = Assert.Single(doc.StructureTree!.Elements(), n => n.StandardType == "P");
++            paragraph.ActualText = string.Empty;
++            Assert.Equal("UP", doc.Pages[0].ExtractLogicalText(TestContext.Current.CancellationToken));
++        }
++
++        [Fact]
++        public void UntaggedControlFallsBackToExistingReadingOrder()
++        {
++            using PdfDocument doc = PdfDocument.Open(ExactFixture(false), new PdfOpenOptions { AllowEditing = true });
++            doc.RemoveTags(cancellationToken: TestContext.Current.CancellationToken);
++            Assert.Null(doc.StructureTree);
++            Assert.Equal("ater runs downhill.", doc.Pages[0].ExtractLogicalText(TestContext.Current.CancellationToken));
++            Assert.Equal("ater runs downhill.", Assert.Single(doc.ExtractLogicalText(TestContext.Current.CancellationToken)));
++        }
++
++        [Fact]
++        public void BothLogicalRoutesHonorCancellation()
++        {
++            using PdfDocument doc = PdfDocument.Open(ExactFixture(true));
++            using var canceled = new System.Threading.CancellationTokenSource();
++            canceled.Cancel();
++            Assert.Throws<OperationCanceledException>(() => doc.ExtractLogicalText(canceled.Token));
++            Assert.Throws<OperationCanceledException>(() => doc.Pages[0].ExtractLogicalText(canceled.Token));
++        }
++    }
++#endif
++
++    private static byte[] ExactFixture(bool positive)
++    {
++        byte[] bytes = Convert.FromBase64String(positive ? PositivePdf : ControlPdf);
++        Assert.Equal(positive ? 2076 : 2043, bytes.Length);
++        string expected = positive
++            ? "eacfbca13480d4dcc600eaa5519a6fadb3229015018cab61b6271d3c9617ab48"
++            : "88d269e0aeda642c1c1ca4c84ddb2f2cc5d026c74206242fd150cb60f9bc0898";
++        Assert.Equal(expected, Convert.ToHexString(SHA256.HashData(bytes)).ToLowerInvariant());
++        return bytes;
++    }
++
++    private const string PositivePdf =
++        "JVBERi0xLjcKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgL0xhbmcgKGVuLVVTKSAvTWFya0luZm8gPDwg" +
++        "L01hcmtlZCB0cnVlID4+IC9TdHJ1Y3RUcmVlUm9vdCAxMyAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9D" +
++        "b3VudCAxIC9LaWRzIFszIDAgUl0gPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFC" +
++        "b3ggWzAgMCAzMDAgMjIwXSAvU3RydWN0UGFyZW50cyAwIC9SZXNvdXJjZXMgPDwgL0ZvbnQgPDwgL0YxIDQgMCBSID4+ID4+IC9D" +
++        "b250ZW50cyA1IDAgUiA+PgplbmRvYmoKNCAwIG9iago8PCAvVHlwZSAvRm9udCAvU3VidHlwZSAvVHlwZTEgL0Jhc2VGb250IC9I" +
++        "ZWx2ZXRpY2EgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgPj4KZW5kb2JqCjUgMCBvYmoKPDwgL0xlbmd0aCAzOTggPj4Kc3Ry" +
++        "ZWFtCnEKMCBnCi9GaWd1cmUgPDwgL01DSUQgMCA+PiBCREMKMzYgMTY4IDQgMjIgcmUgNTIgMTY4IDQgMjIgcmUgNDAgMTY4IDEy" +
++        "IDQgcmUgZgo2MiAxNjggNCAyMiByZSA2NiAxODYgMTIgNCByZSA3OCAxNzggNCAxMiByZSA2NiAxNzggMTIgNCByZSBmCkVNQwov" +
++        "RmlndXJlIDw8IC9NQ0lEIDEgPj4gQkRDCjIgdyAwIEogMCBqCjM2IDEyOSBtIDQwIDExNCBsIDQ0IDEyNCBsIDQ4IDExNCBsIDUy" +
++        "IDEyOSBsIFMKRU1DCi9TcGFuIDw8IC9NQ0lEIDIgPj4gQkRDCkJUIC9GMSAxNiBUZiAxIDAgMCAxIDU0IDExNCBUbSAoYXRlciBy" +
++        "dW5zIGRvd25oaWxsLikgVGogRVQKRU1DCi9GaWd1cmUgPDwgL01DSUQgMyA+PiBCREMKMzggNTcgMTQgMTQgcmUgZgo1OCA1NyBt" +
++        "IDcyIDU3IGwgNjUgNzEgbCBoIGYKRU1DClEKZW5kc3RyZWFtCmVuZG9iago2IDAgb2JqCjw8IC9UeXBlIC9TdHJ1Y3RFbGVtIC9T" +
++        "IC9IMSAvUCAxNCAwIFIgL1BnIDMgMCBSIC9LIDcgMCBSID4+CmVuZG9iago3IDAgb2JqCjw8IC9UeXBlIC9TdHJ1Y3RFbGVtIC9T" +
++        "IC9GaWd1cmUgL1AgNiAwIFIgL1BnIDMgMCBSIC9LIDAgL0EgPDwgL08gL0xheW91dCAvUGxhY2VtZW50IC9JbmxpbmUgPj4gL0Fj" +
++        "dHVhbFRleHQgKFVQKSA+PgplbmRvYmoKOCAwIG9iago8PCAvVHlwZSAvU3RydWN0RWxlbSAvUyAvUCAvUCAxNCAwIFIgL1BnIDMg" +
++        "MCBSIC9LIFs5IDAgUiAxMCAwIFJdID4+CmVuZG9iago5IDAgb2JqCjw8IC9UeXBlIC9TdHJ1Y3RFbGVtIC9TIC9GaWd1cmUgL1Ag" +
++        "OCAwIFIgL1BnIDMgMCBSIC9LIDEgL0EgPDwgL08gL0xheW91dCAvUGxhY2VtZW50IC9JbmxpbmUgPj4gL0FjdHVhbFRleHQgKFcp" +
++        "ID4+CmVuZG9iagoxMCAwIG9iago8PCAvVHlwZSAvU3RydWN0RWxlbSAvUyAvU3BhbiAvUCA4IDAgUiAvUGcgMyAwIFIgL0sgMiA+" +
++        "PgplbmRvYmoKMTEgMCBvYmoKPDwgL1R5cGUgL1N0cnVjdEVsZW0gL1MgL0ZpZ3VyZSAvUCAxNCAwIFIgL1BnIDMgMCBSIC9LIDMg" +
++        "L0FsdCAoQSBzcXVhcmUgYmVzaWRlIGEgdHJpYW5nbGUpID4+CmVuZG9iagoxMiAwIG9iago8PCAvTnVtcyBbMCBbNyAwIFIgOSAw" +
++        "IFIgMTAgMCBSIDExIDAgUl1dID4+CmVuZG9iagoxMyAwIG9iago8PCAvVHlwZSAvU3RydWN0VHJlZVJvb3QgL0sgMTQgMCBSIC9Q" +
++        "YXJlbnRUcmVlIDEyIDAgUiAvUGFyZW50VHJlZU5leHRLZXkgMSA+PgplbmRvYmoKMTQgMCBvYmoKPDwgL1R5cGUgL1N0cnVjdEVs" +
++        "ZW0gL1MgL0RvY3VtZW50IC9QIDEzIDAgUiAvSyBbNiAwIFIgOCAwIFIgMTEgMCBSXSA+PgplbmRvYmoKeHJlZgowIDE1CjAwMDAw" +
++        "MDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAwOSAwMDAwMCBuIAowMDAwMDAwMTI0IDAwMDAwIG4gCjAwMDAwMDAxODEgMDAwMDAgbiAK" +
++        "MDAwMDAwMDMyNCAwMDAwMCBuIAowMDAwMDAwNDIxIDAwMDAwIG4gCjAwMDAwMDA4NjkgMDAwMDAgbiAKMDAwMDAwMDk0NCAwMDAw" +
++        "MCBuIAowMDAwMDAxMDc0IDAwMDAwIG4gCjAwMDAwMDExNTcgMDAwMDAgbiAKMDAwMDAwMTI4NiAwMDAwMCBuIAowMDAwMDAxMzU5" +
++        "IDAwMDAwIG4gCjAwMDAwMDE0NjkgMDAwMDAgbiAKMDAwMDAwMTUyOSAwMDAwMCBuIAowMDAwMDAxNjIzIDAwMDAwIG4gCnRyYWls" +
++        "ZXIKPDwgL1NpemUgMTUgL1Jvb3QgMSAwIFIgPj4Kc3RhcnR4cmVmCjE3MTAKJSVFT0YK";
++
++    private const string ControlPdf =
++        "JVBERi0xLjcKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgL0xhbmcgKGVuLVVTKSAvTWFya0luZm8gPDwg" +
++        "L01hcmtlZCB0cnVlID4+IC9TdHJ1Y3RUcmVlUm9vdCAxMyAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9D" +
++        "b3VudCAxIC9LaWRzIFszIDAgUl0gPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFC" +
++        "b3ggWzAgMCAzMDAgMjIwXSAvU3RydWN0UGFyZW50cyAwIC9SZXNvdXJjZXMgPDwgL0ZvbnQgPDwgL0YxIDQgMCBSID4+ID4+IC9D" +
++        "b250ZW50cyA1IDAgUiA+PgplbmRvYmoKNCAwIG9iago8PCAvVHlwZSAvRm9udCAvU3VidHlwZSAvVHlwZTEgL0Jhc2VGb250IC9I" +
++        "ZWx2ZXRpY2EgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgPj4KZW5kb2JqCjUgMCBvYmoKPDwgL0xlbmd0aCAzOTggPj4Kc3Ry" +
++        "ZWFtCnEKMCBnCi9GaWd1cmUgPDwgL01DSUQgMCA+PiBCREMKMzYgMTY4IDQgMjIgcmUgNTIgMTY4IDQgMjIgcmUgNDAgMTY4IDEy" +
++        "IDQgcmUgZgo2MiAxNjggNCAyMiByZSA2NiAxODYgMTIgNCByZSA3OCAxNzggNCAxMiByZSA2NiAxNzggMTIgNCByZSBmCkVNQwov" +
++        "RmlndXJlIDw8IC9NQ0lEIDEgPj4gQkRDCjIgdyAwIEogMCBqCjM2IDEyOSBtIDQwIDExNCBsIDQ0IDEyNCBsIDQ4IDExNCBsIDUy" +
++        "IDEyOSBsIFMKRU1DCi9TcGFuIDw8IC9NQ0lEIDIgPj4gQkRDCkJUIC9GMSAxNiBUZiAxIDAgMCAxIDU0IDExNCBUbSAoYXRlciBy" +
++        "dW5zIGRvd25oaWxsLikgVGogRVQKRU1DCi9GaWd1cmUgPDwgL01DSUQgMyA+PiBCREMKMzggNTcgMTQgMTQgcmUgZgo1OCA1NyBt" +
++        "IDcyIDU3IGwgNjUgNzEgbCBoIGYKRU1DClEKZW5kc3RyZWFtCmVuZG9iago2IDAgb2JqCjw8IC9UeXBlIC9TdHJ1Y3RFbGVtIC9T" +
++        "IC9IMSAvUCAxNCAwIFIgL1BnIDMgMCBSIC9LIDcgMCBSID4+CmVuZG9iago3IDAgb2JqCjw8IC9UeXBlIC9TdHJ1Y3RFbGVtIC9T" +
++        "IC9GaWd1cmUgL1AgNiAwIFIgL1BnIDMgMCBSIC9LIDAgL0EgPDwgL08gL0xheW91dCAvUGxhY2VtZW50IC9JbmxpbmUgPj4gPj4K" +
++        "ZW5kb2JqCjggMCBvYmoKPDwgL1R5cGUgL1N0cnVjdEVsZW0gL1MgL1AgL1AgMTQgMCBSIC9QZyAzIDAgUiAvSyBbOSAwIFIgMTAg" +
++        "MCBSXSA+PgplbmRvYmoKOSAwIG9iago8PCAvVHlwZSAvU3RydWN0RWxlbSAvUyAvRmlndXJlIC9QIDggMCBSIC9QZyAzIDAgUiAv" +
++        "SyAxIC9BIDw8IC9PIC9MYXlvdXQgL1BsYWNlbWVudCAvSW5saW5lID4+ID4+CmVuZG9iagoxMCAwIG9iago8PCAvVHlwZSAvU3Ry" +
++        "dWN0RWxlbSAvUyAvU3BhbiAvUCA4IDAgUiAvUGcgMyAwIFIgL0sgMiA+PgplbmRvYmoKMTEgMCBvYmoKPDwgL1R5cGUgL1N0cnVj" +
++        "dEVsZW0gL1MgL0ZpZ3VyZSAvUCAxNCAwIFIgL1BnIDMgMCBSIC9LIDMgL0FsdCAoQSBzcXVhcmUgYmVzaWRlIGEgdHJpYW5nbGUp" +
++        "ID4+CmVuZG9iagoxMiAwIG9iago8PCAvTnVtcyBbMCBbNyAwIFIgOSAwIFIgMTAgMCBSIDExIDAgUl1dID4+CmVuZG9iagoxMyAw" +
++        "IG9iago8PCAvVHlwZSAvU3RydWN0VHJlZVJvb3QgL0sgMTQgMCBSIC9QYXJlbnRUcmVlIDEyIDAgUiAvUGFyZW50VHJlZU5leHRL" +
++        "ZXkgMSA+PgplbmRvYmoKMTQgMCBvYmoKPDwgL1R5cGUgL1N0cnVjdEVsZW0gL1MgL0RvY3VtZW50IC9QIDEzIDAgUiAvSyBbNiAw" +
++        "IFIgOCAwIFIgMTEgMCBSXSA+PgplbmRvYmoKeHJlZgowIDE1CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAwOSAwMDAwMCBu" +
++        "IAowMDAwMDAwMTI0IDAwMDAwIG4gCjAwMDAwMDAxODEgMDAwMDAgbiAKMDAwMDAwMDMyNCAwMDAwMCBuIAowMDAwMDAwNDIxIDAw" +
++        "MDAwIG4gCjAwMDAwMDA4NjkgMDAwMDAgbiAKMDAwMDAwMDk0NCAwMDAwMCBuIAowMDAwMDAxMDU3IDAwMDAwIG4gCjAwMDAwMDEx" +
++        "NDAgMDAwMDAgbiAKMDAwMDAwMTI1MyAwMDAwMCBuIAowMDAwMDAxMzI2IDAwMDAwIG4gCjAwMDAwMDE0MzYgMDAwMDAgbiAKMDAw" +
++        "MDAwMTQ5NiAwMDAwMCBuIAowMDAwMDAxNTkwIDAwMDAwIG4gCnRyYWlsZXIKPDwgL1NpemUgMTUgL1Jvb3QgMSAwIFIgPj4Kc3Rh" +
++        "cnR4cmVmCjE2NzcKJSVFT0YK";
++}
